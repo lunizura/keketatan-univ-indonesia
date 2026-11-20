@@ -18,6 +18,13 @@ import csv
 import os
 import datetime
 
+def _csv_safe(value):
+    """Neutralise spreadsheet formula injection in exported CSV cells."""
+    if isinstance(value, str) and value[:1] in ("=", "+", "-", "@", chr(9), chr(13)):
+        return chr(39) + value
+    return value
+
+
 # 1. Metadata 15 PTN Top Indonesia
 PTN_CATALOG = {
     # --- 35 PTN (Negeri) ---
@@ -1077,14 +1084,14 @@ def export_files(records):
             "snbt_keketatan_persen", "snbt_rasio", "snbt_kategori"
         ])
         for r in records:
-            writer.writerow([
+            writer.writerow([_csv_safe(v) for v in [
                 r["id"], r["kode_prodi"], r["nama_prodi"], r["nama_prodi_en"], r["jenjang"], r["rumpun"],
                 r["ptn_id"], r["ptn_nama"], r["ptn_kota"], r["ptn_provinsi"], r.get("ptn_wilayah", "Jawa"), r.get("ptn_tipe", "PTN"), r["ptn_klaster"], r["akreditasi_prodi"],
                 r["snbp"]["daya_tampung"], r["snbp"]["riwayat_peminat"]["2024"], r["snbp"]["riwayat_peminat"]["2023"], r["snbp"]["riwayat_peminat"]["2022"],
                 r["snbp"]["keketatan_persen"], r["snbp"]["rasio_persaingan"], r["snbp"]["kategori"],
                 r["snbt"]["daya_tampung"], r["snbt"]["riwayat_peminat"]["2024"], r["snbt"]["riwayat_peminat"]["2023"], r["snbt"]["riwayat_peminat"]["2022"],
                 r["snbt"]["keketatan_persen"], r["snbt"]["rasio_persaingan"], r["snbt"]["kategori"]
-            ])
+            ]])
     print("Exported data/ptn_keketatan.csv")
 
 if __name__ == "__main__":

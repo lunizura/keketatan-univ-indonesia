@@ -777,7 +777,7 @@
           <span id="modal-lbl-copy">Salin Tautan</span>
         </button>
         <div class="flex items-center space-x-2">
-          <a id="modal-btn-spmb" href="#" target="_blank" class="px-4 py-2 rounded-xl bg-sky-700 hover:bg-sky-800 text-white transition shadow-sm inline-flex items-center space-x-1">
+          <a id="modal-btn-spmb" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-sky-700 hover:bg-sky-800 text-white transition shadow-sm inline-flex items-center space-x-1">
             <span id="modal-lbl-spmb">Portal SPMB Kampus</span>
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
           </a>
@@ -802,6 +802,7 @@
       <p id="footer-source">Data dihimpun dari portal resmi <strong>BPPP Kemendikbudristek (SNPMB)</strong> dan pusat penerimaan mahasiswa baru 50 perguruan tinggi terkemuka di Indonesia.</p>
       <p class="text-slate-400"><span id="footer-license">Dirilis untuk kepentingan publik dan edukasi calon mahasiswa baru se-Indonesia. Zero emojis policy enforced.</span></p>
     </div>
+        <p class="text-slate-400" style="margin-top:4px">Situs tidak resmi / unofficial — bukan afiliasi universitas atau SNPMB. Data © institusi masing-masing (diatribusikan); lisensi MIT hanya untuk kode. Verifikasi selalu di portal resmi.</p>
   </footer>
 
   <!-- Data Script -->
@@ -938,6 +939,7 @@
     }
 
     function applyLanguage(lang) {
+      if (lang !== 'id' && lang !== 'en') lang = 'id';  // whitelist: invalid ?lang= must not persist
       currentLang = lang;
       localStorage.setItem('ptn_sel_lang', lang);
       const t = I18N[lang];
@@ -1542,7 +1544,7 @@
             <td class="p-3 text-center font-mono-num font-extrabold text-slate-900">${escapeHtml(m.keketatan_persen)}%</td>
             <td class="p-3 text-center font-mono font-semibold">${escapeHtml(m.rasio_persaingan)}</td>
             <td class="p-3 text-center">
-              <a href="${escapeHtml(safeUrl(item.ptn_spmb_url))}" target="_blank" class="p-1.5 rounded-lg text-sky-700 hover:text-sky-900 hover:bg-sky-100 transition inline-block" title="Portal SPMB"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+              <a href="${escapeHtml(safeUrl(item.ptn_spmb_url))}" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-lg text-sky-700 hover:text-sky-900 hover:bg-sky-100 transition inline-block" title="Portal SPMB"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
             </td>
           </tr>
         `;

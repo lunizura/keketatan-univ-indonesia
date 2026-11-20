@@ -12,7 +12,7 @@
 ## Reporting a Vulnerability
 
 If you identify a security issue, sensitive information disclosure, or calculation manipulation vulnerability:
-- Email maintainer: `izuki99999@gmail.com` with subject `[SECURITY] PTN Keketatan Platform Report`.
+- Email maintainer: `https://github.com/lunizura/keketatan-univ-indonesia/security/advisories/new (private vulnerability reporting)` with subject `[SECURITY] PTN Keketatan Platform Report`.
 - Provide clear reproduction steps, affected data assets, and an impact assessment.
 - Do not open public GitHub issues for security vulnerabilities before they have been reviewed.
 - Initial triage and acknowledgment will be provided within 48 hours.
