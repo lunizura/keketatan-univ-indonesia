@@ -2,6 +2,9 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
+  <!-- CSP (audit Batch C M3): GitHub Pages cannot set headers, so policy ships as meta.
+       'unsafe-inline' is required by the inline app script/handlers and 'unsafe-eval' by the Tailwind Play JIT compiler; connect/object/base are locked to self/none. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Indeks &amp; Kalkulator Keketatan Top 50 Universitas Indonesia | PTN &amp; PTS</title>
   <meta name="description" content="Basis data analitis dan kalkulator strategi keketatan program studi pada Top 50 perguruan tinggi negeri dan swasta terbaik di Indonesia (35 PTN &amp; 15 PTS). Data resmi daya tampung, peminat, dan rasio persaingan.">
@@ -25,7 +28,10 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind Play CDN pinned to 3.4.17 (audit Batch C M3). No SRI: this CDN sends no
+       CORS headers, so an integrity hash makes browsers block the script. Long-term fix
+       is a vendored/precompiled Tailwind build. -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -803,6 +809,40 @@
 
   <!-- Application Logic -->
   <script>
+
+    // --- Security helpers (audit Batch C M2): dataset fields are untrusted input.
+    // Every dataset value interpolated into innerHTML goes through escapeHtml();
+    // outbound links through safeUrl() (https-only) and colours through safeColor().
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
+    }
+    function safeUrl(value, fallback = '#') {
+      try {
+        const url = new URL(String(value ?? ''));
+        return url.protocol === 'https:' ? url.href : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+    function safeColor(value, fallback = '#0284c7') {
+      const color = String(value ?? '').trim();
+      return /^#[0-9a-fA-F]{3,8}$/.test(color) || /^[a-zA-Z]{3,20}$/.test(color) ? color : fallback;
+    }
+
+    // Card/row clicks use data-prodi-id + delegation instead of interpolating
+    // dataset IDs into inline onclick attributes (audit Batch C M2).
+    document.addEventListener('click', (event) => {
+      const copyBtn = event.target.closest('[data-copy-id]');
+      if (copyBtn) {
+        if (typeof copyProdiLink === 'function') copyProdiLink(copyBtn.getAttribute('data-copy-id'));
+        return;
+      }
+      if (event.target.closest('a')) return;
+      const el = event.target.closest('[data-prodi-id]');
+      if (el && typeof openProdiModal === 'function') openProdiModal(el.getAttribute('data-prodi-id'));
+    });
     // I18N Dictionary
     const I18N = {
       id: {
@@ -1022,40 +1062,40 @@
         else if (m.keketatan_persen < 6.0) meterColor = "#2563eb";
 
         return `
-          <tr onclick="openProdiModal('${item.id}')" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100">
+          <tr data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100">
             <td class="p-3.5 text-center">${rankBadge}</td>
             <td class="p-3.5">
-              <div class="font-bold text-slate-900 group-hover:text-sky-700 transition text-sm">${prodiTitle}</div>
-              <div class="text-[11px] text-slate-400 mt-0.5">Kode: <span class="font-mono">${item.kode_prodi || item.id}</span></div>
+              <div class="font-bold text-slate-900 group-hover:text-sky-700 transition text-sm">${escapeHtml(prodiTitle)}</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Kode: <span class="font-mono">${escapeHtml(item.kode_prodi || item.id)}</span></div>
             </td>
             <td class="p-3.5">
               <div class="flex items-center space-x-1.5 flex-wrap gap-y-1">
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold text-white shadow-xs" style="background-color: ${ptnCatalog[item.ptn_id]?.warna || '#0284c7'}">
-                  ${item.ptn_singkatan}
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold text-white shadow-xs" style="background-color: ${safeColor(ptnCatalog[item.ptn_id]?.warna)}">
+                  ${escapeHtml(item.ptn_singkatan)}
                 </span>
                 <span class="px-2 py-0.5 rounded text-[10px] font-bold ${item.ptn_tipe === 'PTN' ? 'badge-ptn' : 'badge-pts'}">
-                  ${item.ptn_tipe}
+                  ${escapeHtml(item.ptn_tipe)}
                 </span>
-                <span class="text-slate-600 text-xs font-medium">${item.ptn_kota}</span>
+                <span class="text-slate-600 text-xs font-medium">${escapeHtml(item.ptn_kota)}</span>
               </div>
-              <div class="text-[10px] text-slate-400 mt-1">${item.ptn_wilayah}</div>
+              <div class="text-[10px] text-slate-400 mt-1">${escapeHtml(item.ptn_wilayah)}</div>
             </td>
             <td class="p-3.5">
               <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">
-                ${item.rumpun}
+                ${escapeHtml(item.rumpun)}
               </span>
             </td>
-            <td class="p-3.5 text-right font-mono-num font-semibold text-slate-700">${m.daya_tampung}</td>
-            <td class="p-3.5 text-right font-mono-num font-bold text-slate-900">${m.peminat.toLocaleString()}</td>
+            <td class="p-3.5 text-right font-mono-num font-semibold text-slate-700">${escapeHtml(m.daya_tampung)}</td>
+            <td class="p-3.5 text-right font-mono-num font-bold text-slate-900">${escapeHtml(m.peminat.toLocaleString())}</td>
             <td class="p-3.5 text-center">
               <span class="font-mono-num font-extrabold text-xs px-2 py-0.5 rounded-md ${m.keketatan_persen < 2.0 ? 'bg-rose-50 text-rose-700 border border-rose-200' : 'bg-slate-100 text-slate-900'}">
-                ${m.keketatan_persen}%
+                ${escapeHtml(m.keketatan_persen)}%
               </span>
             </td>
             <td class="p-3.5 text-center">
               <div class="space-y-1">
                 <span class="px-2 py-0.5 rounded-lg text-xs font-mono font-bold bg-slate-100 text-slate-800 border border-slate-200 inline-block">
-                  ${m.rasio_persaingan}
+                  ${escapeHtml(m.rasio_persaingan)}
                 </span>
                 <div class="meter-track max-w-[80px] mx-auto">
                   <div class="meter-fill" style="width: ${meterPct}%; background-color: ${meterColor};"></div>
@@ -1063,8 +1103,8 @@
               </div>
             </td>
             <td class="p-3.5 text-center">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold ${m.badge_class}">
-                ${katTitle}
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold ${escapeHtml(m.badge_class)}">
+                ${escapeHtml(katTitle)}
               </span>
             </td>
           </tr>
@@ -1092,7 +1132,7 @@
       const multiCampus = Object.keys(prodiCounts).filter(k => prodiCounts[k] >= 2).sort();
       const sel = document.getElementById('compare-prodi-select');
       sel.innerHTML = multiCampus.map(name => {
-        return `<option value="${name}">${name} (${prodiCounts[name]} Kampus Terdaftar)</option>`;
+        return `<option value="${escapeHtml(name)}">${escapeHtml(name)} (${escapeHtml(prodiCounts[name])} Kampus Terdaftar)</option>`;
       }).join('');
     }
 
@@ -1112,14 +1152,14 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-100 pb-4 gap-3">
             <div>
               <div class="flex items-center space-x-2">
-                <h4 class="text-xl font-extrabold text-slate-900 tracking-tight">${selectedName}</h4>
-                <span class="px-2.5 py-0.5 rounded text-xs font-semibold ${matched[0]?.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${matched[0]?.rumpun}</span>
+                <h4 class="text-xl font-extrabold text-slate-900 tracking-tight">${escapeHtml(selectedName)}</h4>
+                <span class="px-2.5 py-0.5 rounded text-xs font-semibold ${matched[0]?.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(matched[0]?.rumpun)}</span>
               </div>
-              <p class="text-xs text-slate-500 mt-1">Tersedia di ${matched.length} perguruan tinggi (PTN &amp; PTS) &bull; Evaluasi Jalur ${compTrack.toUpperCase()}</p>
+              <p class="text-xs text-slate-500 mt-1">Tersedia di ${escapeHtml(matched.length)} perguruan tinggi (PTN &amp; PTS) &bull; Evaluasi Jalur ${compTrack.toUpperCase()}</p>
             </div>
             <div class="flex items-center space-x-2 flex-wrap gap-y-1.5 text-xs">
-              <span class="px-3 py-1 rounded-lg font-bold badge-sangat-ketat">Paling Ketat: ${matched[0].ptn_singkatan} (${matched[0][compTrack].keketatan_persen}%)</span>
-              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Peluang Terbaik: ${matched[matched.length - 1].ptn_singkatan} (${matched[matched.length - 1][compTrack].keketatan_persen}%)</span>
+              <span class="px-3 py-1 rounded-lg font-bold badge-sangat-ketat">Paling Ketat: ${escapeHtml(matched[0].ptn_singkatan)} (${escapeHtml(matched[0][compTrack].keketatan_persen)}%)</span>
+              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Peluang Terbaik: ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(matched[matched.length - 1][compTrack].keketatan_persen)}%)</span>
             </div>
           </div>
 
@@ -1131,22 +1171,22 @@
               const kat = currentLang === 'en' ? m.kategori_en : m.kategori;
 
               return `
-                <div onclick="openProdiModal('${item.id}')" class="p-4 sm:p-5 rounded-2xl border border-slate-200 hover:border-sky-400 hover:shadow-md transition cursor-pointer bg-slate-50/40 group">
+                <div data-prodi-id="${escapeHtml(item.id)}" class="p-4 sm:p-5 rounded-2xl border border-slate-200 hover:border-sky-400 hover:shadow-md transition cursor-pointer bg-slate-50/40 group">
                   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
                     <div class="flex items-center space-x-2 flex-wrap gap-y-1">
-                      <span class="px-2.5 py-1 rounded-md text-xs font-bold text-white shadow-xs" style="background-color: ${ptn?.warna || '#0284c7'}">
-                        ${item.ptn_singkatan}
+                      <span class="px-2.5 py-1 rounded-md text-xs font-bold text-white shadow-xs" style="background-color: ${safeColor(ptn?.warna)}">
+                        ${escapeHtml(item.ptn_singkatan)}
                       </span>
                       <span class="px-2 py-0.5 rounded text-[10px] font-bold ${item.ptn_tipe === 'PTN' ? 'badge-ptn' : 'badge-pts'}">
-                        ${item.ptn_tipe}
+                        ${escapeHtml(item.ptn_tipe)}
                       </span>
-                      <strong class="text-sm font-bold text-slate-900 group-hover:text-sky-700 transition">${item.ptn_nama}</strong>
-                      <span class="text-xs text-slate-400">(${item.ptn_kota}, ${item.ptn_wilayah})</span>
+                      <strong class="text-sm font-bold text-slate-900 group-hover:text-sky-700 transition">${escapeHtml(item.ptn_nama)}</strong>
+                      <span class="text-xs text-slate-400">(${escapeHtml(item.ptn_kota)}, ${escapeHtml(item.ptn_wilayah)})</span>
                     </div>
                     <div class="flex items-center space-x-2">
-                      <span class="px-2.5 py-0.5 rounded text-xs font-bold ${m.badge_class}">${kat}</span>
+                      <span class="px-2.5 py-0.5 rounded text-xs font-bold ${escapeHtml(m.badge_class)}">${escapeHtml(kat)}</span>
                       <span class="font-mono text-xs font-extrabold text-slate-900 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-xs">
-                        ${m.rasio_persaingan}
+                        ${escapeHtml(m.rasio_persaingan)}
                       </span>
                     </div>
                   </div>
@@ -1157,9 +1197,9 @@
                   </div>
 
                   <div class="flex items-center justify-between text-xs text-slate-600 font-medium">
-                    <div>Peminat: <strong class="text-slate-900 font-mono-num">${m.peminat.toLocaleString()}</strong> pendaftar</div>
-                    <div>Daya Tampung: <strong class="text-slate-900 font-mono-num">${m.daya_tampung}</strong> kursi</div>
-                    <div>Peluang Lolos: <strong class="${m.keketatan_persen < 2.5 ? 'text-rose-700' : 'text-emerald-700'} font-bold font-mono-num text-sm">${m.keketatan_persen}%</strong></div>
+                    <div>Peminat: <strong class="text-slate-900 font-mono-num">${escapeHtml(m.peminat.toLocaleString())}</strong> pendaftar</div>
+                    <div>Daya Tampung: <strong class="text-slate-900 font-mono-num">${escapeHtml(m.daya_tampung)}</strong> kursi</div>
+                    <div>Peluang Lolos: <strong class="${m.keketatan_persen < 2.5 ? 'text-rose-700' : 'text-emerald-700'} font-bold font-mono-num text-sm">${escapeHtml(m.keketatan_persen)}%</strong></div>
                   </div>
                 </div>
               `;
@@ -1184,8 +1224,8 @@
       const selP1 = document.getElementById('sim-p1-ptn');
       const selP2 = document.getElementById('sim-p2-ptn');
 
-      selP1.innerHTML = ptnKeys.map(k => `<option value="${k}">${k} - ${ptnCatalog[k].nama} (${ptnCatalog[k].tipe || 'PTN'})</option>`).join('');
-      selP2.innerHTML = ptnKeys.map(k => `<option value="${k}">${k} - ${ptnCatalog[k].nama} (${ptnCatalog[k].tipe || 'PTN'})</option>`).join('');
+      selP1.innerHTML = ptnKeys.map(k => `<option value="${escapeHtml(k)}">${escapeHtml(k)} - ${escapeHtml(ptnCatalog[k].nama)} (${escapeHtml(ptnCatalog[k].tipe || 'PTN')})</option>`).join('');
+      selP2.innerHTML = ptnKeys.map(k => `<option value="${escapeHtml(k)}">${escapeHtml(k)} - ${escapeHtml(ptnCatalog[k].nama)} (${escapeHtml(ptnCatalog[k].tipe || 'PTN')})</option>`).join('');
 
       // Default selections: P1 UI, P2 UGM
       selP1.value = 'UI';
@@ -1202,7 +1242,7 @@
       const selProdi = document.getElementById(`sim-p${choiceNum}-prodi`);
 
       selProdi.innerHTML = prodiList.map(p => {
-        return `<option value="${p.id}">${p.nama_prodi} (${p.rumpun})</option>`;
+        return `<option value="${escapeHtml(p.id)}">${escapeHtml(p.nama_prodi)} (${escapeHtml(p.rumpun)})</option>`;
       }).join('');
 
       runSimulation();
@@ -1269,16 +1309,16 @@
       // Update previews
       document.getElementById('sim-p1-preview').innerHTML = `
         <div class="flex items-center justify-between font-semibold">
-          <span>Keketatan: <strong class="text-slate-900 font-mono-num">${m1.keketatan_persen}%</strong></span>
-          <span class="font-mono text-xs bg-slate-100 px-2 py-0.5 rounded border border-slate-200">${m1.rasio_persaingan}</span>
-          <span class="px-2 py-0.5 rounded text-[10px] ${m1.badge_class}">${m1.kategori}</span>
+          <span>Keketatan: <strong class="text-slate-900 font-mono-num">${escapeHtml(m1.keketatan_persen)}%</strong></span>
+          <span class="font-mono text-xs bg-slate-100 px-2 py-0.5 rounded border border-slate-200">${escapeHtml(m1.rasio_persaingan)}</span>
+          <span class="px-2 py-0.5 rounded text-[10px] ${escapeHtml(m1.badge_class)}">${escapeHtml(m1.kategori)}</span>
         </div>
       `;
       document.getElementById('sim-p2-preview').innerHTML = `
         <div class="flex items-center justify-between font-semibold">
-          <span>Keketatan: <strong class="text-slate-900 font-mono-num">${m2.keketatan_persen}%</strong></span>
-          <span class="font-mono text-xs bg-slate-100 px-2 py-0.5 rounded border border-slate-200">${m2.rasio_persaingan}</span>
-          <span class="px-2 py-0.5 rounded text-[10px] ${m2.badge_class}">${m2.kategori}</span>
+          <span>Keketatan: <strong class="text-slate-900 font-mono-num">${escapeHtml(m2.keketatan_persen)}%</strong></span>
+          <span class="font-mono text-xs bg-slate-100 px-2 py-0.5 rounded border border-slate-200">${escapeHtml(m2.rasio_persaingan)}</span>
+          <span class="px-2 py-0.5 rounded text-[10px] ${escapeHtml(m2.badge_class)}">${escapeHtml(m2.kategori)}</span>
         </div>
       `;
 
@@ -1337,19 +1377,19 @@
             Hasil Evaluasi Portofolio Strategis
           </span>
           <h4 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight">${statusTitle}</h4>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${statusDesc}</p>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${escapeHtml(statusDesc)}</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-3 border-t border-slate-100">
           <div class="p-4 bg-slate-50 rounded-xl border border-slate-200/80">
-            <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pilihan 1 (${p1.ptn_singkatan})</span>
-            <p class="font-extrabold text-sm text-slate-900 mt-1">${p1.nama_prodi}</p>
-            <p class="text-xs text-slate-500 mt-0.5">Keketatan: <strong class="font-mono-num text-slate-900">${m1.keketatan_persen}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${m1.rasio_persaingan}</strong></p>
+            <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pilihan 1 (${escapeHtml(p1.ptn_singkatan)})</span>
+            <p class="font-extrabold text-sm text-slate-900 mt-1">${escapeHtml(p1.nama_prodi)}</p>
+            <p class="text-xs text-slate-500 mt-0.5">Keketatan: <strong class="font-mono-num text-slate-900">${escapeHtml(m1.keketatan_persen)}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${escapeHtml(m1.rasio_persaingan)}</strong></p>
           </div>
           <div class="p-4 bg-slate-50 rounded-xl border border-slate-200/80">
-            <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pilihan 2 (${p2.ptn_singkatan})</span>
-            <p class="font-extrabold text-sm text-slate-900 mt-1">${p2.nama_prodi}</p>
-            <p class="text-xs text-slate-500 mt-0.5">Keketatan: <strong class="font-mono-num text-slate-900">${m2.keketatan_persen}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${m2.rasio_persaingan}</strong></p>
+            <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pilihan 2 (${escapeHtml(p2.ptn_singkatan)})</span>
+            <p class="font-extrabold text-sm text-slate-900 mt-1">${escapeHtml(p2.nama_prodi)}</p>
+            <p class="text-xs text-slate-500 mt-0.5">Keketatan: <strong class="font-mono-num text-slate-900">${escapeHtml(m2.keketatan_persen)}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${escapeHtml(m2.rasio_persaingan)}</strong></p>
           </div>
         </div>
 
@@ -1359,7 +1399,7 @@
             ${recommendations.map(r => `
               <li class="flex items-start bg-slate-50/70 p-2.5 rounded-lg border border-slate-100">
                 <svg class="w-4 h-4 text-sky-600 mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span class="leading-relaxed">${r}</span>
+                <span class="leading-relaxed">${escapeHtml(r)}</span>
               </li>
             `).join('')}
           </ul>
@@ -1376,7 +1416,7 @@
       ptnSelect.innerHTML = `<option value="ALL">Semua Kampus (50 Kampus)</option>` + 
         ptnKeys.map(k => {
           const u = ptnCatalog[k];
-          return `<option value="${k}">${k} - ${u.nama} (${u.tipe || 'PTN'})</option>`;
+          return `<option value="${escapeHtml(k)}">${escapeHtml(k)} - ${escapeHtml(u.nama)} (${escapeHtml(u.tipe || 'PTN')})</option>`;
         }).join('');
     }
 
@@ -1439,40 +1479,40 @@
         const kat = currentLang === 'en' ? m.kategori_en : m.kategori;
 
         return `
-          <div onclick="openProdiModal('${item.id}')" class="bg-white rounded-2xl border border-slate-200 hover:border-sky-400 hover:shadow-lg transition p-5 flex flex-col justify-between group cursor-pointer">
+          <div data-prodi-id="${escapeHtml(item.id)}" class="bg-white rounded-2xl border border-slate-200 hover:border-sky-400 hover:shadow-lg transition p-5 flex flex-col justify-between group cursor-pointer">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
                 <div class="flex items-center space-x-1.5 flex-wrap gap-y-1">
-                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold text-white shadow-xs" style="background-color: ${ptnCatalog[item.ptn_id]?.warna || '#0284c7'}">
-                    ${item.ptn_singkatan}
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold text-white shadow-xs" style="background-color: ${safeColor(ptnCatalog[item.ptn_id]?.warna)}">
+                    ${escapeHtml(item.ptn_singkatan)}
                   </span>
                   <span class="px-2 py-0.5 rounded text-[10px] font-bold ${item.ptn_tipe === 'PTN' ? 'badge-ptn' : 'badge-pts'}">
-                    ${item.ptn_tipe}
+                    ${escapeHtml(item.ptn_tipe)}
                   </span>
                   <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-slate-100 text-slate-600 border border-slate-200">
-                    ${item.ptn_wilayah}
+                    ${escapeHtml(item.ptn_wilayah)}
                   </span>
                 </div>
-                <span class="px-2 py-0.5 rounded text-[11px] font-bold ${m.badge_class}">${kat}</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-bold ${escapeHtml(m.badge_class)}">${escapeHtml(kat)}</span>
               </div>
 
               <h4 class="text-base font-extrabold text-slate-900 group-hover:text-sky-700 transition leading-snug">
-                ${prodiName}
+                ${escapeHtml(prodiName)}
               </h4>
-              <p class="text-xs text-slate-500 mt-1">${item.ptn_nama} &bull; ${item.ptn_kota}</p>
+              <p class="text-xs text-slate-500 mt-1">${escapeHtml(item.ptn_nama)} &bull; ${escapeHtml(item.ptn_kota)}</p>
 
               <div class="mt-3.5 flex items-center space-x-1.5 flex-wrap gap-y-1">
-                <span class="px-2.5 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${item.rumpun}</span>
-                <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-slate-100 text-slate-600 border border-slate-200">Akreditasi ${item.akreditasi_prodi}</span>
+                <span class="px-2.5 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(item.rumpun)}</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-slate-100 text-slate-600 border border-slate-200">Akreditasi ${escapeHtml(item.akreditasi_prodi)}</span>
               </div>
             </div>
 
             <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs">
               <div>
-                <span class="text-slate-400 font-medium">Rasio:</span> <strong class="font-mono text-slate-900">${m.rasio_persaingan}</strong>
+                <span class="text-slate-400 font-medium">Rasio:</span> <strong class="font-mono text-slate-900">${escapeHtml(m.rasio_persaingan)}</strong>
               </div>
               <div>
-                <span class="text-slate-400 font-medium">Peluang:</span> <strong class="text-slate-900 font-mono-num font-bold">${m.keketatan_persen}%</strong>
+                <span class="text-slate-400 font-medium">Peluang:</span> <strong class="text-slate-900 font-mono-num font-bold">${escapeHtml(m.keketatan_persen)}%</strong>
               </div>
             </div>
           </div>
@@ -1486,23 +1526,23 @@
         const prodiName = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
 
         return `
-          <tr onclick="openProdiModal('${item.id}')" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100">
+          <tr data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100">
             <td class="p-3 text-center text-slate-400 font-mono-num">${idx + 1}</td>
-            <td class="p-3 font-bold text-slate-900 group-hover:text-sky-700 transition">${prodiName}</td>
+            <td class="p-3 font-bold text-slate-900 group-hover:text-sky-700 transition">${escapeHtml(prodiName)}</td>
             <td class="p-3 font-semibold text-slate-700">
               <div class="flex items-center space-x-1.5">
-                <span class="px-2 py-0.5 rounded text-xs font-bold text-white" style="background-color: ${ptnCatalog[item.ptn_id]?.warna || '#0284c7'}">${item.ptn_singkatan}</span>
-                <span class="text-[10px] px-1.5 py-0.5 rounded font-bold ${item.ptn_tipe === 'PTN' ? 'badge-ptn' : 'badge-pts'}">${item.ptn_tipe}</span>
+                <span class="px-2 py-0.5 rounded text-xs font-bold text-white" style="background-color: ${safeColor(ptnCatalog[item.ptn_id]?.warna)}">${escapeHtml(item.ptn_singkatan)}</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded font-bold ${item.ptn_tipe === 'PTN' ? 'badge-ptn' : 'badge-pts'}">${escapeHtml(item.ptn_tipe)}</span>
               </div>
-              <div class="text-[10px] text-slate-400 mt-0.5">${item.ptn_wilayah}</div>
+              <div class="text-[10px] text-slate-400 mt-0.5">${escapeHtml(item.ptn_wilayah)}</div>
             </td>
-            <td class="p-3"><span class="px-2 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${item.rumpun}</span></td>
-            <td class="p-3 text-right font-mono-num font-medium">${m.daya_tampung}</td>
-            <td class="p-3 text-right font-mono-num font-bold">${m.peminat.toLocaleString()}</td>
-            <td class="p-3 text-center font-mono-num font-extrabold text-slate-900">${m.keketatan_persen}%</td>
-            <td class="p-3 text-center font-mono font-semibold">${m.rasio_persaingan}</td>
-            <td class="p-3 text-center" onclick="event.stopPropagation()">
-              <a href="${item.ptn_spmb_url}" target="_blank" class="p-1.5 rounded-lg text-sky-700 hover:text-sky-900 hover:bg-sky-100 transition inline-block" title="Portal SPMB"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+            <td class="p-3"><span class="px-2 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(item.rumpun)}</span></td>
+            <td class="p-3 text-right font-mono-num font-medium">${escapeHtml(m.daya_tampung)}</td>
+            <td class="p-3 text-right font-mono-num font-bold">${escapeHtml(m.peminat.toLocaleString())}</td>
+            <td class="p-3 text-center font-mono-num font-extrabold text-slate-900">${escapeHtml(m.keketatan_persen)}%</td>
+            <td class="p-3 text-center font-mono font-semibold">${escapeHtml(m.rasio_persaingan)}</td>
+            <td class="p-3 text-center">
+              <a href="${escapeHtml(safeUrl(item.ptn_spmb_url))}" target="_blank" class="p-1.5 rounded-lg text-sky-700 hover:text-sky-900 hover:bg-sky-100 transition inline-block" title="Portal SPMB"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
             </td>
           </tr>
         `;
@@ -1523,7 +1563,7 @@
       
       const ptnBadge = document.getElementById('modal-ptn-badge');
       ptnBadge.textContent = item.ptn_singkatan;
-      ptnBadge.style.backgroundColor = ptnCatalog[item.ptn_id]?.warna || '#0284c7';
+      ptnBadge.style.backgroundColor = safeColor(ptnCatalog[item.ptn_id]?.warna);
 
       const tipeBadge = document.getElementById('modal-tipe-badge');
       if (tipeBadge) {
@@ -1568,8 +1608,8 @@
         return `
           <div class="space-y-1">
             <div class="flex justify-between text-xs font-semibold text-slate-700">
-              <span class="text-slate-500">Tahun ${year}</span>
-              <span><strong class="font-mono-num text-slate-900">${val.toLocaleString()}</strong> peminat</span>
+              <span class="text-slate-500">Tahun ${escapeHtml(year)}</span>
+              <span><strong class="font-mono-num text-slate-900">${escapeHtml(val.toLocaleString())}</strong> peminat</span>
             </div>
             <div class="w-full bg-slate-200/80 rounded-full h-2.5 overflow-hidden">
               <div class="bg-gradient-to-r from-sky-700 to-sky-500 h-full rounded-full transition-all duration-300" style="width: ${barWidth}%"></div>
@@ -1588,7 +1628,7 @@
       document.getElementById('modal-focus-list').innerHTML = fokusList.map(f => `
         <li class="flex items-start bg-slate-50 border border-slate-200/80 rounded-lg p-2.5 text-slate-700">
           <svg class="w-3.5 h-3.5 text-sky-600 mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-          <span class="leading-relaxed">${f}</span>
+          <span class="leading-relaxed">${escapeHtml(f)}</span>
         </li>
       `).join('');
 
@@ -1596,13 +1636,13 @@
       const careerList = careerObj[currentLang] || careerObj['id'] || [];
       document.getElementById('modal-career-tags').innerHTML = careerList.map(c => `
         <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-sky-50 text-sky-800 border border-sky-200 shadow-2xs">
-          ${c}
+          ${escapeHtml(c)}
         </span>
       `).join('');
 
       // Actions
       const spmbBtn = document.getElementById('modal-btn-spmb');
-      spmbBtn.href = item.ptn_spmb_url;
+      spmbBtn.href = safeUrl(item.ptn_spmb_url);
 
       const modal = document.getElementById('prodi-modal');
       modal.classList.remove('hidden');
