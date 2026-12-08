@@ -11,6 +11,15 @@ Repositori ini menyajikan basis data analitis dan platform visualisasi tingkat p
 [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![Bilingual](https://img.shields.io/badge/Languages-ID%20%7C%20EN-gray.svg)](https://lunizura.github.io/keketatan-univ-indonesia/)
+[![Live Explorer](https://img.shields.io/badge/Live%20Explorer-GitHub%20Pages-38bdf8)](https://lunizura.github.io/keketatan-univ-indonesia/)
+
+**[Buka Simulasi & Indeks Keketatan (Live Demo) ->](https://lunizura.github.io/keketatan-univ-indonesia/)**
+
+<p align="center">
+  <a href="https://lunizura.github.io/keketatan-univ-indonesia/">
+    <img src="assets/preview.png" alt="Indeks Keketatan Top 50 PTN & PTS Indonesia" width="100%">
+  </a>
+</p>
 
 ---
 
