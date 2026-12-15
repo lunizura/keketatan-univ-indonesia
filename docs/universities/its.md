@@ -1,5 +1,8 @@
 # Profil Selektivitas: Institut Teknologi Sepuluh Nopember (ITS)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Institut Teknologi Sepuluh Nopember (ITS) didirikan pada tanggal 10 November 1957 di Surabaya, Jawa Timur. Sebagai perguruan tinggi teknik terkemuka di Indonesia, ITS berpusat di Kampus Sukolilo dan memimpin inovasi rekayasa maritim, robotika industri, teknologi informasi cerdas, serta infrastruktur berkelanjutan.
 
 ---
@@ -7,7 +10,7 @@ Institut Teknologi Sepuluh Nopember (ITS) didirikan pada tanggal 10 November 195
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** ITS
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Sukolilo (Utama), Kampus Manyar, dan Kampus Cokroaminoto Surabaya
 - **Portal SPMB:** https://admission.its.ac.id

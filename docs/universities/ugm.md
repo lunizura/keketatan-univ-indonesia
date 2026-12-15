@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Gadjah Mada (UGM)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Gadjah Mada (UGM) didirikan pada tanggal 19 Desember 1949 di Bulaksumur, Yogyakarta. Dikenal sebagai universitas kebangsaan dan kampus kerakyatan, UGM menaungi 18 fakultas akademik dan 1 sekolah vokasi, menjadikannya salah satu institusi dengan peminat seleksi penerimaan terbanyak di Indonesia.
 
 ---
@@ -7,7 +10,7 @@ Universitas Gadjah Mada (UGM) didirikan pada tanggal 19 Desember 1949 di Bulaksu
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UGM
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Bulaksumur, Sleman / Kota Yogyakarta, D.I. Yogyakarta
 - **Portal SPMB:** https://um.ugm.ac.id
@@ -21,7 +24,7 @@ Program studi soshum dan saintek di UGM secara konsisten mencatatkan persaingan 
 | Program Studi | Rumpun | Keketatan SNBP (%) | Rasio SNBP | Keketatan SNBT (%) | Rasio SNBT |
 |---|---|---|---|---|---|
 | **Ilmu Komunikasi** | Soshum | **0,97%** | 1 : 103 | **1,01%** | 1 : 99 |
-| **Teknik Informatika** | Saintek | **1,59%** | 1 : 63 | **1,32%** | 1 : 76 |
+| **Ilmu Komputer** | Saintek | **1,59%** | 1 : 63 | **1,32%** | 1 : 76 |
 | **Hubungan Internasional** | Soshum | **1,43%** | 1 : 70 | **1,43%** | 1 : 70 |
 | **Manajemen** | Soshum | **1,69%** | 1 : 59 | **1,81%** | 1 : 55 |
 | **Kedokteran** | Saintek | **2,47%** | 1 : 40 | **2,06%** | 1 : 49 |

@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Indonesia (UI)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Indonesia (UI) merupakan perguruan tinggi negeri tertua dan terkemuka di Indonesia, berpusat di Kampus Depok (Jawa Barat) dan Kampus Salemba (Jakarta Pusat). UI secara konsisten menduduki peringkat teratas nasional dan masuk ke dalam kelompok universitas dengan rasio selektivitas paling ketat di seluruh Indonesia.
 
 ---
@@ -7,7 +10,7 @@ Universitas Indonesia (UI) merupakan perguruan tinggi negeri tertua dan terkemuk
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UI
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Depok (Utama) dan Kampus Salemba (Kesehatan & Multidisiplin)
 - **Portal SPMB:** https://penerimaan.ui.ac.id
@@ -16,13 +19,13 @@ Universitas Indonesia (UI) merupakan perguruan tinggi negeri tertua dan terkemuk
 
 ## 2. Profil Keketatan Program Studi Unggulan
 
-Berdasarkan dataset resmi seleksi nasional, program studi di UI menempati kategori persaingan **Hyper-Competitive** ($< 2,00\%$) dan **Highly Competitive** ($2,00\% - 4,00\%$):
+Dalam dataset ilustratif ini (skala kanonis: Sangat Ketat <2,50%, Ketat 2,50%-5,00%), program studi UI berikut:
 
 | Program Studi | Rumpun | Keketatan SNBP (%) | Rasio SNBP | Keketatan SNBT (%) | Rasio SNBT |
 |---|---|---|---|---|---|
 | **Ilmu Komunikasi** | Soshum | **1,32%** | 1 : 76 | **1,26%** | 1 : 79 |
 | **Hubungan Internasional** | Soshum | **1,34%** | 1 : 75 | **1,31%** | 1 : 76 |
-| **Teknik Informatika** | Saintek | **1,85%** | 1 : 54 | **1,44%** | 1 : 69 |
+| **Ilmu Komputer** | Saintek | **1,85%** | 1 : 54 | **1,44%** | 1 : 69 |
 | **Sistem Informasi** | Saintek | **2,41%** | 1 : 41 | **1,84%** | 1 : 54 |
 | **Psikologi** | Soshum | **1,88%** | 1 : 53 | **1,94%** | 1 : 52 |
 | **Kedokteran** | Saintek | **2,47%** | 1 : 40 | **1,95%** | 1 : 51 |

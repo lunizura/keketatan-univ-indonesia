@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Sebelas Maret (UNS)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Sebelas Maret (UNS) didirikan pada tanggal 11 Maret 1976 di Surakarta, Jawa Tengah. Berpusat di Kampus Kentingan dan memiliki kampus cabang PSDKU di Kebumen dan Madiun, UNS merupakan salah satu perguruan tinggi negeri badan hukum (PTN-BH) terkemuka dengan keunggulan di bidang kedokteran, keteknikan, kependidikan (FKIP), dan teknologi informasi.
 
 ---
@@ -7,7 +10,7 @@ Universitas Sebelas Maret (UNS) didirikan pada tanggal 11 Maret 1976 di Surakart
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNS
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Kentingan (Utama), Surakarta, Jawa Tengah
 - **Portal SPMB:** https://spmb.uns.ac.id

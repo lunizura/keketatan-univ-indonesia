@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Sriwijaya (UNSRI)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Sriwijaya (UNSRI) didirikan pada tanggal 29 Oktober 1960 di Provinsi Sumatera Selatan. Merupakan perguruan tinggi negeri badan hukum (PTN-BH) terkemuka dengan kampus utama seluas 712 hektar di Indralaya (Kabupaten Ogan Ilir) serta kampus pascasarjana dan fakultas kedokteran di Bukit Besar, Kota Palembang.
 
 ---
@@ -7,7 +10,7 @@ Universitas Sriwijaya (UNSRI) didirikan pada tanggal 29 Oktober 1960 di Provinsi
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNSRI
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Indralaya (Utama), Ogan Ilir, Sumatera Selatan
 - **Portal SPMB:** https://usm.unsri.ac.id

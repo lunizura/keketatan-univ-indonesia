@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Negeri Jakarta (UNJ)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Negeri Jakarta (UNJ) didirikan pada tanggal 16 Mei 1964 (berakar dari IKIP Jakarta) di Ibukota Jakarta. Berstatus perguruan tinggi negeri badan hukum (PTN-BH), UNJ berlokasi strategis di Rawamangun, Jakarta Timur, dan menjadi salah satu destinasi pendidikan tinggi terpadat dengan rasio keketatan tertinggi di DKI Jakarta.
 
 ---
@@ -7,7 +10,7 @@ Universitas Negeri Jakarta (UNJ) didirikan pada tanggal 16 Mei 1964 (berakar dar
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNJ
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Rawamangun, Jakarta Timur, DKI Jakarta
 - **Portal SPMB:** https://penmaba.unj.ac.id

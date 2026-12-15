@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Pendidikan Indonesia (UPI)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Pendidikan Indonesia (UPI) didirikan pada tanggal 20 Oktober 1954 (berakar dari PTPG Bandung / IKIP Bandung) di Kota Bandung, Jawa Barat. Berstatus perguruan tinggi negeri badan hukum (PTN-BH), UPI berpusat di Kampus Bumi Siliwangi, Jalan Dr. Setiabudhi, serta mengoperasikan lima kampus daerah terintegrasi di Cibiru, Tasikmalaya, Sumedang, Purwakarta, dan Serang.
 
 ---
@@ -7,7 +10,7 @@ Universitas Pendidikan Indonesia (UPI) didirikan pada tanggal 20 Oktober 1954 (b
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UPI
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Bumi Siliwangi, Sukasari, Bandung, Jawa Barat
 - **Portal SPMB:** https://pmb.upi.edu

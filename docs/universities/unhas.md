@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Hasanuddin (UNHAS)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Hasanuddin (UNHAS) didirikan pada tanggal 10 September 1956 di Kota Makassar, Sulawesi Selatan. Merupakan perguruan tinggi negeri badan hukum (PTN-BH) terbesar dan institusi pendidikan tinggi unggulan di kawasan Indonesia Timur, berkedudukan di Kampus Tamalanrea dan Kampus Fakultas Teknik Gowa.
 
 ---
@@ -7,7 +10,7 @@ Universitas Hasanuddin (UNHAS) didirikan pada tanggal 10 September 1956 di Kota 
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNHAS
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Tamalanrea (Utama), Makassar, Sulawesi Selatan
 - **Portal SPMB:** https://regpmb.unhas.ac.id

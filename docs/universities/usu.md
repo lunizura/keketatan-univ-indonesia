@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Sumatera Utara (USU)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Sumatera Utara (USU) didirikan pada tanggal 20 November 1952 di Kota Medan, Sumatera Utara. Sebagai perguruan tinggi negeri badan hukum (PTN-BH) terkemuka di Pulau Sumatera, USU mengoperasikan Kampus Padang Bulan di pusat Kota Medan dan Kampus Kwala Bekala di Kabupaten Deli Serdang.
 
 ---
@@ -7,7 +10,7 @@ Universitas Sumatera Utara (USU) didirikan pada tanggal 20 November 1952 di Kota
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** USU
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Padang Bulan, Medan, Sumatera Utara
 - **Portal SPMB:** https://penerimaan.usu.ac.id

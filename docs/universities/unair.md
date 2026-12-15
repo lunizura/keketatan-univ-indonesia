@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Airlangga (UNAIR)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Airlangga (UNAIR) didirikan pada tanggal 10 November 1954 di Surabaya, Jawa Timur. Berakar dari lembaga pendidikan kedokteran Hindia Belanda NIAS (Nederlandsch Indische Artsen School), UNAIR merupakan universitas riset terkemuka di kawasan timur Pulau Jawa dengan reputasi unggul di bidang ilmu kesehatan, sains alam, hukum, dan ilmu sosial humaniora.
 
 ---
@@ -7,10 +10,10 @@ Universitas Airlangga (UNAIR) didirikan pada tanggal 10 November 1954 di Surabay
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNAIR
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus A (Kedokteran & FKG), Kampus B (Dharmawangsa), Kampus C (Mulyorejo) Surabaya, serta PSDKU Banyuwangi
-- **Portal SPMB:** https://ppmemb.unair.ac.id
+- **Portal SPMB:** https://ppmb.unair.ac.id
 
 ---
 
@@ -34,6 +37,6 @@ Program studi sarjana di UNAIR memiliki persaingan yang sangat kompetitif, terut
 ## 3. Seleksi Mandiri Universitas Airlangga (SMUA)
 
 UNAIR menyelenggarakan seleksi mandiri (SMUA) melalui tiga skema utama:
-1. **SMUA Jalur Nilai UTBK:** Menggunakan skor UTBK resmi BPPP.
+1. **SMUA Jalur Nilai UTBK:** Menggunakan skor UTBK (periksa ketentuan resmi kampus/SNPMB).
 2. **SMUA Jalur Ujian Tulis Mandiri:** Ujian tulis CBT berbasis komputer di Kampus Surabaya dan kota mitra.
 3. **SMUA Jalur Prestasi:** Penelusuran bakat olimpiade sains, kepemimpinan siswa, dan prestasi keolahragaan/keagamaan.

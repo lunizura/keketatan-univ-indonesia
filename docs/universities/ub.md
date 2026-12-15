@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Brawijaya (UB)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Brawijaya (UB) didirikan pada tanggal 5 Januari 1963 di Kota Malang, Jawa Timur. UB secara konsisten tercatat sebagai perguruan tinggi negeri dengan jumlah pendaftar terbanyak di Indonesia dalam seleksi SNBP dan SNBT, seringkali melampaui 60.000 hingga 75.000 pendaftar setiap tahunnya.
 
 ---
@@ -7,7 +10,7 @@ Universitas Brawijaya (UB) didirikan pada tanggal 5 Januari 1963 di Kota Malang,
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UB
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Ketawanggede (Utama), Kampus Dieng (Puncak), dan PSDKU Kediri, Jawa Timur
 - **Portal SPMB:** https://selma.ub.ac.id

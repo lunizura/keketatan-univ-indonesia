@@ -1,6 +1,6 @@
 # Mekanisme dan Regulasi Seleksi Nasional Berdasarkan Prestasi (SNBP)
 
-Seleksi Nasional Berdasarkan Prestasi (SNBP) merupakan jalur seleksi penerimaan mahasiswa baru nasional terintegrasi yang dikelola oleh Balai Pengelolaan Pengujian Pendidikan (BPPP) Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. Jalur ini menggantikan sistem SNMPTN dengan pembaruan holistik yang menghargai prestasi akademik menyeluruh siswa.
+Seleksi Nasional Berdasarkan Prestasi (SNBP) merupakan jalur seleksi penerimaan mahasiswa baru nasional terintegrasi yang dikelola panitia SNPMB (ketentuan resmi: snpmb.id). Jalur ini menggantikan sistem SNMPTN dengan pembaruan holistik yang menghargai prestasi akademik menyeluruh siswa.
 
 ---
 

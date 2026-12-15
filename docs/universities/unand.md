@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Andalas (UNAND)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Andalas (UNAND) didirikan pada tanggal 23 Desember 1955 di Kota Padang, Sumatera Barat. Merupakan universitas negeri tertua di luar Pulau Jawa yang telah berstatus perguruan tinggi negeri badan hukum (PTN-BH), berpusat di Kampus Limau Manis seluas kurang lebih 500 hektar di perbukitan timur Padang.
 
 ---
@@ -7,7 +10,7 @@ Universitas Andalas (UNAND) didirikan pada tanggal 23 Desember 1955 di Kota Pada
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNAND
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Limau Manis, Pauh, Padang, Sumatera Barat
 - **Portal SPMB:** https://pmb.unand.ac.id

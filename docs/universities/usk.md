@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Syiah Kuala (USK)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Syiah Kuala (USK) didirikan pada tanggal 2 September 1961 di Kota Banda Aceh, Provinsi Aceh. Dikenal sebagai perguruan tinggi tertua di Serambi Mekkah dengan julukan "Jantong Hate Rakyat Aceh", USK berstatus perguruan tinggi negeri badan hukum (PTN-BH) berkedudukan di Darussalam, Banda Aceh.
 
 ---
@@ -7,7 +10,7 @@ Universitas Syiah Kuala (USK) didirikan pada tanggal 2 September 1961 di Kota Ba
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** USK
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Darussalam, Syiah Kuala, Banda Aceh, Aceh
 - **Portal SPMB:** https://penerimaan.usk.ac.id

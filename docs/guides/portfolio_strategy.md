@@ -1,6 +1,6 @@
 # Panduan Strategis Optimasi Portofolio Pilihan SNBP & SNBT
 
-Pemilihan program studi dalam seleksi nasional memerlukan strategi mitigasi risiko kuantitatif agar peluang kelulusan peserta dapat dioptimalkan tanpa mengorbankan minat dan potensi akademik.
+> Dataset di situs ini ilustratif (v1 Prototype), bukan resmi. Panduan ini memakai skala kanonis proyek: Sangat Ketat <2,50%, Ketat 2,50%-5,00%, Sedang >5,00%-10,00%, Terbuka >10,00% (rasio = round(peminat/daya tampung)). PTS tidak ikut SNBP/SNBT; PTS hanya pendaftaran mandiri terpisah. Aturan jumlah pilihan SNBT dan ketentuan lintas provinsi SNBP berubah per tahun - cek snpmb.id.
 
 ---
 
@@ -14,12 +14,12 @@ Dalam seleksi SNBP dan SNBT, setiap peserta berhak memilih hingga 2 program stud
 - **Tujuan:** Mengakomodasi aspirasi tertinggi peserta tanpa rasa penyesalan jika memiliki rekam jejak rapor atau skor uji coba yang kompetitif.
 
 ### Tingkat 2: Pilihan Realistis (Target Choice)
-- **Karakteristik:** Program studi dengan tingkat keketatan sedang ($3,00\% - 7,00\%$) dengan daya tampung yang memadai.
+- **Karakteristik:** Program studi dengan tingkat keketatan Ketat/Sedang ($2,50\% - 10,00\%$, relatif lebih longgar dari Pilihan 1) dengan daya tampung yang memadai.
 - **Alokasi:** Ditempatkan sebagai **Pilihan 2**.
 - **Tujuan:** Menjadi jaring pengaman utama dengan peluang keberhasilan realistis berdasarkan data historis peminat.
 
 ### Tingkat 3: Pilihan Pengaman (Safety Choice)
-- **Karakteristik:** Program studi vokasi terapan (D4) atau universitas regional dengan persentase keketatan $> 8,00\%$.
+- **Karakteristik:** Program studi vokasi terapan (D4) atau universitas regional dengan persentase keketatan Sedang/Terbuka ($> 5,00\%$; dataset ilustratif prototype ini hampir tidak memuat prodi >5%, jadi ambang ini untuk data resmi nyata).
 - **Alokasi:** Ditempatkan pada Pilihan 3 atau 4 (jika memanfaatkan opsi multi-jenjang).
 
 ---

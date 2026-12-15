@@ -45,6 +45,6 @@ body:
     id: proposed_data
     attributes:
       label: Corrected Values & Official Source Link
-      description: Provide the revised figures and include the official SNPMB BPPP or university admission URL.
+      description: Note: current figures are illustrative, not official. Provide the official SNPMB (snpmb.id) or university admission URL, track, and year for any proposed real figure.
     validations:
       required: true

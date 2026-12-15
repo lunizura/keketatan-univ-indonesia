@@ -1,6 +1,6 @@
 # Metodologi Penskoran Item Response Theory (IRT) & Panduan Skor UTBK-SNBT
 
-Ujian Tulis Berbasis Komputer Seleksi Nasional Berdasarkan Tes (UTBK-SNBT) diselenggarakan secara serentak di seluruh Indonesia oleh Balai Pengelolaan Pengujian Pendidikan (BPPP) Kemendikbudristek. Sistem evaluasi UTBK menggunakan model penskoran modern **Item Response Theory (IRT)** untuk mengukur kemampuan kognitif peserta secara objektif.
+Ujian Tulis Berbasis Komputer Seleksi Nasional Berdasarkan Tes (UTBK-SNBT) diselenggarakan secara serentak di seluruh Indonesia oleh panitia SNPMB (ketentuan resmi: snpmb.id). Sistem evaluasi UTBK menggunakan model penskoran modern **Item Response Theory (IRT)** untuk mengukur kemampuan kognitif peserta secara objektif.
 
 ---
 

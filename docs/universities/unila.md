@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Lampung (UNILA)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Lampung (UNILA) didirikan pada tanggal 23 September 1965 di Kota Bandar Lampung, Provinsi Lampung. Sebagai universitas negeri terkemuka di pintu gerbang Pulau Sumatera, institusi berstatus perguruan tinggi negeri badan layanan umum (PTN-BLU) ini berpusat di Kampus Hijau Gedung Meneng, Rajabasa.
 
 ---
@@ -7,7 +10,7 @@ Universitas Lampung (UNILA) didirikan pada tanggal 23 September 1965 di Kota Ban
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNILA
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Layanan Umum (PTN-BLU)
 - **Lokasi Kampus:** Kampus Gedung Meneng, Rajabasa, Bandar Lampung, Lampung
 - **Portal SPMB:** https://simanila.unila.ac.id

@@ -38,20 +38,20 @@ Di mana:
 
 ## 3. Matriks Interpretasi Tingkat Kompetisi
 
-Berdasarkan analisis statistik seleksi nasional di 50 universitas terkemuka di Indonesia:
+Skala kanonis proyek ini (bukan skala resmi SNPMB), diterapkan sama di hero, meter, pill, README, dan dataset ilustratif:
 
 | Kategori Keketatan | Rentang Persentase | Estimasi Rasio | Karakteristik Program Studi |
 |---|---|---|---|
-| **Hyper-Competitive** | $< 2,00\%$ | $> 1 : 50$ | Pendidikan Dokter, Ilmu Komputer/Informatika, Manajemen, Ilmu Komunikasi di PTN Klaster 1 |
-| **Highly Competitive** | $2,00\% - 5,00\%$ | $1 : 20 - 1 : 50$ | Farmasi, Psikologi, Teknik Sipil, Teknik Industri, Akuntansi, Ilmu Hukum |
-| **Competitive** | $5,00\% - 10,00\%$ | $1 : 10 - 1 : 20$ | Sains Dasar (Matematika, Kimia), Sastra, Arsitektur, Agribisnis |
-| **Moderate** | $> 10,00\%$ | $< 1 : 10$ | Program studi vokasi spesifik, program studi baru, atau kampus wilayah luar Jawa |
+| **Sangat Ketat** | $< 2,50\%$ | $> 1 : 40$ | Persaingan puncak dalam dataset ilustratif |
+| **Ketat** | $2,50\% - 5,00\%$ | $1 : 20 - 1 : 40$ | Persaingan tinggi |
+| **Sedang** | $> 5,00\% - 10,00\%$ | $1 : 10 - 1 : 20$ | Persaingan moderat |
+| **Terbuka** | $> 10,00\%$ | $< 1 : 10$ | Relatif terbuka |
 
 ---
 
 ## 4. Contoh Komputasi Kasus Nyata
 
-Sebagai ilustrasi komputasi pada seleksi SNBT:
+Sebagai contoh hitungan ilustratif (bukan data prodi nyata):
 - Program Studi: **S1 Kedokteran**
 - Daya Tampung: $50$ kursi
 - Peminat Tahun Sebelumnya: $3.850$ peserta
@@ -62,4 +62,4 @@ Perhitungan:
 2. **Rasio Persaingan:**
    $$N = \text{round}\left( \frac{3850}{50} \right) = 77 \implies 1 : 77$$
 
-Artinya, setiap 1 kursi yang diperebutkan diperebutkan oleh sekitar 77 peserta ujian, menempatkannya pada kategori **Hyper-Competitive**.
+Artinya, setiap 1 kursi yang diperebutkan diperebutkan oleh sekitar 77 peserta ujian, menempatkannya pada kategori **Sangat Ketat**.

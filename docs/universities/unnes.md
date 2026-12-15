@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Negeri Semarang (UNNES)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Negeri Semarang (UNNES) didirikan pada tahun 1965 (berakar dari IKIP Semarang) di Kota Semarang, Jawa Tengah. Berstatus perguruan tinggi negeri badan hukum (PTN-BH), UNNES mengusung visi sebagai universitas berwawasan konservasi dan bereputasi internasional, dengan kampus utama seluas lebih dari 100 hektar di Sekaran, Gunungpati.
 
 ---
@@ -7,7 +10,7 @@ Universitas Negeri Semarang (UNNES) didirikan pada tahun 1965 (berakar dari IKIP
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNNES
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Sekaran, Gunungpati, Semarang, Jawa Tengah
 - **Portal SPMB:** https://spmb.unnes.ac.id

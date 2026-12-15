@@ -1,7 +1,7 @@
-# Indeks & Kalkulator Keketatan Perguruan Tinggi Top Indonesia
-### Indonesian Top Universities Selectivity & Choice Portfolio Simulator (Top 50 PTN & PTS)
+# Prototype Indeks Keketatan Perguruan Tinggi Indonesia - Dataset Ilustratif (Bukan Resmi)
+### Illustrative Benchmark Dataset (v1 Prototype) - NOT official SNPMB data
 
-Repositori ini menyajikan basis data analitis dan platform visualisasi tingkat persaingan (keketatan), daya tampung, serta riwayat peminat program studi pada 50 Perguruan Tinggi Negeri (PTN) dan Perguruan Tinggi Swasta (PTS) terkemuka di Indonesia (35 PTN & 15 PTS) yang mencakup 5 wilayah kepulauan (Jawa, Sumatera, Kalimantan, Sulawesi, dan Bali-Nusa Tenggara) dengan total 295 program studi terdata untuk jalur SNBP, SNBT (UTBK), dan SPMB.
+> **Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi.** Semua angka daya tampung/peminat di repositori ini adalah contoh sintetis/benchmark untuk demonstrasi antarmuka dan simulator. Angka ini **bukan** data BPPP/SNPMB, **bukan** kompilasi portal resmi, dan tidak boleh dipakai untuk keputusan pendaftaran nyata. Verifikasi angka resmi di https://snpmb.id dan portal penerimaan kampus. SNBP/SNBT hanya untuk PTN (215 prodi ilustratif); 15 PTS (80 prodi) hanya ditampilkan terpisah sebagai contoh jalur mandiri ilustratif karena PTS tidak ikut SNBP/SNBT.
 
 [![CI](https://github.com/lunizura/keketatan-univ-indonesia/actions/workflows/ci.yml/badge.svg)](https://github.com/lunizura/keketatan-univ-indonesia/actions)
 [![Dataset](https://img.shields.io/badge/Dataset-295%20Prodi-blue.svg)](data/ptn_keketatan.json)
@@ -17,7 +17,7 @@ Repositori ini menyajikan basis data analitis dan platform visualisasi tingkat p
 
 <p align="center">
   <a href="https://lunizura.github.io/keketatan-univ-indonesia/">
-    <img src="assets/preview.png" alt="Indeks Keketatan Top 50 PTN & PTS Indonesia" width="100%">
+    <img src="assets/preview.png" alt="Prototype Indeks Keketatan - dataset ilustratif bukan resmi (pratinjau lama dapat menampilkan label lama)" width="100%">
   </a>
 </p>
 
@@ -28,11 +28,11 @@ Repositori ini menyajikan basis data analitis dan platform visualisasi tingkat p
 ### 1. Latar Belakang & Tujuan
 Setiap tahun, ratusan ribu calon mahasiswa baru menghadapi dilema dalam menentukan pilihan program studi pada seleksi nasional penerimaan mahasiswa baru (SNBP dan SNBT) serta seleksi perguruan tinggi swasta terkemuka. Ketimpangan informasi mengenai rasio persaingan nyata (*selectivity ratio*) kerap mengakibatkan pemilihan kombinasi jurusan yang terlalu berisiko (*high-risk portfolio*), ketiadaan jaring pengaman (*safety net*), atau urutan pilihan yang tidak realistis.
 
-Platform ini hadir untuk menyediakan transparansi berbasis data resmi (*open educational data*) agar calon mahasiswa dapat:
-- Mengetahui perbandingan riil antara kuota kursi yang tersedia dengan jumlah peminat tahun-tahun sebelumnya pada 50 kampus terbaik di Indonesia.
-- Mengidentifikasi jurusan-jurusan dengan tingkat persaingan paling ketat secara nasional maupun regional.
-- Membandingkan program studi sejenis lintas kampus PTN dan PTS (misal: Teknik Informatika di ITB vs UI vs UGM vs ITS vs Telkom University vs Binus University).
-- Mensimulasikan dan menguji kelayakan kombinasi Pilihan 1 dan Pilihan 2 secara objektif, termasuk strategi kombinasi hibrida (PTN + PTS) sebagai jaring pengaman berdaya saing tinggi.
+Prototype ini mendemonstrasikan cara calon mahasiswa dapat (dengan data resmi dari snpmb.id, bukan angka ilustratif di sini):
+- Membandingkan kuota kursi dengan jumlah peminat (di situs ini: angka ilustratif).
+- Mengidentifikasi jurusan dengan tingkat persaingan paling ketat dalam dataset ilustratif.
+- Membandingkan program studi sejenis lintas kampus: PTN pada SNBP/SNBT, PTS hanya pada bagian mandiri ilustratif terpisah (misal Ilmu Komputer UI/UGM/IPB vs Teknik Informatika ITB/ITS).
+- Mensimulasikan kombinasi Pilihan 1 dan Pilihan 2 PTN; PTS hanya sebagai pendaftaran mandiri terpisah di luar pasangan SNBP/SNBT.
 
 ---
 
@@ -44,14 +44,14 @@ Data diolah menggunakan dua metrik kuantitatif baku:
 $$\text{Keketatan} = \left( \frac{\text{Daya Tampung}}{\text{Jumlah Peminat Terakhir}} \right) \times 100\%$$
 *Semakin rendah persentasenya, semakin ketat persaingan dan semakin kecil probabilitas lolos.*
 
-Klasifikasi Tingkat Keketatan:
+Klasifikasi Tingkat Keketatan (skala kanonis proyek ini, bukan skala resmi SNPMB):
 - **Sangat Ketat:** $< 2.50\%$ (Persaingan puncak nasional, rasio di atas $1 : 40$).
 - **Ketat:** $2.50\% - 5.00\%$ (Persaingan tinggi, rasio sekitar $1 : 20$ hingga $1 : 40$).
-- **Sedang:** $5.01\% - 10.00\%$ (Persaingan moderat, rasio sekitar $1 : 10$ hingga $1 : 20$).
+- **Sedang:** $> 5.00\% - 10.00\%$ (Persaingan moderat, rasio sekitar $1 : 10$ hingga $1 : 20$).
 - **Terbuka:** $> 10.00\%$ (Peluang relatif lebih terbuka, rasio di bawah $1 : 10$).
 
 #### B. Rasio Persaingan (Competition Ratio)
-$$\text{Rasio} = 1 : \left\lceil \frac{\text{Jumlah Peminat}}{\text{Daya Tampung}} \right\rceil$$
+$$\text{Rasio} = 1 : \text{round}\left( \frac{\text{Jumlah Peminat}}{\text{Daya Tampung}} \right)$$
 *Contoh:* Rasio $1 : 55$ menandakan bahwa setiap 1 kursi daya tampung diperebutkan oleh 55 orang pendaftar.
 
 ---
@@ -72,7 +72,7 @@ Platform ini dilengkapi dengan basis dokumentasi komprehensif yang mencakup glos
 - [Analisis Disparitas Selektivitas Regional](docs/guides/regional_analysis.md): Kajian analitis komparatif tingkat keketatan antara klaster Pulau Jawa vs luar Pulau Jawa.
 
 #### C. Profil Selektivitas 26 Institusi Unggulan (`docs/universities/`)
-Profil institusional mendalam menyajikan ringkasan kelembagaan, tabel keketatan program studi terfavorit, serta informasi seleksi mandiri resmi:
+Profil institusional dengan tabel keketatan **ilustratif** (bukan resmi; nilai tabel dapat berbeda dari dataset dan tidak boleh dikutip sebagai data resmi):
 - **Jawa:**
   - [Universitas Indonesia (UI)](docs/universities/ui.md)
   - [Institut Teknologi Bandung (ITB)](docs/universities/itb.md)
@@ -112,89 +112,89 @@ Profil institusional mendalam menyajikan ringkasan kelembagaan, tabel keketatan 
 
 ### 4. Cakupan 50 Perguruan Tinggi Top Indonesia (35 PTN & 15 PTS)
 
-Basis data mencakup 50 institusi pendidikan tinggi terakreditasi Unggul di 5 wilayah nusantara:
+Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diverifikasi** dalam dataset ini (kolom akreditasi ditandai belum diverifikasi; periksa BAN-PT/LAM), jadi tidak ada klaim semua institusi/prodi berakreditasi Unggul:
 
 | No | Singkatan | Nama Lengkap Perguruan Tinggi | Tipe | Wilayah | Kota / Lokasi | Akreditasi | Status Klaster |
 | :---: | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
-| 1 | UI | Universitas Indonesia | PTN | Jawa | Depok | Unggul | PTN-BH |
-| 2 | ITB | Institut Teknologi Bandung | PTN | Jawa | Bandung | Unggul | PTN-BH |
-| 3 | UGM | Universitas Gadjah Mada | PTN | Jawa | Sleman / Yogyakarta | Unggul | PTN-BH |
-| 4 | IPB | IPB University | PTN | Jawa | Bogor | Unggul | PTN-BH |
-| 5 | UNAIR | Universitas Airlangga | PTN | Jawa | Surabaya | Unggul | PTN-BH |
-| 6 | ITS | Institut Teknologi Sepuluh Nopember | PTN | Jawa | Surabaya | Unggul | PTN-BH |
-| 7 | UNDIP | Universitas Diponegoro | PTN | Jawa | Semarang | Unggul | PTN-BH |
-| 8 | UB | Universitas Brawijaya | PTN | Jawa | Malang | Unggul | PTN-BH |
-| 9 | UNPAD | Universitas Padjadjaran | PTN | Jawa | Sumedang / Bandung | Unggul | PTN-BH |
-| 10 | UNS | Universitas Sebelas Maret | PTN | Jawa | Surakarta | Unggul | PTN-BH |
-| 11 | UPI | Universitas Pendidikan Indonesia | PTN | Jawa | Bandung | Unggul | PTN-BH |
-| 12 | UNSOED | Universitas Jenderal Soedirman | PTN | Jawa | Purwokerto | Unggul | PTN-BLU |
-| 13 | UNY | Universitas Negeri Yogyakarta | PTN | Jawa | Yogyakarta | Unggul | PTN-BH |
-| 14 | UNNES | Universitas Negeri Semarang | PTN | Jawa | Semarang | Unggul | PTN-BH |
-| 15 | UNESA | Universitas Negeri Surabaya | PTN | Jawa | Surabaya | Unggul | PTN-BH |
-| 16 | UM | Universitas Negeri Malang | PTN | Jawa | Malang | Unggul | PTN-BH |
-| 17 | UNJ | Universitas Negeri Jakarta | PTN | Jawa | Jakarta Timur | Unggul | PTN-BH |
-| 18 | UPNVJ | UPN Veteran Jakarta | PTN | Jawa | Jakarta Selatan | Unggul | PTN-BLU |
-| 19 | UPNVYK | UPN Veteran Yogyakarta | PTN | Jawa | Sleman | Unggul | PTN-BLU |
-| 20 | UPNVJT | UPN Veteran Jawa Timur | PTN | Jawa | Surabaya | Unggul | PTN-BLU |
-| 21 | UNTIRTA | Universitas Sultan Ageng Tirtayasa | PTN | Jawa | Serang | Unggul | PTN-BLU |
-| 22 | USU | Universitas Sumatera Utara | PTN | Sumatera | Medan | Unggul | PTN-BH |
-| 23 | UNAND | Universitas Andalas | PTN | Sumatera | Padang | Unggul | PTN-BH |
-| 24 | UNSRI | Universitas Sriwijaya | PTN | Sumatera | Palembang / Indralaya | Unggul | PTN-BH |
-| 25 | UNILA | Universitas Lampung | PTN | Sumatera | Bandar Lampung | Unggul | PTN-BLU |
-| 26 | UNP | Universitas Negeri Padang | PTN | Sumatera | Padang | Unggul | PTN-BH |
-| 27 | USK | Universitas Syiah Kuala | PTN | Sumatera | Banda Aceh | Unggul | PTN-BH |
-| 28 | UNRI | Universitas Riau | PTN | Sumatera | Pekanbaru | Unggul | PTN-BLU |
-| 29 | UNMUL | Universitas Mulawarman | PTN | Kalimantan | Samarinda | Unggul | PTN-BLU |
-| 30 | ULM | Universitas Lambung Mangkurat | PTN | Kalimantan | Banjarmasin | Unggul | PTN-BLU |
-| 31 | UNTAN | Universitas Tanjungpura | PTN | Kalimantan | Pontianak | Unggul | PTN-BLU |
-| 32 | UNHAS | Universitas Hasanuddin | PTN | Sulawesi | Makassar | Unggul | PTN-BH |
-| 33 | UNSRAT | Universitas Sam Ratulangi | PTN | Sulawesi | Manado | Unggul | PTN-BLU |
-| 34 | UNUD | Universitas Udayana | PTN | Bali-Nusa Tenggara | Badung / Denpasar | Unggul | PTN-BLU |
-| 35 | UNRAM | Universitas Mataram | PTN | Bali-Nusa Tenggara | Mataram | Unggul | PTN-BLU |
-| 36 | TELKOM | Telkom University | PTS | Jawa | Bandung | Unggul | PTS Unggul |
-| 37 | BINUS | Bina Nusantara University | PTS | Jawa | Jakarta Barat | Unggul | PTS Unggul |
-| 38 | UII | Universitas Islam Indonesia | PTS | Jawa | Sleman | Unggul | PTS Unggul |
-| 39 | UMY | Universitas Muhammadiyah Yogyakarta | PTS | Jawa | Bantul | Unggul | PTS Unggul |
-| 40 | UNPAR | Universitas Katolik Parahyangan | PTS | Jawa | Bandung | Unggul | PTS Unggul |
-| 41 | ATMAJAYA | Unika Atma Jaya | PTS | Jawa | Jakarta Selatan | Unggul | PTS Unggul |
-| 42 | UPH | Universitas Pelita Harapan | PTS | Jawa | Tangerang | Unggul | PTS Unggul |
-| 43 | TRISAKTI | Universitas Trisakti | PTS | Jawa | Jakarta Barat | Unggul | PTS Unggul |
-| 44 | UNTAR | Universitas Tarumanagara | PTS | Jawa | Jakarta Barat | Unggul | PTS Unggul |
-| 45 | UMN | Universitas Multimedia Nusantara | PTS | Jawa | Tangerang | Unggul | PTS Unggul |
-| 46 | PETRA | Universitas Kristen Petra | PTS | Jawa | Surabaya | Unggul | PTS Unggul |
-| 47 | UMS | Universitas Muhammadiyah Surakarta | PTS | Jawa | Surakarta | Unggul | PTS Unggul |
-| 48 | PRESUNIV | President University | PTS | Jawa | Cikarang | Unggul | PTS Unggul |
-| 49 | USD | Universitas Sanata Dharma | PTS | Jawa | Sleman / Yogyakarta | Unggul | PTS Unggul |
-| 50 | MERCU | Universitas Mercu Buana | PTS | Jawa | Jakarta Barat | Unggul | PTS Unggul |
+| 1 | UI | Universitas Indonesia | PTN | Jawa | Depok | belum diverifikasi | PTN-BH |
+| 2 | ITB | Institut Teknologi Bandung | PTN | Jawa | Bandung | belum diverifikasi | PTN-BH |
+| 3 | UGM | Universitas Gadjah Mada | PTN | Jawa | Sleman / Yogyakarta | belum diverifikasi | PTN-BH |
+| 4 | IPB | IPB University | PTN | Jawa | Bogor | belum diverifikasi | PTN-BH |
+| 5 | UNAIR | Universitas Airlangga | PTN | Jawa | Surabaya | belum diverifikasi | PTN-BH |
+| 6 | ITS | Institut Teknologi Sepuluh Nopember | PTN | Jawa | Surabaya | belum diverifikasi | PTN-BH |
+| 7 | UNDIP | Universitas Diponegoro | PTN | Jawa | Semarang | belum diverifikasi | PTN-BH |
+| 8 | UB | Universitas Brawijaya | PTN | Jawa | Malang | belum diverifikasi | PTN-BH |
+| 9 | UNPAD | Universitas Padjadjaran | PTN | Jawa | Sumedang / Bandung | belum diverifikasi | PTN-BH |
+| 10 | UNS | Universitas Sebelas Maret | PTN | Jawa | Surakarta | belum diverifikasi | PTN-BH |
+| 11 | UPI | Universitas Pendidikan Indonesia | PTN | Jawa | Bandung | belum diverifikasi | PTN-BH |
+| 12 | UNSOED | Universitas Jenderal Soedirman | PTN | Jawa | Purwokerto | belum diverifikasi | PTN-BLU |
+| 13 | UNY | Universitas Negeri Yogyakarta | PTN | Jawa | Yogyakarta | belum diverifikasi | PTN-BH |
+| 14 | UNNES | Universitas Negeri Semarang | PTN | Jawa | Semarang | belum diverifikasi | PTN-BH |
+| 15 | UNESA | Universitas Negeri Surabaya | PTN | Jawa | Surabaya | belum diverifikasi | PTN-BH |
+| 16 | UM | Universitas Negeri Malang | PTN | Jawa | Malang | belum diverifikasi | PTN-BH |
+| 17 | UNJ | Universitas Negeri Jakarta | PTN | Jawa | Jakarta Timur | belum diverifikasi | PTN-BH |
+| 18 | UPNVJ | UPN Veteran Jakarta | PTN | Jawa | Jakarta Selatan | belum diverifikasi | PTN-BLU |
+| 19 | UPNVYK | UPN Veteran Yogyakarta | PTN | Jawa | Sleman | belum diverifikasi | PTN-BLU |
+| 20 | UPNVJT | UPN Veteran Jawa Timur | PTN | Jawa | Surabaya | belum diverifikasi | PTN-BLU |
+| 21 | UNTIRTA | Universitas Sultan Ageng Tirtayasa | PTN | Jawa | Serang | belum diverifikasi | PTN-BLU |
+| 22 | USU | Universitas Sumatera Utara | PTN | Sumatera | Medan | belum diverifikasi | PTN-BH |
+| 23 | UNAND | Universitas Andalas | PTN | Sumatera | Padang | belum diverifikasi | PTN-BH |
+| 24 | UNSRI | Universitas Sriwijaya | PTN | Sumatera | Palembang / Indralaya | belum diverifikasi | PTN-BH |
+| 25 | UNILA | Universitas Lampung | PTN | Sumatera | Bandar Lampung | belum diverifikasi | PTN-BLU |
+| 26 | UNP | Universitas Negeri Padang | PTN | Sumatera | Padang | belum diverifikasi | PTN-BH |
+| 27 | USK | Universitas Syiah Kuala | PTN | Sumatera | Banda Aceh | belum diverifikasi | PTN-BH |
+| 28 | UNRI | Universitas Riau | PTN | Sumatera | Pekanbaru | belum diverifikasi | PTN-BLU |
+| 29 | UNMUL | Universitas Mulawarman | PTN | Kalimantan | Samarinda | belum diverifikasi | PTN-BLU |
+| 30 | ULM | Universitas Lambung Mangkurat | PTN | Kalimantan | Banjarmasin | belum diverifikasi | PTN-BLU |
+| 31 | UNTAN | Universitas Tanjungpura | PTN | Kalimantan | Pontianak | belum diverifikasi | PTN-BLU |
+| 32 | UNHAS | Universitas Hasanuddin | PTN | Sulawesi | Makassar | belum diverifikasi | PTN-BH |
+| 33 | UNSRAT | Universitas Sam Ratulangi | PTN | Sulawesi | Manado | belum diverifikasi | PTN-BLU |
+| 34 | UNUD | Universitas Udayana | PTN | Bali-Nusa Tenggara | Badung / Denpasar | belum diverifikasi | PTN-BLU |
+| 35 | UNRAM | Universitas Mataram | PTN | Bali-Nusa Tenggara | Mataram | belum diverifikasi | PTN-BLU |
+| 36 | TELKOM | Telkom University | PTS | Jawa | Bandung | belum diverifikasi | PTS (mandiri ilustratif) |
+| 37 | BINUS | Bina Nusantara University | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
+| 38 | UII | Universitas Islam Indonesia | PTS | Jawa | Sleman | belum diverifikasi | PTS (mandiri ilustratif) |
+| 39 | UMY | Universitas Muhammadiyah Yogyakarta | PTS | Jawa | Bantul | belum diverifikasi | PTS (mandiri ilustratif) |
+| 40 | UNPAR | Universitas Katolik Parahyangan | PTS | Jawa | Bandung | belum diverifikasi | PTS (mandiri ilustratif) |
+| 41 | ATMAJAYA | Unika Atma Jaya | PTS | Jawa | Jakarta Selatan | belum diverifikasi | PTS (mandiri ilustratif) |
+| 42 | UPH | Universitas Pelita Harapan | PTS | Jawa | Tangerang | belum diverifikasi | PTS (mandiri ilustratif) |
+| 43 | TRISAKTI | Universitas Trisakti | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
+| 44 | UNTAR | Universitas Tarumanagara | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
+| 45 | UMN | Universitas Multimedia Nusantara | PTS | Jawa | Tangerang | belum diverifikasi | PTS (mandiri ilustratif) |
+| 46 | PETRA | Universitas Kristen Petra | PTS | Jawa | Surabaya | belum diverifikasi | PTS (mandiri ilustratif) |
+| 47 | UMS | Universitas Muhammadiyah Surakarta | PTS | Jawa | Surakarta | belum diverifikasi | PTS (mandiri ilustratif) |
+| 48 | PRESUNIV | President University | PTS | Jawa | Cikarang | belum diverifikasi | PTS (mandiri ilustratif) |
+| 49 | USD | Universitas Sanata Dharma | PTS | Jawa | Sleman / Yogyakarta | belum diverifikasi | PTS (mandiri ilustratif) |
+| 50 | MERCU | Universitas Mercu Buana | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
 
 ---
 
 ### 5. Fitur Utama Platform
 
 1. **Peringkat Terketat Nasional (National Leaderboard):**
-   - Menampilkan Top 50 jurusan dengan tingkat keketatan paling kompetitif di Indonesia.
+   - Menampilkan 50 jurusan teratas dalam dataset ilustratif. SNBP/SNBT: PTN saja; PTS hanya pada tab Mandiri PTS (Ilustratif).
    - Filter dinamis berdasarkan:
      - Jalur seleksi (SNBT vs SNBP).
      - Rumpun keilmuan (Saintek vs Soshum).
-     - Tipe institusi (Semua, Hanya PTN, Hanya PTS).
+     - Jalur menentukan tipe: SNBP/SNBT = PTN saja, Mandiri = PTS saja.
      - Wilayah geografis (Semua, Jawa, Sumatera, Kalimantan, Sulawesi, Bali-Nusa Tenggara).
    - Lencana status visual PTN/PTS dan tag wilayah untuk setiap baris data.
 
 2. **Komparasi Antar-Kampus (Head-to-Head Comparison):**
-   - Membandingkan kuota daya tampung, peminat, dan rasio persaingan program studi sejenis di 50 universitas.
+   - Membandingkan angka ilustratif program studi sejenis; SNBP/SNBT hanya PTN, PTS hanya mandiri ilustratif.
    - Visualisasi kartu ringkasan komparasi lengkap dengan indikator kampus terketat versus kampus paling rasional/terbuka.
 
 3. **Kalkulator & Simulator Strategi Portofolio (Choice Portfolio Simulator):**
-   - Menguji kombinasi Pilihan 1 dan Pilihan 2 calon mahasiswa dari seluruh 50 kampus.
+   - Menguji kombinasi Pilihan 1 dan Pilihan 2 PTN; PTS hanya sebagai mandiri terpisah.
    - Deteksi otomatis profil risiko:
      - *Risiko Ekstrem:* Kedua pilihan berkeketatan $< 2.5\%$.
      - *Urutan Terbalik:* Pilihan 2 justru memiliki persaingan lebih ketat daripada Pilihan 1.
-     - *Strategi Hibrida Berimbang:* Pilihan 1 PTN bergengsi dikombinasikan dengan Pilihan 2 PTS Unggul sebagai jaring pengaman berkualitas tinggi.
-   - Dilengkapi preset siap pakai (Teknik Hibrida PTN-PTS, Kedokteran Hibrida PTN-PTS, dan kombinasi murni PTN).
+     - *PTN + PTS mandiri terpisah:* PTS bukan Pilihan 2 SNBP/SNBT; urutan terbalik tetap diperingatkan, dan pilihan ganda tidak pernah disebut ideal.
+   - Dilengkapi preset siap pakai, termasuk contoh PTN + PTS mandiri terpisah dan preset Seimbang yang tidak terbalik.
 
 4. **Direktori Jelajah & Modal Detail:**
    - Filter komprehensif berdasarkan rumpun, wilayah geografis, tipe institusi, kampus spesifik, dan rentang keketatan.
-   - Modal detail program studi dengan grafik tren riwayat peminat 3 tahun terakhir (2022, 2023, 2024), kurikulum inti, prospek karir lulusan, serta tautan portal SPMB resmi institusi.
+   - Modal detail dengan riwayat peminat ilustratif (IPB Kedokteran hanya 2024; tidak ada riwayat 2022-2023), kurikulum inti, prospek karir, serta tautan portal penerimaan institusi.
 
 5. **Dukungan Dwibahasa Penuh:**
    - Beralih antara Bahasa Indonesia dan English secara instan dengan sinkronisasi parameter URL (`?lang=en` atau `?lang=id`).
@@ -204,12 +204,12 @@ Basis data mencakup 50 institusi pendidikan tinggi terakreditasi Unggul di 5 wil
 ### 6. Struktur Berkas & Data Terbuka (Open Data)
 
 Dataset disediakan secara terbuka dan terstandardisasi dalam beberapa format:
-- `data/ptn_keketatan.json`: Dataset format JSON lengkap mencakup 295 prodi pada 50 universitas.
+- `data/ptn_keketatan.json`: Dataset ilustratif 295 prodi (215 PTN SNBP/SNBT ilustratif + 80 PTS mandiri ilustratif, tanpa field snbp/snbt untuk PTS). Kode adalah `kode_ilustratif` unik, bukan kode prodi resmi.
 - `data/ptn_keketatan.js`: Format JavaScript runtime siap pakai untuk antarmuka web statis.
 - `data/ptn_keketatan.csv`: Format tabular CSV untuk analisis statistik, Google Sheets, dan pandas.
-- `data/selectivity_deciles.json`: Distribusi desil dan metrik kuartil nasional untuk SNBP dan SNBT.
+- `data/selectivity_deciles.json`: Desil ilustratif SNBP/SNBT khusus PTN, plus desil mandiri PTS terpisah.
 - `data/metadata.json`: Metadata pembaruan, total entri institusi dan program studi, serta lisensi.
-- `scripts/build_ptn_dataset.py`: Skrip otomasi Python untuk kompilasi dan regenerasi dataset.
+- `scripts/build_ptn_dataset.py`: Skrip regenerasi dataset ilustratif (bukan pengunduh data resmi).
 - `scripts/export_selectivity_deciles.py`: Skrip kalkulasi distribusi desil dan ringkasan eksekutif.
 
 ---
@@ -221,13 +221,15 @@ Antarmuka web (`index.html`) mengadopsi standar visual jurnalisme data institusi
 - **Tipografi Dual-Engine:** Menggunakan `Plus Jakarta Sans` untuk judul dan teks naratif, serta `JetBrains Mono` (`font-variant-numeric: tabular-nums`) untuk penyelarasan data kuota, pendaftar, dan rasio.
 - **Medali Peringkat & Indikator Kepadatan Persaingan:** Peringkat Top 3 dilengkapi medali emas, perak, dan perunggu. Rasio persaingan (1 : N) dilengkapi meteran batang horizontal interaktif yang merefleksikan tingkat risiko kursi secara visual.
 - **Kartu Evaluasi Strategi Cerdas:** Hasil simulasi portofolio disajikan dengan garis batas aksen warna, indikator status risiko, dan rekomendasi mitigasi pemilihan program studi.
-- **Bebas Ketergantungan Eksternal Berat:** Dijalankan secara mandiri dengan performa tinggi.
+- **Ketergantungan eksternal (jujur):** situs memakai Tailwind Play CDN 3.4.17 (compiler JIT di browser, butuh `unsafe-eval`) dan Google Fonts, jadi klaim zero-heavy-dependencies tidak benar. CDN Tailwind tidak mengirim header CORS sehingga SRI tidak dapat dipasang tanpa memblokir skrip; CSP meta membatasi sumber skrip. Perbaikan jangka panjang: build Tailwind statis terkompilasi yang divendor.
 
 ---
 
 ## English
 
 ### 1. Overview & Educational Context
+> **Illustrative Benchmark Dataset (v1 Prototype): all figures are synthetic demonstration data, not official SNPMB data.**
+
 Every academic cycle, hundreds of thousands of prospective students across Indonesia navigate admissions for top public universities (PTN) via national tracks (SNBP achievement track and SNBT computer-based entrance examination) as well as premier private institutions (PTS) via their respective entrance mechanisms.
 
 Information asymmetry often leads students to select poorly calibrated choice pairs (such as placing two ultra-selective programs in both slots or omitting safety nets), resulting in unnecessary rejection across both options. This platform bridges that gap by providing transparent, structured analytics on university selectivity ratios, historical applicant trajectories, and portfolio risk calibration across 50 top universities (35 PTN & 15 PTS) spanning 5 major Indonesian island regions.
@@ -242,21 +244,21 @@ Selectivity is modeled using two standard quantitative metrics:
 $$\text{Selectivity Rate} = \left( \frac{\text{Quota (Daya Tampung)}}{\text{Applicants (Peminat)}} \right) \times 100\%$$
 *A lower percentage indicates a more selective and fiercely contested academic program.*
 
-Classification Thresholds:
+Classification Thresholds (canonical project scale, not an official SNPMB scale):
 - **Very Competitive:** $< 2.50\%$ (National peak competition, applicant-to-quota ratio $> 1 : 40$).
 - **Competitive:** $2.50\% - 5.00\%$ (High competition, ratio between $1 : 20$ and $1 : 40$).
-- **Moderate:** $5.01\% - 10.00\%$ (Balanced competition, ratio between $1 : 10$ and $1 : 20$).
+- **Moderate:** $> 5.00\% - 10.00\%$ (Balanced competition, ratio between $1 : 10$ and $1 : 20$).
 - **Open / Accessible:** $> 10.00\%$ (More accessible, ratio $< 1 : 10$).
 
 #### B. Competition Ratio
-$$\text{Competition Ratio} = 1 : \left\lceil \frac{\text{Applicants}}{\text{Quota}} \right\rceil$$
+$$\text{Competition Ratio} = 1 : \text{round}\left( \frac{\text{Applicants}}{\text{Quota}} \right)$$
 *Example:* A $1 : 55$ ratio implies that 55 applicants compete for a single available seat.
 
 ---
 
 ### 3. Nationwide Institutional Scope
 
-The dataset covers 50 accredited top higher education institutions across 5 geographical zones:
+The illustrative dataset covers 50 institutions across 5 geographical zones. Accreditation is not verified in this dataset:
 - **Java (Jawa):** 21 PTN (UI, ITB, UGM, IPB, UNAIR, ITS, UNDIP, UB, UNPAD, UNS, UPI, UNSOED, UNY, UNNES, UNESA, UM, UNJ, UPNVJ, UPNVYK, UPNVJT, UNTIRTA) and 15 PTS (Telkom University, Binus University, UII, UMY, UNPAR, Atma Jaya, UPH, Trisakti, Untar, UMN, Petra Christian University, UMS, President University, Sanata Dharma, Mercu Buana).
 - **Sumatra:** 7 PTN (USU, UNAND, UNSRI, UNILA, UNP, USK, UNRI).
 - **Kalimantan:** 3 PTN (UNMUL, ULM, UNTAN).
@@ -267,10 +269,10 @@ The dataset covers 50 accredited top higher education institutions across 5 geog
 
 ### 4. Key Platform Capabilities
 
-- **National Selectivity Leaderboard:** Top 50 most competitive academic programs nationwide, filterable by admission track (SNBT vs SNBP), scientific cluster (Science & Technology vs Social Sciences & Humanities), institution type (All, PTN Only, PTS Only), and geographical region.
-- **Multi-Campus Head-to-Head Comparison:** Direct cross-university evaluation of equivalent majors across all 50 public and private universities.
-- **Choice Portfolio Risk Simulator:** Intelligent heuristic algorithm that evaluates two-choice applications to detect inverted selectivity orders, over-concentration of risk, and hybrid PTN-PTS safety net strategies.
-- **Searchable Directory & Historical Breakdown:** Interactive program lookup with 3-year applicant trend graphs (2022-2024), curriculum focuses, career outlooks, and direct links to official SPMB admission portals.
+- **Illustrative Leaderboard:** SNBP/SNBT views are PTN-only; PTS appears only in the separate Independent PTS (Illustrative) view.
+- **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under independent-admission illustrative data.
+- **Choice Portfolio Simulator:** Detects duplicate choices, inverted order (including PTN+PTS), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2.
+- **Directory:** Illustrative applicant history (IPB Medicine 2024 only) and links to university admission portals.
 - **Full Bilingual Support:** Real-time localization between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`).
 - **Open Data Distribution:** Machine-readable datasets exported in JSON and CSV for researchers, educators, and prospective applicants.
 
@@ -283,13 +285,13 @@ The interactive platform (`index.html`) implements institutional data-journalism
 - **Dual-Engine Typography:** Utilizes `Plus Jakarta Sans` for editorial typography and `JetBrains Mono` (`font-variant-numeric: tabular-nums`) for tabular number alignment across quotas, applicants, and percentages.
 - **Rank Medallions & Inline Competition Density Meters:** Top 3 leaderboard entries feature gold, silver, and bronze medallions. Competition ratios (1 : N) feature dynamic horizontal density progress bars.
 - **Intelligent Strategy Assessment Card:** Portfolio simulation outcomes are delivered with colored status accents, risk level gauges, and actionable strategic advice.
-- **Zero Heavy Dependencies:** Clean, standalone runtime without external framework overhead.
+- **External dependencies (honest):** Tailwind Play CDN 3.4.17 (in-browser JIT, requires unsafe-eval) plus Google Fonts; not zero-dependency. That CDN sends no CORS headers, so SRI would block the script; a meta CSP restricts script sources. Long-term fix: vendored precompiled Tailwind.
 
 ---
 
 ### 6. Data Citation & License
 
-- **Data Attribution:** Compiled from official figures released by the National Selection Committee for Higher Education (Balai Pengelolaan Pengujian Pendidikan / BPPP SNPMB, Ministry of Education, Culture, Research, and Technology) and official admissions portals of all 50 featured institutions.
-- **License:** Released under the [MIT License](LICENSE) for open educational and public research use.
+- **Data provenance:** Illustrative Benchmark Dataset (v1 Prototype), hand-authored synthetic benchmark figures. NOT compiled from BPPP/SNPMB or university portals. Official figures: https://snpmb.id
+- **License:** Code and illustrative dataset under the [MIT License](LICENSE). The dataset contains no official admissions data.
 
-> **Unofficial / tidak resmi:** not affiliated with the university or SNPMB. Admissions data © the respective institutions (attributed to source); the MIT licence covers this site's code and original compilation only. Always verify figures on the official portal.
+> **Unofficial / tidak resmi:** not affiliated with any university or SNPMB. All figures are illustrative; always verify on the official portal before applying.

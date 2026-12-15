@@ -52,4 +52,4 @@ All 7 test cases must pass with `OK` status.
    git checkout -b docs/add-admissions-glossary
    ```
 2. Verify all modifications locally using the test suite.
-3. Reference official SNPMB BPPP Kemendikbudristek (`snpmb.bppp.kemdikbud.go.id`) or university admissions portals for data source citations.
+3. The current dataset is illustrative (v1 Prototype), not official. For any future real-data contribution, cite the official SNPMB portal (https://snpmb.id) or university admissions page with access date, track, and year; never present illustrative figures as official.

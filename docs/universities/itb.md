@@ -1,5 +1,8 @@
 # Profil Selektivitas: Institut Teknologi Bandung (ITB)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Institut Teknologi Bandung (ITB) merupakan perguruan tinggi teknik pertama di Indonesia yang berakar dari Technische Hoogeschool te Bandoeng (THB) tahun 1920. Berpusat di Kampus Ganesha, Bandung, serta memiliki kampus regional di Jatinangor dan Cirebon, ITB memimpin pengembangan sains fundamental, rekayasa teknologi presisi, dan seni rupa/desain di tingkat Asia Pasifik.
 
 ---
@@ -7,7 +10,7 @@ Institut Teknologi Bandung (ITB) merupakan perguruan tinggi teknik pertama di In
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** ITB
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Ganesha (Bandung), Kampus Jatinangor (Sumedang), Kampus Cirebon
 - **Portal SPMB:** https://admission.itb.ac.id

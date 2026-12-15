@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Sam Ratulangi (UNSRAT)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Sam Ratulangi (UNSRAT) didirikan pada tanggal 14 September 1965 di Kota Manado, Sulawesi Utara. Mengabadikan nama pahlawan nasional Dr. Gerungan Saul Samuel Jacob Ratulangi, universitas berstatus perguruan tinggi negeri badan layanan umum (PTN-BLU) ini berpusat di Kampus Bahu, Manado, dengan keunggulan strategis di bidang kelautan dan pasifik.
 
 ---
@@ -7,7 +10,7 @@ Universitas Sam Ratulangi (UNSRAT) didirikan pada tanggal 14 September 1965 di K
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNSRAT
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Layanan Umum (PTN-BLU)
 - **Lokasi Kampus:** Kampus Bahu, Malalayang, Manado, Sulawesi Utara
 - **Portal SPMB:** https://pmb.unsrat.ac.id

@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Diponegoro (UNDIP)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Diponegoro (UNDIP) didirikan pada tanggal 9 Januari 1957 di Semarang, Jawa Tengah. Berpusat di Kampus Tembalang dan Kampus Pleburan, UNDIP merupakan salah satu perguruan tinggi riset terkemuka di Indonesia dengan keunggulan komparatif pada Pola Ilmiah Pokok (PIP) pengembangan ilmu pengetahuan maritim dan sumber daya pesisir pantai tropis.
 
 ---
@@ -7,7 +10,7 @@ Universitas Diponegoro (UNDIP) didirikan pada tanggal 9 Januari 1957 di Semarang
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNDIP
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Tembalang (Utama) dan Kampus Pleburan, Semarang, Jawa Tengah
 - **Portal SPMB:** https://pmb.undip.ac.id

@@ -81,9 +81,10 @@ class TestDatasetIntegrity(unittest.TestCase):
         self.assertEqual(regions, expected_regions, "Must cover all 5 designated Nusantara regions")
 
     def test_mathematical_metrics(self):
-        """Verify selectivity rate and competition ratio formulas."""
+        """Verify selectivity rate and competition ratio formulas (ratio = round)."""
         for item in self.dataset_json:
-            for track in ["snbp", "snbt"]:
+            tracks = ["mandiri"] if item["ptn_tipe"] == "PTS" else ["snbp", "snbt"]
+            for track in tracks:
                 data = item[track]
                 kuota = data["daya_tampung"]
                 peminat = data["peminat"]
@@ -115,12 +116,15 @@ class TestDatasetIntegrity(unittest.TestCase):
             self.assertTrue(len(karir.get("id", [])) >= 2, f"{item['id']} missing Indonesian career prospects")
             self.assertTrue(len(karir.get("en", [])) >= 2, f"{item['id']} missing English career prospects")
 
-            for track in ["snbp", "snbt"]:
+            tracks = ["mandiri"] if item["ptn_tipe"] == "PTS" else ["snbp", "snbt"]
+            for track in tracks:
                 riwayat = item[track].get("riwayat_peminat", {})
-                self.assertIn("2022", riwayat)
-                self.assertIn("2023", riwayat)
                 self.assertIn("2024", riwayat)
                 self.assertGreater(riwayat["2024"], 0)
+                if item["id"] == "ipb-kedokteran":
+                    # New program: fabricated 2022-2023 history must not return.
+                    self.assertNotIn("2022", riwayat)
+                    self.assertNotIn("2023", riwayat)
 
 
 class TestUIElements(unittest.TestCase):
@@ -160,6 +164,7 @@ class TestUIElements(unittest.TestCase):
             # Leaderboard Elements
             "lb-track-snbt",
             "lb-track-snbp",
+            "lb-track-mandiri",
             "lb-tipe-select",
             "lb-wilayah-select",
             "lb-rumpun-select",
@@ -168,6 +173,7 @@ class TestUIElements(unittest.TestCase):
             "compare-prodi-select",
             "comp-track-snbt",
             "comp-track-snbp",
+            "comp-track-mandiri",
             "compare-results-container",
             # Simulator Elements
             "sim-p1-ptn",
@@ -203,6 +209,77 @@ class TestUIElements(unittest.TestCase):
         """Ensure both ID and EN dictionaries contain essential translation keys."""
         for key in ["announcement_text", "nav_title", "hero_title", "tab_leaderboard", "tab_compare", "tab_simulator", "tab_directory"]:
             self.assertIn(f'{key}:', self.html, f"Missing translation key {key} in index.html I18N")
+
+
+class TestHonestyAndSeparation(unittest.TestCase):
+    """Illustrative-dataset honesty, PTS separation, canonical thresholds."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(DATA_DIR, "ptn_keketatan.json"), encoding="utf-8") as f:
+            cls.rows = json.load(f)
+        with open(os.path.join(DATA_DIR, "metadata.json"), encoding="utf-8") as f:
+            cls.metadata = json.load(f)
+        with open(os.path.join(DATA_DIR, "selectivity_deciles.json"), encoding="utf-8") as f:
+            cls.deciles = json.load(f)
+        with open(INDEX_HTML, encoding="utf-8") as f:
+            cls.html = f.read()
+        with open(README_MD, encoding="utf-8") as f:
+            cls.readme = f.read()
+
+    def test_unique_illustrative_codes(self):
+        codes = [r["kode_ilustratif"] for r in self.rows]
+        self.assertEqual(len(codes), len(set(codes)), "kode_ilustratif must be unique")
+        self.assertTrue(all(c.startswith("ILU-") for c in codes))
+        self.assertTrue(all("kode_prodi" not in r for r in self.rows))
+
+    def test_pts_separated_from_snbp_snbt(self):
+        for r in self.rows:
+            if r["ptn_tipe"] == "PTS":
+                self.assertNotIn("snbp", r); self.assertNotIn("snbt", r)
+                self.assertIn("mandiri", r)
+            else:
+                self.assertIn("snbp", r); self.assertIn("snbt", r); self.assertNotIn("mandiri", r)
+        self.assertEqual(self.deciles["snbp"]["overall"]["sample_size"], 215)
+        self.assertEqual(self.deciles["snbt"]["overall"]["sample_size"], 215)
+        self.assertEqual(self.deciles["mandiri_pts_illustrative"]["overall"]["sample_size"], 80)
+
+    def test_canonical_thresholds(self):
+        def expected(pct):
+            if pct < 2.50: return "Sangat Ketat"
+            if pct <= 5.00: return "Ketat"
+            if pct <= 10.00: return "Sedang"
+            return "Terbuka"
+        for r in self.rows:
+            for track in (["mandiri"] if r["ptn_tipe"] == "PTS" else ["snbp", "snbt"]):
+                d = r[track]
+                self.assertEqual(d["kategori"], expected(d["keketatan_persen"]), r["id"])
+        for surface in (self.html, self.readme):
+            self.assertIn("2.50", surface)
+            self.assertNotIn("Ekstrem (&lt; 1.5%)", surface)
+            self.assertNotIn("lceil", surface)  # ratio is round, not ceil
+
+    def test_no_official_dataset_claims(self):
+        self.assertIn("Illustrative", self.metadata["title"])
+        self.assertIn("bukan resmi", self.html)
+        self.assertNotIn("Zero emojis policy enforced", self.html)
+        self.assertNotIn("Basis Data Resmi", self.html)
+        self.assertNotIn("Compiled from official figures", self.readme)
+        self.assertTrue(all(r["akreditasi_prodi"] == "belum diverifikasi" for r in self.rows))
+
+    def test_simulator_logic_guards(self):
+        # Duplicate and inverted checks must precede any hybrid/balanced praise.
+        self.assertLess(self.html.index("isDuplicate"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
+        self.assertLess(self.html.index("isInverted"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
+        self.assertIn("uns-ilmu-hukum", self.html)  # balanced preset, not inverted
+        self.assertNotIn("ui-teknik-informatika", self.html)
+        self.assertIn("ui-ilmu-komputer", self.html)
+        self.assertIn("lintas provinsi", self.html)
+        # Routing whitelist + lang handling + a11y hooks.
+        self.assertIn("includes(tab)", self.html)
+        self.assertIn("document.documentElement.lang", self.html)
+        self.assertIn("debouncedRenderDirectory", self.html)
+        self.assertIn('tabindex="0"', self.html)
 
 
 class TestEmojiExclusion(unittest.TestCase):

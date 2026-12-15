@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Padjadjaran (UNPAD)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Padjadjaran (UNPAD) didirikan pada tanggal 11 September 1957 di Bandung dan Sumedang, Jawa Barat. Berpusat di Kampus Jatinangor dan Kampus Iwa Koesoemasoemantri Dipatiukur Bandung, UNPAD secara konsisten menjadi salah satu universitas dengan jumlah peminat seleksi nasional (SNBP dan SNBT) tertinggi di Indonesia, seringkali menempati peringkat 1 hingga 3 secara nasional dalam volume pendaftar.
 
 ---
@@ -7,7 +10,7 @@ Universitas Padjadjaran (UNPAD) didirikan pada tanggal 11 September 1957 di Band
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNPAD
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Jatinangor (Utama), Kampus Dipatiukur (Bandung), Kampus PSDKU Pangandaran
 - **Portal SPMB:** https://smup.unpad.ac.id
@@ -16,7 +19,7 @@ Universitas Padjadjaran (UNPAD) didirikan pada tanggal 11 September 1957 di Band
 
 ## 2. Profil Keketatan Program Studi Unggulan
 
-Tingginya animo pendaftar menyebabkan persentase keketatan program studi sarjana di UNPAD berada pada kategori **Hyper-Competitive** ($< 2,00\%$):
+Tingginya animo pendaftar menyebabkan persentase keketatan program studi sarjana di UNPAD berada pada kategori **Sangat Ketat** ($< 2,50\%$, skala kanonis proyek):
 
 | Program Studi | Rumpun | Keketatan SNBP (%) | Rasio SNBP | Keketatan SNBT (%) | Rasio SNBT |
 |---|---|---|---|---|---|

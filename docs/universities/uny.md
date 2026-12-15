@@ -1,5 +1,8 @@
 # Profil Selektivitas: Universitas Negeri Yogyakarta (UNY)
 
+> **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
+
+
 Universitas Negeri Yogyakarta (UNY) didirikan pada tanggal 21 Mei 1964 (berakar dari IKIP Yogyakarta) di Daerah Istimewa Yogyakarta. Berstatus perguruan tinggi negeri badan hukum (PTN-BH), UNY mengoperasikan kampus terpadu di Karangmalang serta kampus satelit di Wates dan Gunungkidul dengan reputasi unggul dalam kependidikan dan non-kependidikan.
 
 ---
@@ -7,7 +10,7 @@ Universitas Negeri Yogyakarta (UNY) didirikan pada tanggal 21 Mei 1964 (berakar 
 ## 1. Ringkasan Institusi
 
 - **Kode Institusi:** UNY
-- **Peringkat Akreditasi Institusi:** Unggul (BAN-PT)
+- **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
 - **Status Kelembagaan:** PTN Badan Hukum (PTN-BH)
 - **Lokasi Kampus:** Kampus Karangmalang, Caturtunggal, Depok, Sleman, D.I. Yogyakarta
 - **Portal SPMB:** https://pmb.uny.ac.id
