@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://lunizura.github.io/keketatan-univ-indonesia/">
-    <img src="assets/preview.png" alt="Prototype Indeks Keketatan - dataset ilustratif bukan resmi (pratinjau lama dapat menampilkan label lama)" width="100%">
+    <img src="assets/preview.png" alt="Prototype Indeks Keketatan - Illustrative Benchmark Dataset, bukan resmi / not official SNPMB data, skala kanonis proyek" width="100%">
   </a>
 </p>
 
@@ -42,13 +42,13 @@ Data diolah menggunakan dua metrik kuantitatif baku:
 
 #### A. Persentase Keketatan (Selectivity Rate)
 $$\text{Keketatan} = \left( \frac{\text{Daya Tampung}}{\text{Jumlah Peminat Terakhir}} \right) \times 100\%$$
-*Semakin rendah persentasenya, semakin ketat persaingan dan semakin kecil probabilitas lolos.*
+*Semakin rendah persentasenya, semakin ketat persaingan dalam rasio ilustratif ini. Persentase ini adalah rasio ilustratif (daya tampung dibagi peminat), bukan probabilitas lolos: hasil nyata bergantung pada nilai/skor peserta, kuota, dan ketentuan resmi tahun berjalan.*
 
 Klasifikasi Tingkat Keketatan (skala kanonis proyek ini, bukan skala resmi SNPMB):
 - **Sangat Ketat:** $< 2.50\%$ (Persaingan puncak nasional, rasio di atas $1 : 40$).
 - **Ketat:** $2.50\% - 5.00\%$ (Persaingan tinggi, rasio sekitar $1 : 20$ hingga $1 : 40$).
 - **Sedang:** $> 5.00\% - 10.00\%$ (Persaingan moderat, rasio sekitar $1 : 10$ hingga $1 : 20$).
-- **Terbuka:** $> 10.00\%$ (Peluang relatif lebih terbuka, rasio di bawah $1 : 10$).
+- **Terbuka:** $> 10.00\%$ (Rasio ilustratif relatif lebih longgar, rasio di bawah $1 : 10$; bukan probabilitas lolos).
 
 #### B. Rasio Persaingan (Competition Ratio)
 $$\text{Rasio} = 1 : \text{round}\left( \frac{\text{Jumlah Peminat}}{\text{Daya Tampung}} \right)$$
@@ -188,7 +188,7 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
    - Menguji kombinasi Pilihan 1 dan Pilihan 2 PTN; PTS hanya sebagai mandiri terpisah.
    - Deteksi otomatis profil risiko:
      - *Risiko Ekstrem:* Kedua pilihan berkeketatan $< 2.5\%$.
-     - *Urutan Terbalik:* Pilihan 2 justru memiliki persaingan lebih ketat daripada Pilihan 1.
+     - *Urutan Terbalik / Sama Ketat:* Cadangan justru lebih ketat daripada Pilihan 1, atau sama ketatnya (persentase sama). Keduanya bukan jaring pengaman; seimbang mensyaratkan cadangan lebih longgar secara ketat (persentase lebih besar, bukan sama).
      - *PTN + PTS mandiri terpisah:* PTS bukan Pilihan 2 SNBP/SNBT; urutan terbalik tetap diperingatkan, dan pilihan ganda tidak pernah disebut ideal.
    - Dilengkapi preset siap pakai, termasuk contoh PTN + PTS mandiri terpisah dan preset Seimbang yang tidak terbalik.
 
@@ -242,7 +242,7 @@ Selectivity is modeled using two standard quantitative metrics:
 
 #### A. Selectivity Rate (Percentage)
 $$\text{Selectivity Rate} = \left( \frac{\text{Quota (Daya Tampung)}}{\text{Applicants (Peminat)}} \right) \times 100\%$$
-*A lower percentage indicates a more selective and fiercely contested academic program.*
+*A lower percentage indicates a more selective program in this illustrative ratio. It is an illustrative ratio (quota divided by applicants), not a probability of admission.*
 
 Classification Thresholds (canonical project scale, not an official SNPMB scale):
 - **Very Competitive:** $< 2.50\%$ (National peak competition, applicant-to-quota ratio $> 1 : 40$).
@@ -271,7 +271,7 @@ The illustrative dataset covers 50 institutions across 5 geographical zones. Acc
 
 - **Illustrative Leaderboard:** SNBP/SNBT views are PTN-only; PTS appears only in the separate Independent PTS (Illustrative) view.
 - **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under independent-admission illustrative data.
-- **Choice Portfolio Simulator:** Detects duplicate choices, inverted order (including PTN+PTS), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2.
+- **Choice Portfolio Simulator:** Detects duplicate choices, inverted or equally selective backups (including PTN+PTS; equal is not a safety net, balanced requires the backup to be strictly less selective), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2, and its output card is labelled as separate independent PTS admission.
 - **Directory:** Illustrative applicant history (IPB Medicine 2024 only) and links to university admission portals.
 - **Full Bilingual Support:** Real-time localization between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`).
 - **Open Data Distribution:** Machine-readable datasets exported in JSON and CSV for researchers, educators, and prospective applicants.

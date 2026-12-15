@@ -275,6 +275,21 @@ class TestHonestyAndSeparation(unittest.TestCase):
         self.assertNotIn("ui-teknik-informatika", self.html)
         self.assertIn("ui-ilmu-komputer", self.html)
         self.assertIn("lintas provinsi", self.html)
+        # Equal selectivity is not balanced: backup must be strictly looser (m2 > m1).
+        self.assertIn("m2.keketatan_persen <= m1.keketatan_persen", self.html)
+        self.assertIn("isEqualSelectivity", self.html)
+        self.assertIn("isNotLooser", self.html)
+        # PTS output card is labelled separate independent admission, not Pilihan 2.
+        self.assertIn("Mandiri PTS terpisah (", self.html)
+        self.assertIn("bukan Pilihan 2 SNBP/SNBT", self.html)
+        # Probability language softened to illustrative ratio, not admission probability.
+        self.assertNotIn("semakin kecil probabilitas lolos", self.readme)
+        self.assertNotIn("pratinjau lama", self.readme)
+        self.assertIn("bukan probabilitas lolos", self.readme)
+        with open(os.path.join(ROOT_DIR, "docs", "guides", "portfolio_strategy.md"), encoding="utf-8") as f:
+            portfolio = f.read()
+        self.assertNotIn("tiga tingkatan probabilitas", portfolio)
+        self.assertIn("bukan probabilitas lolos", portfolio)
         # Routing whitelist + lang handling + a11y hooks.
         self.assertIn("includes(tab)", self.html)
         self.assertIn("document.documentElement.lang", self.html)

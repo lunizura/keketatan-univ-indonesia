@@ -1382,12 +1382,15 @@
       let statusBorderColor = "border-emerald-500";
       let statusBgBadge = "bg-emerald-100 text-emerald-800";
       let statusTitle = "Strategi Seimbang &amp; Rasional (Optimal Balanced Portfolio)";
-      let statusDesc = "Kombinasi pilihan Anda memiliki struktur portofolio yang baik. Pilihan 1 menargetkan prodi prioritas, sementara Pilihan 2 memberikan mitigasi peluang yang lebih rasional.";
+      let statusDesc = "Kombinasi pilihan Anda memiliki struktur portofolio yang baik. Pilihan 1 menargetkan prodi prioritas, sementara cadangan lebih longgar secara ketat dalam rasio ilustratif ini (bukan probabilitas lolos).";
       let recommendations = [];
 
       const isHybrid = (p1.ptn_tipe === 'PTN' && p2.ptn_tipe === 'PTS');
       const isDuplicate = p1.id === p2.id;
       const isInverted = m2.keketatan_persen < m1.keketatan_persen;
+      const isEqualSelectivity = m2.keketatan_persen === m1.keketatan_persen;
+      // Balanced requires the backup to be strictly looser (m2 > m1); equal is not a safety net.
+      const isNotLooser = m2.keketatan_persen <= m1.keketatan_persen;
       const extraNotes = [];
       if (simTrack === 'snbp' && p1.ptn_provinsi !== p2.ptn_provinsi && !isHybrid) {
         extraNotes.push('SNBP lintas provinsi: pilihan di luar provinsi asal sekolah dapat terkena ketentuan/kuota berbeda dan sebagian prodi membatasi pilihan lintas provinsi - periksa ketentuan resmi SNBP dan kampus tujuan sebelum finalisasi.');
@@ -1404,13 +1407,20 @@
         statusDesc = "Kedua slot berisi program studi yang sama, jadi tidak ada jaring pengaman sama sekali. Ini bukan strategi ideal.";
         recommendations.push("Ganti Pilihan 2 dengan program studi lain yang keketatan ilustratifnya lebih longgar daripada Pilihan 1.");
       }
-      // Case 1: Inverted order wins over hybrid praise.
-      else if (isInverted) {
+      // Case 1: Inverted or equal order wins over hybrid/balanced praise.
+      // Equal selectivity is not a safety net: balanced requires m2 > m1 strictly.
+      else if (isNotLooser) {
         statusBorderColor = "border-amber-500";
         statusBgBadge = "bg-amber-100 text-amber-800";
-        statusTitle = "Peringatan: Urutan Keketatan Terbalik (Inverted Selectivity)";
-        statusDesc = `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) lebih ketat daripada Pilihan 1 (${m1.keketatan_persen}%), jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.');
-        recommendations.push("Tukar urutan atau pilih cadangan yang keketatan ilustratifnya lebih longgar (persentase lebih besar) daripada Pilihan 1.");
+        statusTitle = isEqualSelectivity
+          ? "Peringatan: Keketatan Cadangan Sama dengan Pilihan 1 (Bukan Jaring Pengaman)"
+          : "Peringatan: Urutan Keketatan Terbalik (Inverted Selectivity)";
+        statusDesc = isEqualSelectivity
+          ? `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) sama ketatnya dengan Pilihan 1 (${m1.keketatan_persen}%) dalam dataset ilustratif ini, jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.')
+          : `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) lebih ketat daripada Pilihan 1 (${m1.keketatan_persen}%), jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.');
+        recommendations.push(isEqualSelectivity
+          ? "Pilih cadangan yang keketatan ilustratifnya lebih longgar secara ketat (persentase lebih besar, bukan sama) daripada Pilihan 1; menukar urutan saja tidak cukup bila persentasenya sama."
+          : "Tukar urutan atau pilih cadangan yang keketatan ilustratifnya lebih longgar secara ketat (persentase lebih besar, bukan sama) daripada Pilihan 1.");
         if (isHybrid) recommendations.push("PTS tetap pendaftaran mandiri terpisah di luar pasangan SNBP/SNBT, apa pun urutannya.");
       }
       // Case 2: Hybrid PTN + separate PTS independent admission
@@ -1420,7 +1430,7 @@
         statusTitle = "PTN (SNBP/SNBT) + PTS Mandiri Terpisah";
         statusDesc = `Pilihan 1 di ${p1.ptn_singkatan} (PTN) adalah bagian dari pasangan ${simTrack.toUpperCase()}. ${p2.ptn_singkatan} (PTS) BUKAN Pilihan 2 ${simTrack.toUpperCase()}: PTS tidak ikut SNBP/SNBT, jadi ini pendaftaran mandiri terpisah dengan jadwal dan biaya sendiri (angka ilustratif).`;
         recommendations.push("Jika memakai cadangan PTS, daftar lewat jalur mandiri " + p2.ptn_singkatan + " secara terpisah; tidak ada garansi kepastian studi.");
-        recommendations.push("Fokus belajar intensif UTBK untuk memaksimalkan peluang tembus di " + p1.ptn_singkatan + ".");
+        recommendations.push("Fokus belajar intensif UTBK untuk memaksimalkan skor bagi Pilihan 1 di " + p1.ptn_singkatan + " (rasio ilustratif ini bukan probabilitas lolos).");
         recommendations.push("Pantau jadwal pengumuman agar pembayaran uang muka / daftar ulang di PTS dapat diselaraskan dengan hasil seleksi.");
       }
       // Case 3: Extreme Risk (Both < 2.5%)
@@ -1437,7 +1447,7 @@
         statusBorderColor = "border-emerald-500";
         statusBgBadge = "bg-emerald-100 text-emerald-800";
         statusTitle = "Urutan Tidak Terbalik (Berdasarkan Data Ilustratif)";
-        statusDesc = "Portofolio pilihan Anda terdistribusi sehat. Pilihan 1 menampung aspirasi tinggi, sedangkan Pilihan 2 berfungsi efektif sebagai penyelamat peluang masuk perguruan tinggi.";
+        statusDesc = "Urutan tidak terbalik dalam dataset ilustratif ini: cadangan lebih longgar secara ketat daripada Pilihan 1 (persentase lebih besar). Ini rasio ilustratif, bukan probabilitas lolos.";
         recommendations.push("Fokus maksimalkan persiapan skor UTBK atau bobot portofolio prestasi Anda.");
         recommendations.push("Pastikan linieritas mata pelajaran pendukung tetap terpenuhi untuk kedua jurusan.");
       }
@@ -1458,12 +1468,12 @@
           <div class="p-4 bg-slate-50 rounded-xl border border-slate-200/80">
             <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pilihan 1 (${escapeHtml(p1.ptn_singkatan)})</span>
             <p class="font-extrabold text-sm text-slate-900 mt-1">${escapeHtml(p1.nama_prodi)}</p>
-            <p class="text-xs text-slate-500 mt-0.5">Keketatan: <strong class="font-mono-num text-slate-900">${escapeHtml(m1.keketatan_persen)}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${escapeHtml(m1.rasio_persaingan)}</strong></p>
+            <p class="text-xs text-slate-500 mt-0.5">Keketatan ilustratif: <strong class="font-mono-num text-slate-900">${escapeHtml(m1.keketatan_persen)}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${escapeHtml(m1.rasio_persaingan)}</strong></p>
           </div>
           <div class="p-4 bg-slate-50 rounded-xl border border-slate-200/80">
-            <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pilihan 2 (${escapeHtml(p2.ptn_singkatan)})</span>
+            <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">${p2.ptn_tipe === 'PTS' ? 'Mandiri PTS terpisah (' + escapeHtml(p2.ptn_singkatan) + ') - bukan Pilihan 2 SNBP/SNBT' : 'Pilihan 2 (' + escapeHtml(p2.ptn_singkatan) + ')'}</span>
             <p class="font-extrabold text-sm text-slate-900 mt-1">${escapeHtml(p2.nama_prodi)}</p>
-            <p class="text-xs text-slate-500 mt-0.5">Keketatan: <strong class="font-mono-num text-slate-900">${escapeHtml(m2.keketatan_persen)}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${escapeHtml(m2.rasio_persaingan)}</strong></p>
+            <p class="text-xs text-slate-500 mt-0.5">Keketatan ilustratif: <strong class="font-mono-num text-slate-900">${escapeHtml(m2.keketatan_persen)}%</strong> &bull; Rasio <strong class="font-mono-num text-slate-900">${escapeHtml(m2.rasio_persaingan)}</strong></p>
           </div>
         </div>
 
