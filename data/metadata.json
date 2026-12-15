@@ -1,12 +1,16 @@
 {
-  "title": "Indonesian Top Universities Selectivity & Quota Index",
-  "description": "Basis data komprehensif tingkat keketatan, daya tampung, dan riwayat peminat SNBP dan SNBT PTN dan PTS top Indonesia.",
-  "last_updated_iso": "2026-10-03T22:40:15.770492",
-  "last_updated_date": "03 October 2026",
+  "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Universitas Indonesia",
+  "dataset_label_id": "Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi",
+  "dataset_label_en": "Illustrative Benchmark Dataset (v1 Prototype) - illustrative data, not official",
+  "description": "PROTOTYPE ONLY: synthetic/illustrative benchmark figures for demonstrating the interface and simulator. NOT official SNPMB/BPPP data, NOT compiled from official releases, and must not be used for real application decisions. Verify all figures on the official SNPMB portal (snpmb.id) and university admissions pages.",
+  "provenance": "Hand-authored illustrative benchmark values (round-number, monotonic trends). No official dataset was ingested. PTS rows are illustrative independent-admission (mandiri) examples only; private universities do not take part in SNBP/SNBT, so PTS rows have no snbp/snbt fields.",
+  "last_updated_date": "15 December 2026 (honesty relabel; figures unchanged in magnitude)",
   "total_prodi": 295,
   "total_universitas": 50,
   "total_ptn": 35,
   "total_pts": 15,
+  "ptn_prodi": 215,
+  "pts_prodi": 80,
   "ptn_list": [
     "UI",
     "ITB",
@@ -59,6 +63,15 @@
     "USD",
     "MERCU"
   ],
-  "source": "Balai Pengelolaan Pengujian Pendidikan (BPPP) Kemendikbudristek & Portal Resmi Perguruan Tinggi",
-  "license": "Code MIT; admissions data (c) respective institutions/SNPMB, attributed - unofficial compilation, verify on official portal"
+  "source": "Illustrative benchmark dataset authored for this prototype; no official source. Official figures: https://snpmb.id",
+  "kode_status": "kode_ilustratif values are invented unique placeholders, not official SNPMB program codes.",
+  "accreditation_status": "Accreditation is not verified in this dataset (belum diverifikasi); check BAN-PT/LAM.",
+  "thresholds_canonical": {
+    "Sangat Ketat": "<2.50%",
+    "Ketat": "2.50-5.00%",
+    "Sedang": ">5.00-10.00%",
+    "Terbuka": ">10.00%",
+    "ratio": "1 : round(peminat/daya_tampung)"
+  },
+  "license": "Code MIT. Illustrative dataset: MIT as original prototype material; it contains no official admissions data."
 }

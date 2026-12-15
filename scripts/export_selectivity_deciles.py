@@ -1,7 +1,8 @@
 """
-Export script for computing national selectivity distribution deciles across Indonesian universities.
-Analyzes SNBP and SNBT selectivity percentage distributions, calculates decile thresholds,
-computes interquartile ranges, and exports statistical summaries for educational planning.
+Export deciles for the Illustrative Benchmark Dataset (v1 Prototype).
+SNBP/SNBT deciles cover PTN rows only; PTS rows are exported separately under
+mandiri_pts_illustrative because private universities do not join SNBP/SNBT.
+Figures are illustrative, not official SNPMB statistics.
 """
 
 import argparse
@@ -63,47 +64,24 @@ def compute_distribution_metrics(values):
 
 def analyze_selectivity(dataset):
     """Analyze SNBP and SNBT selectivity across overall and rumpun partitions."""
-    snbp_all = []
-    snbt_all = []
-    snbp_saintek = []
-    snbt_saintek = []
-    snbp_soshum = []
-    snbt_soshum = []
-
-    for item in dataset:
-        snbp_val = item.get("snbp", {}).get("keketatan_persen")
-        snbt_val = item.get("snbt", {}).get("keketatan_persen")
-        rumpun = item.get("rumpun", "").strip()
-
-        if snbp_val is not None:
-            snbp_all.append(float(snbp_val))
-            if rumpun.lower() == "saintek":
-                snbp_saintek.append(float(snbp_val))
-            elif rumpun.lower() == "soshum":
-                snbp_soshum.append(float(snbp_val))
-
-        if snbt_val is not None:
-            snbt_all.append(float(snbt_val))
-            if rumpun.lower() == "saintek":
-                snbt_saintek.append(float(snbt_val))
-            elif rumpun.lower() == "soshum":
-                snbt_soshum.append(float(snbt_val))
+    def collect(track, tipe):
+        sel = [i for i in dataset if i.get("ptn_tipe") == tipe and i.get(track)]
+        vals = lambda rows: [float(r[track]["keketatan_persen"]) for r in rows]
+        return {
+            "overall": compute_distribution_metrics(vals(sel)),
+            "saintek": compute_distribution_metrics(vals([r for r in sel if r.get("rumpun") == "Saintek"])),
+            "soshum": compute_distribution_metrics(vals([r for r in sel if r.get("rumpun") == "Soshum"])),
+        }
 
     return {
         "metadata": {
-            "source": "ptn_keketatan.json",
+            "source": "ptn_keketatan.json (Illustrative Benchmark Dataset v1 Prototype - not official)",
+            "note": "SNBP/SNBT deciles are PTN-only; PTS only under mandiri_pts_illustrative.",
             "total_study_programs": len(dataset),
         },
-        "snbp": {
-            "overall": compute_distribution_metrics(snbp_all),
-            "saintek": compute_distribution_metrics(snbp_saintek),
-            "soshum": compute_distribution_metrics(snbp_soshum),
-        },
-        "snbt": {
-            "overall": compute_distribution_metrics(snbt_all),
-            "saintek": compute_distribution_metrics(snbt_saintek),
-            "soshum": compute_distribution_metrics(snbt_soshum),
-        },
+        "snbp": collect("snbp", "PTN"),
+        "snbt": collect("snbt", "PTN"),
+        "mandiri_pts_illustrative": collect("mandiri", "PTS"),
     }
 
 
@@ -147,7 +125,7 @@ def main():
         snbp = result["snbp"]["overall"]
         snbt = result["snbt"]["overall"]
         print("-" * 60)
-        print("NATIONAL SELECTIVITY SUMMARY (OVERALL)")
+        print("ILLUSTRATIVE SELECTIVITY SUMMARY (PTN SNBP/SNBT ONLY)")
         print("-" * 60)
         print(f"Total Programs Analyzed: {result['metadata']['total_study_programs']}")
         print(f"SNBP Selectivity: Median={snbp['median']}%, Q1={snbp['q1']}%, Q3={snbp['q3']}%")

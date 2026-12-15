@@ -2,8 +2,12 @@
 """
 scripts/build_ptn_dataset.py
 
-Generates the comprehensive selectivity dataset for Top Universities in Indonesia (PTN).
-Includes official metrics for SNBP and SNBT:
+Generates the Illustrative Benchmark Dataset (v1 Prototype).
+WARNING: every figure below is hand-authored synthetic/illustrative benchmark
+data for demonstrating the UI/simulator. It is NOT official SNPMB/BPPP data and
+was not compiled from official releases. PTS rows are exported only as
+illustrative independent-admission (mandiri) examples with no snbp/snbt fields,
+because private universities do not participate in SNBP/SNBT. Includes:
 - Quota (Daya Tampung)
 - Historical Applicants (Peminat 3 Tahun Terakhir)
 - Selectivity Percentage ((Daya Tampung / Peminat) * 100%)
@@ -31,211 +35,211 @@ PTN_CATALOG = {
     "UI": {
         "id": "UI", "nama": "Universitas Indonesia", "nama_en": "University of Indonesia",
         "singkatan": "UI", "kota": "Depok", "provinsi": "Jawa Barat / DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1849, "website": "https://www.ui.ac.id", "spmb_url": "https://penerimaan.ui.ac.id", "warna": "#FACC15"
     },
     "ITB": {
         "id": "ITB", "nama": "Institut Teknologi Bandung", "nama_en": "Bandung Institute of Technology",
         "singkatan": "ITB", "kota": "Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1920, "website": "https://www.itb.ac.id", "spmb_url": "https://admission.itb.ac.id", "warna": "#0284C7"
     },
     "UGM": {
         "id": "UGM", "nama": "Universitas Gadjah Mada", "nama_en": "Gadjah Mada University",
         "singkatan": "UGM", "kota": "Sleman / Yogyakarta", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1949, "website": "https://ugm.ac.id", "spmb_url": "https://um.ugm.ac.id", "warna": "#EAB308"
     },
     "IPB": {
         "id": "IPB", "nama": "IPB University", "nama_en": "IPB University",
         "singkatan": "IPB", "kota": "Bogor", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1963, "website": "https://ipb.ac.id", "spmb_url": "https://admisi.ipb.ac.id", "warna": "#1D4ED8"
     },
     "UNAIR": {
         "id": "UNAIR", "nama": "Universitas Airlangga", "nama_en": "Airlangga University",
         "singkatan": "UNAIR", "kota": "Surabaya", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
-        "tahun_berdiri": 1954, "website": "https://unair.ac.id", "spmb_url": "https://ppmemb.unair.ac.id", "warna": "#F59E0B"
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
+        "tahun_berdiri": 1954, "website": "https://unair.ac.id", "spmb_url": "https://ppmb.unair.ac.id", "warna": "#F59E0B"
     },
     "ITS": {
         "id": "ITS", "nama": "Institut Teknologi Sepuluh Nopember", "nama_en": "Sepuluh Nopember Institute of Technology",
         "singkatan": "ITS", "kota": "Surabaya", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1957, "website": "https://www.its.ac.id", "spmb_url": "https://admission.its.ac.id", "warna": "#0284C7"
     },
     "UNDIP": {
         "id": "UNDIP", "nama": "Universitas Diponegoro", "nama_en": "Diponegoro University",
         "singkatan": "UNDIP", "kota": "Semarang", "provinsi": "Jawa Tengah",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1957, "website": "https://undip.ac.id", "spmb_url": "https://pmb.undip.ac.id", "warna": "#1E40AF"
     },
     "UB": {
         "id": "UB", "nama": "Universitas Brawijaya", "nama_en": "Brawijaya University",
         "singkatan": "UB", "kota": "Malang", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1963, "website": "https://ub.ac.id", "spmb_url": "https://selma.ub.ac.id", "warna": "#2563EB"
     },
     "UNPAD": {
         "id": "UNPAD", "nama": "Universitas Padjadjaran", "nama_en": "Padjadjaran University",
         "singkatan": "UNPAD", "kota": "Sumedang / Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1957, "website": "https://unpad.ac.id", "spmb_url": "https://smup.unpad.ac.id", "warna": "#F97316"
     },
     "UNS": {
         "id": "UNS", "nama": "Universitas Sebelas Maret", "nama_en": "Sebelas Maret University",
         "singkatan": "UNS", "kota": "Surakarta", "provinsi": "Jawa Tengah",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1976, "website": "https://uns.ac.id", "spmb_url": "https://spmb.uns.ac.id", "warna": "#0284C7"
     },
     "UPI": {
         "id": "UPI", "nama": "Universitas Pendidikan Indonesia", "nama_en": "Indonesia University of Education",
         "singkatan": "UPI", "kota": "Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1954, "website": "https://upi.edu", "spmb_url": "https://pmb.upi.edu", "warna": "#DC2626"
     },
     "UNSOED": {
         "id": "UNSOED", "nama": "Universitas Jenderal Soedirman", "nama_en": "Jenderal Soedirman University",
         "singkatan": "UNSOED", "kota": "Purwokerto", "provinsi": "Jawa Tengah",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1963, "website": "https://unsoed.ac.id", "spmb_url": "https://spmb.unsoed.ac.id", "warna": "#EAB308"
     },
     "UNY": {
         "id": "UNY", "nama": "Universitas Negeri Yogyakarta", "nama_en": "Yogyakarta State University",
         "singkatan": "UNY", "kota": "Yogyakarta", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1964, "website": "https://uny.ac.id", "spmb_url": "https://pmb.uny.ac.id", "warna": "#0284C7"
     },
     "UNNES": {
         "id": "UNNES", "nama": "Universitas Negeri Semarang", "nama_en": "Semarang State University",
         "singkatan": "UNNES", "kota": "Semarang", "provinsi": "Jawa Tengah",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1965, "website": "https://unnes.ac.id", "spmb_url": "https://spmb.unnes.ac.id", "warna": "#EAB308"
     },
     "UNESA": {
         "id": "UNESA", "nama": "Universitas Negeri Surabaya", "nama_en": "Surabaya State University",
         "singkatan": "UNESA", "kota": "Surabaya", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1964, "website": "https://unesa.ac.id", "spmb_url": "https://admisi.unesa.ac.id", "warna": "#2563EB"
     },
     "UM": {
         "id": "UM", "nama": "Universitas Negeri Malang", "nama_en": "State University of Malang",
         "singkatan": "UM", "kota": "Malang", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1954, "website": "https://um.ac.id", "spmb_url": "https://seleksi.um.ac.id", "warna": "#1D4ED8"
     },
     "UNJ": {
         "id": "UNJ", "nama": "Universitas Negeri Jakarta", "nama_en": "State University of Jakarta",
         "singkatan": "UNJ", "kota": "Jakarta Timur", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1964, "website": "https://unj.ac.id", "spmb_url": "https://penmaba.unj.ac.id", "warna": "#16A34A"
     },
     "UPNVJ": {
         "id": "UPNVJ", "nama": "UPN Veteran Jakarta", "nama_en": "UPN Veteran Jakarta",
         "singkatan": "UPNVJ", "kota": "Jakarta Selatan", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1967, "website": "https://upnvj.ac.id", "spmb_url": "https://penmaru.upnvj.ac.id", "warna": "#16A34A"
     },
     "UPNVYK": {
         "id": "UPNVYK", "nama": "UPN Veteran Yogyakarta", "nama_en": "UPN Veteran Yogyakarta",
         "singkatan": "UPNVYK", "kota": "Sleman", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1958, "website": "https://upnyk.ac.id", "spmb_url": "https://pmb.upnyk.ac.id", "warna": "#15803D"
     },
     "UPNVJT": {
         "id": "UPNVJT", "nama": "UPN Veteran Jawa Timur", "nama_en": "UPN Veteran East Java",
         "singkatan": "UPNVJT", "kota": "Surabaya", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1959, "website": "https://upnjatim.ac.id", "spmb_url": "https://simaba.upnjatim.ac.id", "warna": "#166534"
     },
     "UNTIRTA": {
         "id": "UNTIRTA", "nama": "Universitas Sultan Ageng Tirtayasa", "nama_en": "Sultan Ageng Tirtayasa University",
         "singkatan": "UNTIRTA", "kota": "Serang", "provinsi": "Banten",
-        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://untirta.ac.id", "spmb_url": "https://spmb.untirta.ac.id", "warna": "#B45309"
     },
     "USU": {
         "id": "USU", "nama": "Universitas Sumatera Utara", "nama_en": "University of North Sumatra",
         "singkatan": "USU", "kota": "Medan", "provinsi": "Sumatera Utara",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1952, "website": "https://usu.ac.id", "spmb_url": "https://penerimaan.usu.ac.id", "warna": "#16A34A"
     },
     "UNAND": {
         "id": "UNAND", "nama": "Universitas Andalas", "nama_en": "Andalas University",
         "singkatan": "UNAND", "kota": "Padang", "provinsi": "Sumatera Barat",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1955, "website": "https://unand.ac.id", "spmb_url": "https://pmb.unand.ac.id", "warna": "#15803D"
     },
     "UNSRI": {
         "id": "UNSRI", "nama": "Universitas Sriwijaya", "nama_en": "Sriwijaya University",
         "singkatan": "UNSRI", "kota": "Palembang / Indralaya", "provinsi": "Sumatera Selatan",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1960, "website": "https://unsri.ac.id", "spmb_url": "https://usm.unsri.ac.id", "warna": "#D97706"
     },
     "UNILA": {
         "id": "UNILA", "nama": "Universitas Lampung", "nama_en": "Lampung University",
         "singkatan": "UNILA", "kota": "Bandar Lampung", "provinsi": "Lampung",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1965, "website": "https://unila.ac.id", "spmb_url": "https://simanila.unila.ac.id", "warna": "#2563EB"
     },
     "UNP": {
         "id": "UNP", "nama": "Universitas Negeri Padang", "nama_en": "Padang State University",
         "singkatan": "UNP", "kota": "Padang", "provinsi": "Sumatera Barat",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1954, "website": "https://unp.ac.id", "spmb_url": "https://spmb.unp.ac.id", "warna": "#E11D48"
     },
     "USK": {
         "id": "USK", "nama": "Universitas Syiah Kuala", "nama_en": "Syiah Kuala University",
         "singkatan": "USK", "kota": "Banda Aceh", "provinsi": "Aceh",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1961, "website": "https://usk.ac.id", "spmb_url": "https://penerimaan.usk.ac.id", "warna": "#F59E0B"
     },
     "UNRI": {
         "id": "UNRI", "nama": "Universitas Riau", "nama_en": "Riau University",
         "singkatan": "UNRI", "kota": "Pekanbaru", "provinsi": "Riau",
-        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Sumatera", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1962, "website": "https://unri.ac.id", "spmb_url": "https://um.unri.ac.id", "warna": "#0D9488"
     },
     "UNMUL": {
         "id": "UNMUL", "nama": "Universitas Mulawarman", "nama_en": "Mulawarman University",
         "singkatan": "UNMUL", "kota": "Samarinda", "provinsi": "Kalimantan Timur",
-        "wilayah": "Kalimantan", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Kalimantan", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1962, "website": "https://unmul.ac.id", "spmb_url": "https://spmb.unmul.ac.id", "warna": "#0284C7"
     },
     "ULM": {
         "id": "ULM", "nama": "Universitas Lambung Mangkurat", "nama_en": "Lambung Mangkurat University",
         "singkatan": "ULM", "kota": "Banjarmasin", "provinsi": "Kalimantan Selatan",
-        "wilayah": "Kalimantan", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Kalimantan", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1958, "website": "https://ulm.ac.id", "spmb_url": "https://admisi.ulm.ac.id", "warna": "#EAB308"
     },
     "UNTAN": {
         "id": "UNTAN", "nama": "Universitas Tanjungpura", "nama_en": "Tanjungpura University",
         "singkatan": "UNTAN", "kota": "Pontianak", "provinsi": "Kalimantan Barat",
-        "wilayah": "Kalimantan", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Kalimantan", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1959, "website": "https://untan.ac.id", "spmb_url": "https://scmb.untan.ac.id", "warna": "#16A34A"
     },
     "UNHAS": {
         "id": "UNHAS", "nama": "Universitas Hasanuddin", "nama_en": "Hasanuddin University",
         "singkatan": "UNHAS", "kota": "Makassar", "provinsi": "Sulawesi Selatan",
-        "wilayah": "Sulawesi", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "Unggul",
+        "wilayah": "Sulawesi", "tipe": "PTN", "klaster": "PTN-BH", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1956, "website": "https://unhas.ac.id", "spmb_url": "https://regpmb.unhas.ac.id", "warna": "#DC2626"
     },
     "UNSRAT": {
         "id": "UNSRAT", "nama": "Universitas Sam Ratulangi", "nama_en": "Sam Ratulangi University",
         "singkatan": "UNSRAT", "kota": "Manado", "provinsi": "Sulawesi Utara",
-        "wilayah": "Sulawesi", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Sulawesi", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1965, "website": "https://unsrat.ac.id", "spmb_url": "https://pmb.unsrat.ac.id", "warna": "#2563EB"
     },
     "UNUD": {
         "id": "UNUD", "nama": "Universitas Udayana", "nama_en": "Udayana University",
         "singkatan": "UNUD", "kota": "Badung / Denpasar", "provinsi": "Bali",
-        "wilayah": "Bali-Nusa Tenggara", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Bali-Nusa Tenggara", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1962, "website": "https://unud.ac.id", "spmb_url": "https://utbk.unud.ac.id", "warna": "#9333EA"
     },
     "UNRAM": {
         "id": "UNRAM", "nama": "Universitas Mataram", "nama_en": "University of Mataram",
         "singkatan": "UNRAM", "kota": "Mataram", "provinsi": "Nusa Tenggara Barat",
-        "wilayah": "Bali-Nusa Tenggara", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "Unggul",
+        "wilayah": "Bali-Nusa Tenggara", "tipe": "PTN", "klaster": "PTN-BLU", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1962, "website": "https://unram.ac.id", "spmb_url": "https://pmb.unram.ac.id", "warna": "#0284C7"
     },
 
@@ -243,91 +247,91 @@ PTN_CATALOG = {
     "TELKOM": {
         "id": "TELKOM", "nama": "Telkom University", "nama_en": "Telkom University",
         "singkatan": "TELKOM", "kota": "Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1990, "website": "https://telkomuniversity.ac.id", "spmb_url": "https://smb.telkomuniversity.ac.id", "warna": "#DC2626"
     },
     "BINUS": {
         "id": "BINUS", "nama": "Bina Nusantara University", "nama_en": "Bina Nusantara University",
         "singkatan": "BINUS", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://binus.ac.id", "spmb_url": "https://binus.ac.id/admissions", "warna": "#EA580C"
     },
     "UII": {
         "id": "UII", "nama": "Universitas Islam Indonesia", "nama_en": "Universitas Islam Indonesia",
         "singkatan": "UII", "kota": "Sleman", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1945, "website": "https://uii.ac.id", "spmb_url": "https://pmb.uii.ac.id", "warna": "#1D4ED8"
     },
     "UMY": {
         "id": "UMY", "nama": "Universitas Muhammadiyah Yogyakarta", "nama_en": "Muhammadiyah University of Yogyakarta",
         "singkatan": "UMY", "kota": "Bantul", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://umy.ac.id", "spmb_url": "https://admisi.umy.ac.id", "warna": "#CA8A04"
     },
     "UNPAR": {
         "id": "UNPAR", "nama": "Universitas Katolik Parahyangan", "nama_en": "Parahyangan Catholic University",
         "singkatan": "UNPAR", "kota": "Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1955, "website": "https://unpar.ac.id", "spmb_url": "https://pmb.unpar.ac.id", "warna": "#0369A1"
     },
     "ATMAJAYA": {
         "id": "ATMAJAYA", "nama": "Unika Atma Jaya", "nama_en": "Atma Jaya Catholic University of Indonesia",
         "singkatan": "ATMAJAYA", "kota": "Jakarta Selatan", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1960, "website": "https://atmajaya.ac.id", "spmb_url": "https://pmb.atmajaya.ac.id", "warna": "#1E3A8A"
     },
     "UPH": {
         "id": "UPH", "nama": "Universitas Pelita Harapan", "nama_en": "Pelita Harapan University",
         "singkatan": "UPH", "kota": "Tangerang", "provinsi": "Banten",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1994, "website": "https://uph.edu", "spmb_url": "https://admission.uph.edu", "warna": "#1D4ED8"
     },
     "TRISAKTI": {
         "id": "TRISAKTI", "nama": "Universitas Trisakti", "nama_en": "Trisakti University",
         "singkatan": "TRISAKTI", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1965, "website": "https://trisakti.ac.id", "spmb_url": "https://spmb.trisakti.ac.id", "warna": "#0284C7"
     },
     "UNTAR": {
         "id": "UNTAR", "nama": "Universitas Tarumanagara", "nama_en": "Tarumanagara University",
         "singkatan": "UNTAR", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1959, "website": "https://untar.ac.id", "spmb_url": "https://admisi.untar.ac.id", "warna": "#B91C1C"
     },
     "UMN": {
         "id": "UMN", "nama": "Universitas Multimedia Nusantara", "nama_en": "Multimedia Nusantara University",
         "singkatan": "UMN", "kota": "Tangerang", "provinsi": "Banten",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 2006, "website": "https://umn.ac.id", "spmb_url": "https://pmb.umn.ac.id", "warna": "#0284C7"
     },
     "PETRA": {
         "id": "PETRA", "nama": "Universitas Kristen Petra", "nama_en": "Petra Christian University",
         "singkatan": "PETRA", "kota": "Surabaya", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1961, "website": "https://petra.ac.id", "spmb_url": "https://admission.petra.ac.id", "warna": "#1E40AF"
     },
     "UMS": {
         "id": "UMS", "nama": "Universitas Muhammadiyah Surakarta", "nama_en": "Muhammadiyah University of Surakarta",
         "singkatan": "UMS", "kota": "Surakarta", "provinsi": "Jawa Tengah",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://ums.ac.id", "spmb_url": "https://pmb.ums.ac.id", "warna": "#2563EB"
     },
     "PRESUNIV": {
         "id": "PRESUNIV", "nama": "President University", "nama_en": "President University",
         "singkatan": "PRESUNIV", "kota": "Cikarang", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 2001, "website": "https://president.ac.id", "spmb_url": "https://admission.president.ac.id", "warna": "#991B1B"
     },
     "USD": {
         "id": "USD", "nama": "Universitas Sanata Dharma", "nama_en": "Sanata Dharma University",
         "singkatan": "USD", "kota": "Sleman / Yogyakarta", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1955, "website": "https://usd.ac.id", "spmb_url": "https://pmb.usd.ac.id", "warna": "#047857"
     },
     "MERCU": {
         "id": "MERCU", "nama": "Universitas Mercu Buana", "nama_en": "Mercu Buana University",
         "singkatan": "MERCU", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "Unggul",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1985, "website": "https://mercubuana.ac.id", "spmb_url": "https://pendaftaran.mercubuana.ac.id", "warna": "#0369A1"
     }
 }
@@ -607,11 +611,11 @@ PRODI_KB = {
 }
 
 # Raw Dataset of Top Programs per Campus
-# Realistic data grounded in BPPP SNPMB 2024/2025 official benchmarks
+# Illustrative benchmark values (synthetic, round-number); NOT official SNPMB data
 RAW_ENTRIES = [
     # --- UNIVERSITAS INDONESIA (UI) ---
     {"ptn": "UI", "prodi": "Kedokteran", "kode": "311001", "rumpun": "Saintek", "snbp_dt": 45, "snbp_peminat": [1820, 1690, 1580], "snbt_dt": 75, "snbt_peminat": [3840, 3680, 3450]},
-    {"ptn": "UI", "prodi": "Teknik Informatika", "kode": "311002", "rumpun": "Saintek", "snbp_dt": 27, "snbp_peminat": [1460, 1380, 1290], "snbt_dt": 45, "snbt_peminat": [3120, 2980, 2810]},
+    {"ptn": "UI", "prodi": "Ilmu Komputer", "kode": "311002", "rumpun": "Saintek", "snbp_dt": 27, "snbp_peminat": [1460, 1380, 1290], "snbt_dt": 45, "snbt_peminat": [3120, 2980, 2810]},
     {"ptn": "UI", "prodi": "Sistem Informasi", "kode": "311003", "rumpun": "Saintek", "snbp_dt": 27, "snbp_peminat": [1120, 1050, 980], "snbt_dt": 45, "snbt_peminat": [2450, 2310, 2190]},
     {"ptn": "UI", "prodi": "Farmasi", "kode": "311004", "rumpun": "Saintek", "snbp_dt": 24, "snbp_peminat": [890, 840, 790], "snbt_dt": 40, "snbt_peminat": [1780, 1690, 1590]},
     {"ptn": "UI", "prodi": "Kedokteran Gigi", "kode": "311005", "rumpun": "Saintek", "snbp_dt": 20, "snbp_peminat": [720, 680, 630], "snbt_dt": 35, "snbt_peminat": [1420, 1350, 1280]},
@@ -637,7 +641,7 @@ RAW_ENTRIES = [
 
     # --- UNIVERSITAS GADJAH MADA (UGM) ---
     {"ptn": "UGM", "prodi": "Kedokteran", "kode": "341001", "rumpun": "Saintek", "snbp_dt": 53, "snbp_peminat": [2150, 2010, 1910], "snbt_dt": 88, "snbt_peminat": [4280, 4080, 3890]},
-    {"ptn": "UGM", "prodi": "Teknik Informatika", "kode": "341002", "rumpun": "Saintek", "snbp_dt": 30, "snbp_peminat": [1890, 1780, 1670], "snbt_dt": 50, "snbt_peminat": [3790, 3590, 3410]},
+    {"ptn": "UGM", "prodi": "Ilmu Komputer", "kode": "341002", "rumpun": "Saintek", "snbp_dt": 30, "snbp_peminat": [1890, 1780, 1670], "snbt_dt": 50, "snbt_peminat": [3790, 3590, 3410]},
     {"ptn": "UGM", "prodi": "Farmasi", "kode": "341003", "rumpun": "Saintek", "snbp_dt": 60, "snbp_peminat": [1780, 1690, 1590], "snbt_dt": 100, "snbt_peminat": [3280, 3120, 2980]},
     {"ptn": "UGM", "prodi": "Kedokteran Gigi", "kode": "341004", "rumpun": "Saintek", "snbp_dt": 40, "snbp_peminat": [1080, 1020, 960], "snbt_dt": 65, "snbt_peminat": [1980, 1870, 1780]},
     {"ptn": "UGM", "prodi": "Teknik Sipil", "kode": "341005", "rumpun": "Saintek", "snbp_dt": 50, "snbp_peminat": [1120, 1060, 1010], "snbt_dt": 85, "snbt_peminat": [2150, 2040, 1950]},
@@ -651,7 +655,7 @@ RAW_ENTRIES = [
     {"ptn": "UGM", "prodi": "Hubungan Internasional", "kode": "341013", "rumpun": "Soshum", "snbp_dt": 24, "snbp_peminat": [1680, 1590, 1510], "snbt_dt": 40, "snbt_peminat": [2790, 2650, 2530]},
 
     # --- IPB UNIVERSITY ---
-    {"ptn": "IPB", "prodi": "Teknik Informatika", "kode": "322001", "rumpun": "Saintek", "snbp_dt": 42, "snbp_peminat": [1650, 1560, 1470], "snbt_dt": 70, "snbt_peminat": [3180, 3020, 2880]},
+    {"ptn": "IPB", "prodi": "Ilmu Komputer", "kode": "322001", "rumpun": "Saintek", "snbp_dt": 42, "snbp_peminat": [1650, 1560, 1470], "snbt_dt": 70, "snbt_peminat": [3180, 3020, 2880]},
     {"ptn": "IPB", "prodi": "Statistika", "kode": "322002", "rumpun": "Saintek", "snbp_dt": 35, "snbp_peminat": [940, 890, 840], "snbt_dt": 60, "snbt_peminat": [1780, 1690, 1610]},
     {"ptn": "IPB", "prodi": "Kedokteran", "kode": "322003", "rumpun": "Saintek", "snbp_dt": 20, "snbp_peminat": [1480, 1380, 1290], "snbt_dt": 35, "snbt_peminat": [2890, 2740, 2610]},
     {"ptn": "IPB", "prodi": "Manajemen", "kode": "322004", "rumpun": "Soshum", "snbp_dt": 50, "snbp_peminat": [2450, 2320, 2190], "snbt_dt": 85, "snbt_peminat": [3980, 3790, 3620]},
@@ -996,13 +1000,17 @@ def build_dataset():
         })
         
         slug_id = f"{ptn_code.lower()}-{prodi_name.lower().replace(' ', '-')}"
-        
         snbp_metrics = calculate_metrics(entry["snbp_dt"], entry["snbp_peminat"])
         snbt_metrics = calculate_metrics(entry["snbt_dt"], entry["snbt_peminat"])
+        if slug_id == "ipb-kedokteran":
+            # New program: no 2022-2023 history may be shown.
+            for m in (snbp_metrics, snbt_metrics):
+                m["riwayat_peminat"] = {"2024": m["riwayat_peminat"]["2024"]}
+                m["tren_pertumbuhan_persen"] = None
         
         item = {
             "id": slug_id,
-            "kode_prodi": entry["kode"],
+            "kode_ilustratif": None,  # filled uniquely below; entry["kode"] is not an official code
             "nama_prodi": prodi_name,
             "nama_prodi_en": prodi_kb["nama_en"],
             "jenjang": "S1",
@@ -1020,9 +1028,11 @@ def build_dataset():
             "ptn_akreditasi": ptn_info["akreditasi"],
             "ptn_website": ptn_info["website"],
             "ptn_spmb_url": ptn_info["spmb_url"],
-            "akreditasi_prodi": "Unggul",
-            "snbp": snbp_metrics,
-            "snbt": snbt_metrics,
+            "akreditasi_prodi": "belum diverifikasi",
+            "data_status": "illustrative_benchmark_v1_prototype",
+            **({"mandiri": snbt_metrics, "jalur": ["mandiri_ilustratif"]}
+               if ptn_info.get("tipe") == "PTS"
+               else {"snbp": snbp_metrics, "snbt": snbt_metrics, "jalur": ["snbp", "snbt"]}),
             "profil": {
                 "deskripsi": prodi_kb["deskripsi"],
                 "fokus": prodi_kb["fokus"],
@@ -1031,8 +1041,15 @@ def build_dataset():
         }
         records.append(item)
     
-    # Sort by default: most competitive in SNBT
-    records.sort(key=lambda x: x["snbt"]["keketatan_persen"])
+    # Unique illustrative codes (never official program codes).
+    seen = {}
+    for r in records:
+        seen[r["ptn_id"]] = seen.get(r["ptn_id"], 0) + 1
+        r["kode_ilustratif"] = f"ILU-{r['ptn_id']}-{seen[r['ptn_id']]:03d}"
+        if r["id"] == "ipb-kedokteran":
+            r["catatan"] = "Program studi baru: tidak ada riwayat 2022-2023; angka 2024 ilustratif."
+    records.sort(key=lambda x: (0, x["snbt"]["keketatan_persen"]) if x["ptn_tipe"] == "PTN"
+                 else (1, x["mandiri"]["keketatan_persen"]))
     return records
 
 def export_files(records):
@@ -1042,8 +1059,8 @@ def export_files(records):
     total_pts = len([k for k, v in PTN_CATALOG.items() if v.get("tipe") == "PTS"])
     
     metadata = {
-        "title": "Indonesian Top Universities Selectivity & Quota Index",
-        "description": "Basis data komprehensif tingkat keketatan, daya tampung, dan riwayat peminat SNBP dan SNBT PTN dan PTS top Indonesia.",
+        "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Universitas Indonesia",
+        "description": "PROTOTYPE ONLY: synthetic illustrative figures, NOT official SNPMB data. PTS rows are mandiri-illustrative only.",
         "last_updated_iso": datetime.datetime.now().isoformat(),
         "last_updated_date": datetime.datetime.now().strftime("%d %B %Y"),
         "total_prodi": len(records),
@@ -1051,8 +1068,8 @@ def export_files(records):
         "total_ptn": total_ptn,
         "total_pts": total_pts,
         "ptn_list": list(PTN_CATALOG.keys()),
-        "source": "Balai Pengelolaan Pengujian Pendidikan (BPPP) Kemendikbudristek & Portal Resmi Perguruan Tinggi",
-        "license": "Open Data Commons / Educational Public Use"
+        "source": "Illustrative benchmark dataset authored for this prototype; no official source. Official figures: https://snpmb.id",
+        "license": "Code and illustrative dataset MIT; contains no official admissions data"
     }
     
     # 1. JSON
@@ -1075,23 +1092,25 @@ def export_files(records):
     # 4. CSV
     with open("data/ptn_keketatan.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow([
-            "id", "kode_prodi", "nama_prodi", "nama_prodi_en", "jenjang", "rumpun",
-            "ptn_id", "ptn_nama", "ptn_kota", "ptn_provinsi", "ptn_wilayah", "ptn_tipe", "ptn_klaster", "akreditasi",
-            "snbp_daya_tampung", "snbp_peminat_2024", "snbp_peminat_2023", "snbp_peminat_2022",
-            "snbp_keketatan_persen", "snbp_rasio", "snbp_kategori",
-            "snbt_daya_tampung", "snbt_peminat_2024", "snbt_peminat_2023", "snbt_peminat_2022",
-            "snbt_keketatan_persen", "snbt_rasio", "snbt_kategori"
-        ])
+        hdr = ["id", "kode_ilustratif", "nama_prodi", "nama_prodi_en", "jenjang", "rumpun",
+               "ptn_id", "ptn_nama", "ptn_kota", "ptn_provinsi", "ptn_wilayah", "ptn_tipe",
+               "ptn_klaster", "akreditasi_status", "data_status"]
+        for tr in ("snbp", "snbt", "mandiri"):
+            hdr += [f"{tr}_daya_tampung", f"{tr}_peminat_2024", f"{tr}_peminat_2023",
+                    f"{tr}_peminat_2022", f"{tr}_keketatan_persen", f"{tr}_rasio", f"{tr}_kategori"]
+        writer.writerow(hdr)
         for r in records:
-            writer.writerow([_csv_safe(v) for v in [
-                r["id"], r["kode_prodi"], r["nama_prodi"], r["nama_prodi_en"], r["jenjang"], r["rumpun"],
-                r["ptn_id"], r["ptn_nama"], r["ptn_kota"], r["ptn_provinsi"], r.get("ptn_wilayah", "Jawa"), r.get("ptn_tipe", "PTN"), r["ptn_klaster"], r["akreditasi_prodi"],
-                r["snbp"]["daya_tampung"], r["snbp"]["riwayat_peminat"]["2024"], r["snbp"]["riwayat_peminat"]["2023"], r["snbp"]["riwayat_peminat"]["2022"],
-                r["snbp"]["keketatan_persen"], r["snbp"]["rasio_persaingan"], r["snbp"]["kategori"],
-                r["snbt"]["daya_tampung"], r["snbt"]["riwayat_peminat"]["2024"], r["snbt"]["riwayat_peminat"]["2023"], r["snbt"]["riwayat_peminat"]["2022"],
-                r["snbt"]["keketatan_persen"], r["snbt"]["rasio_persaingan"], r["snbt"]["kategori"]
-            ]])
+            row = [r["id"], r["kode_ilustratif"], r["nama_prodi"], r["nama_prodi_en"], r["jenjang"],
+                   r["rumpun"], r["ptn_id"], r["ptn_nama"], r["ptn_kota"], r["ptn_provinsi"],
+                   r.get("ptn_wilayah", "Jawa"), r.get("ptn_tipe", "PTN"), r["ptn_klaster"],
+                   r["akreditasi_prodi"], r["data_status"]]
+            for tr in ("snbp", "snbt", "mandiri"):
+                d = r.get(tr)
+                row += ([d["daya_tampung"], d["riwayat_peminat"].get("2024", ""),
+                         d["riwayat_peminat"].get("2023", ""), d["riwayat_peminat"].get("2022", ""),
+                         d["keketatan_persen"], d["rasio_persaingan"], d["kategori"]]
+                        if d else [""] * 7)
+            writer.writerow([_csv_safe(v) for v in row])
     print("Exported data/ptn_keketatan.csv")
 
 if __name__ == "__main__":
