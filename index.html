@@ -656,7 +656,7 @@
                 <th class="p-3.5">Rumpun</th>
                 <th class="p-3.5 text-right">Kuota Ilustratif (SNBT PTN / Mandiri PTS)</th>
                 <th class="p-3.5 text-right">Peminat</th>
-                <th class="p-3.5 text-center">Peluang Lolos</th>
+                <th class="p-3.5 text-center">Rasio Ilustratif</th>
                 <th class="p-3.5 text-center">Rasio Kursi</th>
                 <th class="p-3.5 text-center">Tautan</th>
               </tr>
@@ -1213,7 +1213,7 @@
             </div>
             <div class="flex items-center space-x-2 flex-wrap gap-y-1.5 text-xs">
               <span class="px-3 py-1 rounded-lg font-bold badge-sangat-ketat">Paling Ketat: ${escapeHtml(matched[0].ptn_singkatan)} (${escapeHtml(trackData(matched[0], compTrack).keketatan_persen)}%)</span>
-              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Peluang Terbaik: ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(trackData(matched[matched.length - 1], compTrack).keketatan_persen)}%)</span>
+              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Rasio Terbesar (ilustratif): ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(trackData(matched[matched.length - 1], compTrack).keketatan_persen)}%)</span>
             </div>
           </div>
 
@@ -1392,8 +1392,8 @@
       // Balanced requires the backup to be strictly looser (m2 > m1); equal is not a safety net.
       const isNotLooser = m2.keketatan_persen <= m1.keketatan_persen;
       const extraNotes = [];
-      if (simTrack === 'snbp' && p1.ptn_provinsi !== p2.ptn_provinsi && !isHybrid) {
-        extraNotes.push('SNBP lintas provinsi: pilihan di luar provinsi asal sekolah dapat terkena ketentuan/kuota berbeda dan sebagian prodi membatasi pilihan lintas provinsi - periksa ketentuan resmi SNBP dan kampus tujuan sebelum finalisasi.');
+      if (simTrack === 'snbp' && !isHybrid) {
+        extraNotes.push('SNBP lintas provinsi: aturan umumnya mewajibkan minimal satu pilihan berada di provinsi asal sekolah. Simulator ini tidak meminta provinsi sekolah Anda, jadi tidak dapat memverifikasi aturan itu - periksa ketentuan resmi SNBP tahun berjalan sebelum finalisasi.');
       }
       if (simTrack === 'snbt') {
         extraNotes.push('Catatan SNBT: jumlah pilihan yang diizinkan dapat lebih dari 2 dan berubah per tahun; simulator ini hanya menilai 2 pilihan utama. Cek aturan resmi tahun berjalan.');

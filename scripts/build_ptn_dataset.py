@@ -247,91 +247,91 @@ PTN_CATALOG = {
     "TELKOM": {
         "id": "TELKOM", "nama": "Telkom University", "nama_en": "Telkom University",
         "singkatan": "TELKOM", "kota": "Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1990, "website": "https://telkomuniversity.ac.id", "spmb_url": "https://smb.telkomuniversity.ac.id", "warna": "#DC2626"
     },
     "BINUS": {
         "id": "BINUS", "nama": "Bina Nusantara University", "nama_en": "Bina Nusantara University",
         "singkatan": "BINUS", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://binus.ac.id", "spmb_url": "https://binus.ac.id/admissions", "warna": "#EA580C"
     },
     "UII": {
         "id": "UII", "nama": "Universitas Islam Indonesia", "nama_en": "Universitas Islam Indonesia",
         "singkatan": "UII", "kota": "Sleman", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1945, "website": "https://uii.ac.id", "spmb_url": "https://pmb.uii.ac.id", "warna": "#1D4ED8"
     },
     "UMY": {
         "id": "UMY", "nama": "Universitas Muhammadiyah Yogyakarta", "nama_en": "Muhammadiyah University of Yogyakarta",
         "singkatan": "UMY", "kota": "Bantul", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://umy.ac.id", "spmb_url": "https://admisi.umy.ac.id", "warna": "#CA8A04"
     },
     "UNPAR": {
         "id": "UNPAR", "nama": "Universitas Katolik Parahyangan", "nama_en": "Parahyangan Catholic University",
         "singkatan": "UNPAR", "kota": "Bandung", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1955, "website": "https://unpar.ac.id", "spmb_url": "https://pmb.unpar.ac.id", "warna": "#0369A1"
     },
     "ATMAJAYA": {
         "id": "ATMAJAYA", "nama": "Unika Atma Jaya", "nama_en": "Atma Jaya Catholic University of Indonesia",
         "singkatan": "ATMAJAYA", "kota": "Jakarta Selatan", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1960, "website": "https://atmajaya.ac.id", "spmb_url": "https://pmb.atmajaya.ac.id", "warna": "#1E3A8A"
     },
     "UPH": {
         "id": "UPH", "nama": "Universitas Pelita Harapan", "nama_en": "Pelita Harapan University",
         "singkatan": "UPH", "kota": "Tangerang", "provinsi": "Banten",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1994, "website": "https://uph.edu", "spmb_url": "https://admission.uph.edu", "warna": "#1D4ED8"
     },
     "TRISAKTI": {
         "id": "TRISAKTI", "nama": "Universitas Trisakti", "nama_en": "Trisakti University",
         "singkatan": "TRISAKTI", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1965, "website": "https://trisakti.ac.id", "spmb_url": "https://spmb.trisakti.ac.id", "warna": "#0284C7"
     },
     "UNTAR": {
         "id": "UNTAR", "nama": "Universitas Tarumanagara", "nama_en": "Tarumanagara University",
         "singkatan": "UNTAR", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1959, "website": "https://untar.ac.id", "spmb_url": "https://admisi.untar.ac.id", "warna": "#B91C1C"
     },
     "UMN": {
         "id": "UMN", "nama": "Universitas Multimedia Nusantara", "nama_en": "Multimedia Nusantara University",
         "singkatan": "UMN", "kota": "Tangerang", "provinsi": "Banten",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 2006, "website": "https://umn.ac.id", "spmb_url": "https://pmb.umn.ac.id", "warna": "#0284C7"
     },
     "PETRA": {
         "id": "PETRA", "nama": "Universitas Kristen Petra", "nama_en": "Petra Christian University",
         "singkatan": "PETRA", "kota": "Surabaya", "provinsi": "Jawa Timur",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1961, "website": "https://petra.ac.id", "spmb_url": "https://admission.petra.ac.id", "warna": "#1E40AF"
     },
     "UMS": {
         "id": "UMS", "nama": "Universitas Muhammadiyah Surakarta", "nama_en": "Muhammadiyah University of Surakarta",
         "singkatan": "UMS", "kota": "Surakarta", "provinsi": "Jawa Tengah",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1981, "website": "https://ums.ac.id", "spmb_url": "https://pmb.ums.ac.id", "warna": "#2563EB"
     },
     "PRESUNIV": {
         "id": "PRESUNIV", "nama": "President University", "nama_en": "President University",
         "singkatan": "PRESUNIV", "kota": "Cikarang", "provinsi": "Jawa Barat",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 2001, "website": "https://president.ac.id", "spmb_url": "https://admission.president.ac.id", "warna": "#991B1B"
     },
     "USD": {
         "id": "USD", "nama": "Universitas Sanata Dharma", "nama_en": "Sanata Dharma University",
         "singkatan": "USD", "kota": "Sleman / Yogyakarta", "provinsi": "D.I. Yogyakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1955, "website": "https://usd.ac.id", "spmb_url": "https://pmb.usd.ac.id", "warna": "#047857"
     },
     "MERCU": {
         "id": "MERCU", "nama": "Universitas Mercu Buana", "nama_en": "Mercu Buana University",
         "singkatan": "MERCU", "kota": "Jakarta Barat", "provinsi": "DKI Jakarta",
-        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS Unggul", "akreditasi": "belum diverifikasi",
+        "wilayah": "Jawa", "tipe": "PTS", "klaster": "PTS (ilustratif)", "akreditasi": "belum diverifikasi",
         "tahun_berdiri": 1985, "website": "https://mercubuana.ac.id", "spmb_url": "https://pendaftaran.mercubuana.ac.id", "warna": "#0369A1"
     }
 }

@@ -197,7 +197,7 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
    - Modal detail dengan riwayat peminat ilustratif (IPB Kedokteran hanya 2024; tidak ada riwayat 2022-2023), kurikulum inti, prospek karir, serta tautan portal penerimaan institusi.
 
 5. **Dukungan Dwibahasa Penuh:**
-   - Beralih antara Bahasa Indonesia dan English secara instan dengan sinkronisasi parameter URL (`?lang=en` atau `?lang=id`).
+   - Beralih label antarmuka utama antara Bahasa Indonesia dan English (sebagian teks simulator/filter tetap Bahasa Indonesia) dengan sinkronisasi parameter URL (`?lang=en` atau `?lang=id`).
 
 ---
 
@@ -273,7 +273,7 @@ The illustrative dataset covers 50 institutions across 5 geographical zones. Acc
 - **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under independent-admission illustrative data.
 - **Choice Portfolio Simulator:** Detects duplicate choices, inverted or equally selective backups (including PTN+PTS; equal is not a safety net, balanced requires the backup to be strictly less selective), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2, and its output card is labelled as separate independent PTS admission.
 - **Directory:** Illustrative applicant history (IPB Medicine 2024 only) and links to university admission portals.
-- **Full Bilingual Support:** Real-time localization between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`).
+- **Partial English Support:** Key interface strings localized; simulator, filters and detail modal remain primarily Indonesian between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`).
 - **Open Data Distribution:** Machine-readable datasets exported in JSON and CSV for researchers, educators, and prospective applicants.
 
 ---
