@@ -24,7 +24,7 @@ Di mana:
 
 ## 2. Rasio Persaingan (Competition Ratio)
 
-Rasio persaingan merepresentasikan peluang satu orang pendaftar dibandingkan dengan total kandidat yang bersaing memperebutkan satu kursi.
+Rasio persaingan merepresentasikan perbandingan satu kursi daya tampung terhadap jumlah total pendaftar yang memperebutkannya (indikator rasio kompetisi, bukan probabilitas kelulusan individu).
 
 ### Formula Matematis
 
@@ -49,7 +49,7 @@ Skala kanonis proyek ini (bukan skala resmi SNPMB), diterapkan sama di hero, met
 
 ---
 
-## 4. Contoh Komputasi Kasus Nyata
+## 4. Contoh Komputasi Ilustratif
 
 Sebagai contoh hitungan ilustratif (bukan data prodi nyata):
 - Program Studi: **S1 Kedokteran**

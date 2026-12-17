@@ -19,7 +19,7 @@ Universitas Padjadjaran (UNPAD) didirikan pada tanggal 11 September 1957 di Band
 
 ## 2. Profil Keketatan Program Studi Unggulan
 
-Tingginya animo pendaftar menyebabkan persentase keketatan program studi sarjana di UNPAD berada pada kategori **Sangat Ketat** ($< 2,50\%$, skala kanonis proyek):
+Dalam dataset ilustratif ini, program studi sarjana contoh di UNPAD berada pada kategori **Sangat Ketat** ($< 2,50\%$) hingga **Ketat** ($2,50\% - 5,00\%$, skala kanonis proyek):
 
 | Program Studi | Rumpun | Keketatan SNBP (%) | Rasio SNBP | Keketatan SNBT (%) | Rasio SNBT |
 |---|---|---|---|---|---|

@@ -38,11 +38,13 @@ Materi UTBK difokuskan pada kemampuan bernalar kritis, literasi, dan pemecahan m
 
 ---
 
-## 3. Distribusi Skor & Ambang Batas Persentil (Percentile Bands)
+## 3. Distribusi Skor & Ambang Batas Persentil (Ilustrasi Konseptual)
+
+> **Catatan:** Rentang skor di bawah hanyalah ilustrasi kasar konseptual; panitia SNPMB tidak menerbitkan ambang batas (*passing grade*) resmi per program studi.
 
 Nilai UTBK dinormalisasi ke dalam skala standar dengan rata-rata nasional ($\mu \approx 500$) dan simpangan baku ($\sigma \approx 100$):
 
-| Persentil Nasional | Rentang Skor UTBK | Estimasi Kategori Program Studi Lolos |
+| Persentil Nasional | Rentang Skor UTBK | Contoh Kelompok Program Studi (Ilustratif) |
 |---|---|---|
 | **Top 1%** (Persentil $\ge 99$) | **$> 720$** | Pendidikan Dokter (UI, UGM, UNAIR), STEI-Komputasi ITB, FASILKOM UI |
 | **Top 5%** (Persentil $95 - 99$) | **$650 - 720$** | Farmasi, Teknik Sipil/Mesin/Industri ITB/ITS/UGM, Hukum UI, FEB UGM |

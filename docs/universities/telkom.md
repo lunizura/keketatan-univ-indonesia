@@ -11,7 +11,7 @@ Telkom University didirikan di bawah naungan Yayasan Pendidikan Telkom (YPT) dan
 
 - **Kode Institusi:** TELKOM
 - **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
-- **Status Kelembagaan:** Perguruan Tinggi Swasta Unggul (PTS (ilustratif))
+- **Status Kelembagaan:** Perguruan Tinggi Swasta (PTS, ilustratif)
 - **Lokasi Kampus:** Kampus Dayeuhkolot, Bandung, Jawa Barat
 - **Portal SPMB:** https://smb.telkomuniversity.ac.id
 

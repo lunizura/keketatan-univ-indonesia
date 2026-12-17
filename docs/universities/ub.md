@@ -3,7 +3,7 @@
 > **Angka keketatan di halaman ini ilustratif (v1 Prototype), bukan data resmi SNPMB/universitas, dan dapat berbeda dari dataset JSON.** Jangan kutip sebagai data resmi; verifikasi di snpmb.id dan portal kampus. Akreditasi tidak diverifikasi di proyek ini.
 
 
-Universitas Brawijaya (UB) didirikan pada tanggal 5 Januari 1963 di Kota Malang, Jawa Timur. UB secara konsisten tercatat sebagai perguruan tinggi negeri dengan jumlah pendaftar terbanyak di Indonesia dalam seleksi SNBP dan SNBT, seringkali melampaui 60.000 hingga 75.000 pendaftar setiap tahunnya.
+Universitas Brawijaya (UB) didirikan pada tanggal 5 Januari 1963 di Kota Malang, Jawa Timur. UB merupakan salah satu perguruan tinggi negeri dengan jumlah peminat tinggi dalam seleksi SNBP dan SNBT (verifikasi angka pendaftar resmi di snpmb.id dan selma.ub.ac.id).
 
 ---
 
@@ -19,7 +19,7 @@ Universitas Brawijaya (UB) didirikan pada tanggal 5 Januari 1963 di Kota Malang,
 
 ## 2. Profil Keketatan Program Studi Unggulan
 
-Dengan daya tampung mahasiswa baru yang sangat besar (>15.000 kursi di seluruh jenjang), UB tetap mempertahankan rasio seleksi yang ketat karena tingginya animo pendaftar nasional:
+Dalam dataset ilustratif ini, program studi unggulan UB tetap menunjukkan rasio persaingan yang ketat:
 
 | Program Studi | Rumpun | Keketatan SNBP (%) | Rasio SNBP | Keketatan SNBT (%) | Rasio SNBT |
 |---|---|---|---|---|---|

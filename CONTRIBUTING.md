@@ -41,7 +41,7 @@ Run the automated validation test suite before submitting any pull request:
 python -m unittest discover tests
 ```
 
-All 7 test cases must pass with `OK` status.
+All unit tests must pass with `OK` status.
 
 ---
 

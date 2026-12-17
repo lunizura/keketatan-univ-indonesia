@@ -20,7 +20,6 @@ because private universities do not participate in SNBP/SNBT. Includes:
 import json
 import csv
 import os
-import datetime
 
 def _csv_safe(value):
     """Neutralise spreadsheet formula injection in exported CSV cells."""
@@ -351,6 +350,21 @@ PRODI_KB = {
         "karir": {
             "id": ["Dokter Umum", "Dokter Spesialis", "Peneliti Biomedis", "Konsultan Kesehatan", "Direktur Rumah Sakit"],
             "en": ["General Practitioner", "Medical Specialist", "Biomedical Researcher", "Healthcare Consultant", "Hospital Director"]
+        }
+    },
+    "Ilmu Komputer": {
+        "nama_en": "Computer Science",
+        "deskripsi": {
+            "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
+            "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
+        },
+        "fokus": {
+            "id": ["Algoritma & Struktur Data", "Rekayasa Perangkat Lunak", "Machine Learning & AI", "Keamanan Siber & Jaringan"],
+            "en": ["Algorithms & Data Structures", "Software Engineering", "Machine Learning & AI", "Cybersecurity & Networks"]
+        },
+        "karir": {
+            "id": ["Software Engineer", "AI/ML Engineer", "Data Scientist", "Solutions Architect", "Cybersecurity Analyst"],
+            "en": ["Software Engineer", "AI/ML Engineer", "Data Scientist", "Solutions Architect", "Cybersecurity Analyst"]
         }
     },
     "Teknik Informatika": {
@@ -986,8 +1000,8 @@ def build_dataset():
         prodi_kb = PRODI_KB.get(prodi_name, {
             "nama_en": prodi_name,
             "deskripsi": {
-                "id": f"Program studi {prodi_name} di {ptn_info['nama']} dengan kurikulum berstandar nasional dan keunggulan riset unggul.",
-                "en": f"The {prodi_name} program at {ptn_info['nama_en']} featuring accredited curricula and leading academic research."
+                "id": f"Program studi {prodi_name} di {ptn_info['nama']} yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+                "en": f"The {prodi_name} program at {ptn_info['nama_en']} covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
             },
             "fokus": {
                 "id": ["Fondasi Keilmuan", "Penerapan Praktik", "Riset & Analisis", "Etika Profesi"],
@@ -1041,15 +1055,16 @@ def build_dataset():
         }
         records.append(item)
     
-    # Unique illustrative codes (never official program codes).
+    records.sort(key=lambda x: (0, x["snbt"]["keketatan_persen"]) if x["ptn_tipe"] == "PTN"
+                 else (1, x["mandiri"]["keketatan_persen"]))
+
+    # Unique illustrative codes assigned after canonical sort (never official program codes).
     seen = {}
     for r in records:
         seen[r["ptn_id"]] = seen.get(r["ptn_id"], 0) + 1
         r["kode_ilustratif"] = f"ILU-{r['ptn_id']}-{seen[r['ptn_id']]:03d}"
         if r["id"] == "ipb-kedokteran":
-            r["catatan"] = "Program studi baru: tidak ada riwayat 2022-2023; angka 2024 ilustratif."
-    records.sort(key=lambda x: (0, x["snbt"]["keketatan_persen"]) if x["ptn_tipe"] == "PTN"
-                 else (1, x["mandiri"]["keketatan_persen"]))
+            r["catatan"] = "Program studi baru: tidak ada riwayat peminat 2022-2023 yang ditampilkan; angka 2024 pun ilustratif, bukan data resmi."
     return records
 
 def export_files(records):
@@ -1057,33 +1072,50 @@ def export_files(records):
     
     total_ptn = len([k for k, v in PTN_CATALOG.items() if v.get("tipe") == "PTN"])
     total_pts = len([k for k, v in PTN_CATALOG.items() if v.get("tipe") == "PTS"])
+    ptn_prodi = len([r for r in records if r.get("ptn_tipe") == "PTN"])
+    pts_prodi = len([r for r in records if r.get("ptn_tipe") == "PTS"])
     
     metadata = {
         "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Universitas Indonesia",
-        "description": "PROTOTYPE ONLY: synthetic illustrative figures, NOT official SNPMB data. PTS rows are mandiri-illustrative only.",
-        "last_updated_iso": datetime.datetime.now().isoformat(),
-        "last_updated_date": datetime.datetime.now().strftime("%d %B %Y"),
+        "dataset_label_id": "Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi",
+        "dataset_label_en": "Illustrative Benchmark Dataset (v1 Prototype) - illustrative data, not official",
+        "description": "PROTOTYPE ONLY: synthetic/illustrative benchmark figures for demonstrating the interface and simulator. NOT official SNPMB/BPPP data, NOT compiled from official releases, and must not be used for real application decisions. Verify all figures on the official SNPMB portal (snpmb.id) and university admissions pages.",
+        "provenance": "Hand-authored illustrative benchmark values (round-number, monotonic trends). No official dataset was ingested. PTS rows are illustrative independent-admission (mandiri) examples only; private universities do not take part in SNBP/SNBT, so PTS rows have no snbp/snbt fields.",
+        "last_updated_date": "15 December 2026 (honesty relabel; figures unchanged in magnitude)",
         "total_prodi": len(records),
         "total_universitas": len(PTN_CATALOG),
         "total_ptn": total_ptn,
         "total_pts": total_pts,
+        "ptn_prodi": ptn_prodi,
+        "pts_prodi": pts_prodi,
         "ptn_list": list(PTN_CATALOG.keys()),
         "source": "Illustrative benchmark dataset authored for this prototype; no official source. Official figures: https://snpmb.id",
-        "license": "Code and illustrative dataset MIT; contains no official admissions data"
+        "kode_status": "kode_ilustratif values are invented unique placeholders, not official SNPMB program codes.",
+        "accreditation_status": "Accreditation is not verified in this dataset (belum diverifikasi); check BAN-PT/LAM.",
+        "thresholds_canonical": {
+            "Sangat Ketat": "<2.50%",
+            "Ketat": "2.50-5.00%",
+            "Sedang": ">5.00-10.00%",
+            "Terbuka": ">10.00%",
+            "ratio": "1 : round(peminat/daya_tampung)"
+        },
+        "license": "Code MIT. Illustrative dataset: MIT as original prototype material; it contains no official admissions data."
     }
     
     # 1. JSON
-    with open("data/ptn_keketatan.json", "w", encoding="utf-8") as f:
+    with open("data/ptn_keketatan.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(records, f, indent=2, ensure_ascii=False)
+        f.write("\n")
     print(f"Exported data/ptn_keketatan.json ({len(records)} prodi)")
     
     # 2. Metadata JSON
-    with open("data/metadata.json", "w", encoding="utf-8") as f:
+    with open("data/metadata.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(metadata, f, indent=2, ensure_ascii=False)
+        f.write("\n")
     print("Exported data/metadata.json")
 
     # 3. JS for direct client-side loading
-    with open("data/ptn_keketatan.js", "w", encoding="utf-8") as f:
+    with open("data/ptn_keketatan.js", "w", encoding="utf-8", newline="\n") as f:
         f.write("window.KEKETATAN_METADATA = " + json.dumps(metadata, indent=2, ensure_ascii=False) + ";\n")
         f.write("window.PTN_CATALOG = " + json.dumps(PTN_CATALOG, indent=2, ensure_ascii=False) + ";\n")
         f.write("window.PTN_KEKETATAN_DATA = " + json.dumps(records, indent=2, ensure_ascii=False) + ";\n")
@@ -1091,7 +1123,7 @@ def export_files(records):
 
     # 4. CSV
     with open("data/ptn_keketatan.csv", "w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
+        writer = csv.writer(f, lineterminator="\n")
         hdr = ["id", "kode_ilustratif", "nama_prodi", "nama_prodi_en", "jenjang", "rumpun",
                "ptn_id", "ptn_nama", "ptn_kota", "ptn_provinsi", "ptn_wilayah", "ptn_tipe",
                "ptn_klaster", "akreditasi_status", "data_status"]

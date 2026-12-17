@@ -33,5 +33,5 @@ Kapasitas daya tampung program studi mengalami fluktuasi tahunan yang dipengaruh
 ## 3. Implikasi Daya Tampung terhadap Keketatan
 
 Daya tampung berbanding lurus dengan persentase keketatan:
-- Semakin **besar** daya tampung pada peminat yang konstan, peluang kelulusan akan semakin **tinggi** (persentase keketatan meningkat).
+- Semakin **besar** daya tampung pada peminat yang konstan, rasio keketatan menjadi lebih longgar (persentase daya tampung per peminat meningkat; ini merupakan rasio persaingan, bukan probabilitas kelulusan otomatis).
 - Program studi dengan daya tampung kecil ($\le 30$ kursi) seperti Kedokteran Gigi atau Aktuaria cenderung memiliki tingkat keketatan ekstrem meskipun jumlah peminatnya tidak sebesar program studi umum.

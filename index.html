@@ -162,7 +162,7 @@
     }
 
     /* Rank Medals */
-     .rank-medal-1 { color:#713f12;
+    .rank-medal-1 {
       background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
       color: #92400e;
       border: 1px solid #f59e0b;
@@ -185,15 +185,15 @@
 <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col font-sans">
 
   <!-- Top Announcement Masthead -->
-  <header class="bg-slate-950 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800/80 sticky top-0 z-50">
+  <header class="bg-slate-950 text-slate-300 text-xs py-2.5 px-4 border-b border-slate-800/80 z-50">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2.5">
       <div class="flex items-center space-x-2.5">
-        <span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-emerald-400 ring-4 ring-emerald-500/20"></span>
+        <span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-emerald-400 ring-4 ring-emerald-500/20" aria-hidden="true"></span>
         <span id="announcement-text" class="font-medium tracking-wide">Dataset Ilustratif (v1 Prototype) - data ilustratif, BUKAN resmi &bull; 35 PTN (SNBP/SNBT) &bull; 15 PTS (mandiri, terpisah)</span>
       </div>
       <div class="flex items-center space-x-4">
         <span class="text-slate-400 font-mono-num hidden md:inline" id="announcement-updated">Relabel kejujuran data: 15 Desember 2026</span>
-        <button id="lang-toggle-btn" class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-md bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition shadow-inner font-mono text-xs" title="Ganti Bahasa / Switch Language">
+        <button id="lang-toggle-btn" type="button" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition shadow-inner font-mono text-xs focus:outline-none focus:ring-2 focus:ring-sky-400" title="Ganti Bahasa / Switch Language" aria-label="Ganti bahasa antarmuka (ID/EN)">
           <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
           <span id="lang-label-id" class="font-bold text-sky-400">ID</span>
           <span class="text-slate-600">/</span>
@@ -204,7 +204,7 @@
   </header>
 
   <!-- Editorial Main Navigation -->
-  <nav class="bg-white border-b border-slate-200 z-40">
+  <nav class="bg-white border-b border-slate-200 z-40" aria-label="Navigasi Utama">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <div class="flex items-center space-x-3.5">
@@ -323,27 +323,27 @@
   </section>
 
   <!-- Primary Segmented Tab Navigation -->
-  <section class="bg-slate-100/90 border-b border-slate-200 sticky top-10 z-30 backdrop-blur-md">
+  <section class="bg-slate-100/90 border-b border-slate-200 sticky top-0 z-30 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5">
-      <nav class="flex items-center space-x-1.5 sm:space-x-2 overflow-x-auto text-xs sm:text-sm font-semibold p-1 bg-slate-200/80 rounded-xl" aria-label="Tabs">
+      <nav class="flex items-center space-x-1.5 sm:space-x-2 overflow-x-auto text-xs sm:text-sm font-semibold p-1 bg-slate-200/80 rounded-xl" role="tablist" aria-label="Menu Modul Utama">
         
-        <button id="tab-btn-leaderboard" onclick="switchTab('leaderboard')" class="py-2.5 px-3.5 sm:px-4 rounded-lg tab-active transition whitespace-nowrap flex items-center space-x-2">
-          <svg class="w-4 h-4 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+        <button id="tab-btn-leaderboard" type="button" role="tab" aria-selected="true" aria-controls="section-leaderboard" onclick="switchTab('leaderboard')" class="py-2.5 px-3.5 sm:px-4 rounded-lg tab-active transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <svg class="w-4 h-4 text-sky-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
           <span id="tab-lbl-leaderboard">Peringkat Terketat Nasional</span>
         </button>
 
-        <button id="tab-btn-compare" onclick="switchTab('compare')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2">
-          <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        <button id="tab-btn-compare" type="button" role="tab" aria-selected="false" aria-controls="section-compare" onclick="switchTab('compare')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <svg class="w-4 h-4 text-slate-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
           <span id="tab-lbl-compare">Komparasi Antar-Kampus</span>
         </button>
 
-        <button id="tab-btn-simulator" onclick="switchTab('simulator')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2">
-          <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+        <button id="tab-btn-simulator" type="button" role="tab" aria-selected="false" aria-controls="section-simulator" onclick="switchTab('simulator')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <svg class="w-4 h-4 text-slate-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
           <span id="tab-lbl-simulator">Kalkulator Strategi Pilihan</span>
         </button>
 
-        <button id="tab-btn-directory" onclick="switchTab('directory')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2">
-          <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+        <button id="tab-btn-directory" type="button" role="tab" aria-selected="false" aria-controls="section-directory" onclick="switchTab('directory')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <svg class="w-4 h-4 text-slate-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
           <span id="tab-lbl-directory">Direktori Semua Jurusan</span>
         </button>
 
@@ -363,7 +363,7 @@
     <!-- ========================================== -->
     <!-- TAB 1: LEADERBOARD NASIONAL TERKETAT       -->
     <!-- ========================================== -->
-    <div id="section-leaderboard" class="space-y-6">
+    <div id="section-leaderboard" role="tabpanel" aria-labelledby="tab-btn-leaderboard" class="space-y-6">
       
       <!-- Leaderboard Header & Interactive Filters -->
       <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200/90 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
@@ -371,24 +371,24 @@
           <div class="flex items-center space-x-2">
             <h3 id="lb-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">Peringkat Ilustratif Program Studi (Prototype)</h3>
           </div>
-          <p id="lb-subtitle" class="text-xs sm:text-sm text-slate-500 mt-1">Data ilustratif bukan resmi. SNBP/SNBT: PTN saja. PTS hanya pada tab Mandiri PTS (Ilustratif), terpisah dari seleksi nasional.</p>
+          <p id="lb-subtitle" class="text-xs sm:text-sm text-slate-600 mt-1">Data ilustratif bukan resmi. SNBP/SNBT: PTN saja. PTS hanya pada tab Mandiri PTS (Ilustratif), terpisah dari seleksi nasional.</p>
         </div>
         
         <!-- Controls: Jalur Toggle & Dropdowns -->
         <div class="flex flex-wrap items-center gap-2.5">
-          <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-semibold">
-            <button id="lb-track-snbt" onclick="setLeaderboardTrack('snbt')" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition">SNBT (UTBK)</button>
-            <button id="lb-track-snbp" onclick="setLeaderboardTrack('snbp')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">SNBP (Rapor, PTN)</button>
-            <button id="lb-track-mandiri" onclick="setLeaderboardTrack('mandiri')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">Mandiri PTS (Ilustratif)</button>
+          <div class="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-semibold max-w-full" role="group" aria-label="Pilih jalur seleksi peringkat">
+            <button id="lb-track-snbt" type="button" aria-pressed="true" onclick="setLeaderboardTrack('snbt')" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition">SNBT (UTBK)</button>
+            <button id="lb-track-snbp" type="button" aria-pressed="false" onclick="setLeaderboardTrack('snbp')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">SNBP (Rapor, PTN)</button>
+            <button id="lb-track-mandiri" type="button" aria-pressed="false" onclick="setLeaderboardTrack('mandiri')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">Mandiri PTS (Ilustratif)</button>
           </div>
           
-          <select id="lb-tipe-select" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <select id="lb-tipe-select" aria-label="Filter tipe institusi pada peringkat" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
             <option value="ALL">Sesuai jalur (SNBP/SNBT=PTN, Mandiri=PTS)</option>
             <option value="PTN">PTN (Negeri)</option>
             <option value="PTS">PTS (Swasta)</option>
           </select>
 
-          <select id="lb-wilayah-select" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <select id="lb-wilayah-select" aria-label="Filter wilayah pada peringkat" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
             <option value="ALL">Semua Wilayah</option>
             <option value="Jawa">Jawa</option>
             <option value="Sumatera">Sumatera</option>
@@ -397,7 +397,7 @@
             <option value="Bali-Nusa Tenggara">Bali-Nusa Tenggara</option>
           </select>
 
-          <select id="lb-rumpun-select" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+          <select id="lb-rumpun-select" aria-label="Filter rumpun ilmu pada peringkat" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
             <option value="ALL">Semua Rumpun</option>
             <option value="Saintek">Saintek (IPA)</option>
             <option value="Soshum">Soshum (IPS)</option>
@@ -433,35 +433,35 @@
     <!-- ========================================== -->
     <!-- TAB 2: KOMPARASI ANTAR-KAMPUS              -->
     <!-- ========================================== -->
-    <div id="section-compare" class="hidden space-y-6">
+    <div id="section-compare" role="tabpanel" aria-labelledby="tab-btn-compare" class="hidden space-y-6">
       
       <!-- Comparison Control Panel -->
       <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-4">
         <div>
           <h3 id="comp-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">Komparasi Prodi Sejenis Lintas Kampus</h3>
-          <p id="comp-subtitle" class="text-xs sm:text-sm text-slate-500 mt-1">Data ilustratif bukan resmi. Pada SNBP/SNBT hanya PTN yang dibandingkan; PTS hanya pada Mandiri PTS (Ilustratif).</p>
+          <p id="comp-subtitle" class="text-xs sm:text-sm text-slate-600 mt-1">Data ilustratif bukan resmi. Pada SNBP/SNBT hanya PTN yang dibandingkan; PTS hanya pada Mandiri PTS (Ilustratif).</p>
         </div>
 
         <div class="flex flex-wrap items-center gap-4 pt-2">
           <div class="w-full sm:w-auto">
-            <label id="comp-lbl-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Pilih Program Studi:</label>
+            <label id="comp-lbl-select" for="compare-prodi-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Pilih Program Studi:</label>
             <select id="compare-prodi-select" onchange="renderComparison()" class="w-full sm:w-80 px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-semibold text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
               <!-- Dynamically populated prodi options -->
             </select>
           </div>
           <div class="w-full sm:w-auto">
-            <label id="comp-lbl-track" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Jalur Seleksi:</label>
-            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-semibold">
-              <button id="comp-track-snbt" onclick="setCompareTrack('snbt')" class="px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm transition">SNBT (UTBK)</button>
-              <button id="comp-track-snbp" onclick="setCompareTrack('snbp')" class="px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition">SNBP (Rapor, PTN)</button>
-              <button id="comp-track-mandiri" onclick="setCompareTrack('mandiri')" class="px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition">Mandiri PTS (Ilustratif)</button>
+            <span id="comp-lbl-track" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Jalur Seleksi:</span>
+            <div class="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-semibold max-w-full" role="group" aria-labelledby="comp-lbl-track">
+              <button id="comp-track-snbt" type="button" aria-pressed="true" onclick="setCompareTrack('snbt')" class="px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm transition">SNBT (UTBK)</button>
+              <button id="comp-track-snbp" type="button" aria-pressed="false" onclick="setCompareTrack('snbp')" class="px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition">SNBP (Rapor, PTN)</button>
+              <button id="comp-track-mandiri" type="button" aria-pressed="false" onclick="setCompareTrack('mandiri')" class="px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition">Mandiri PTS (Ilustratif)</button>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Comparison Visual Results Container -->
-      <div id="compare-results-container" class="space-y-6">
+      <div id="compare-results-container" aria-live="polite" class="space-y-6">
         <!-- Dynamically injected comparison cards -->
       </div>
     </div>
@@ -469,30 +469,30 @@
     <!-- ========================================== -->
     <!-- TAB 3: SIMULATOR STRATEGI PILIHAN          -->
     <!-- ========================================== -->
-    <div id="section-simulator" class="hidden space-y-6">
+    <div id="section-simulator" role="tabpanel" aria-labelledby="tab-btn-simulator" class="hidden space-y-6">
       
       <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-5">
         <div>
           <h3 id="sim-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">Simulator Portofolio Pilihan 1 &amp; Pilihan 2</h3>
-          <p id="sim-subtitle" class="text-xs sm:text-sm text-slate-500 mt-1">Data ilustratif bukan resmi. Pasangan Pilihan 1 + Pilihan 2 SNBP/SNBT hanya berisi PTN. PTS adalah pendaftaran mandiri terpisah di luar pasangan seleksi nasional, bukan Pilihan 2 SNBP/SNBT. Catatan SNBT: aturan jumlah pilihan dapat berubah per tahun (pernah hingga 4 pilihan) - cek ketentuan resmi tahun berjalan; simulator ini memodelkan 2 pilihan utama.</p>
+          <p id="sim-subtitle" class="text-xs sm:text-sm text-slate-600 mt-1">Data ilustratif bukan resmi. Pasangan Pilihan 1 + Pilihan 2 SNBP/SNBT hanya berisi PTN. PTS adalah pendaftaran mandiri terpisah di luar pasangan seleksi nasional, bukan Pilihan 2 SNBP/SNBT. Catatan SNBT: aturan jumlah pilihan dapat berubah per tahun (pernah hingga 4 pilihan) - cek ketentuan resmi tahun berjalan; simulator ini memodelkan 2 pilihan utama.</p>
         </div>
 
         <!-- Quick Preset Scenarios -->
         <div class="flex items-center space-x-2 flex-wrap gap-y-2 pt-1 border-t border-slate-100">
-          <span class="text-xs font-bold text-slate-500 uppercase tracking-wide">Pilihan Skenario Cepat:</span>
-          <button onclick="applySimPreset('extreme')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition shadow-xs">
+          <span class="text-xs font-bold text-slate-600 uppercase tracking-wide">Pilihan Skenario Cepat:</span>
+          <button type="button" onclick="applySimPreset('extreme')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition shadow-xs">
             Kedokteran (UI + UGM) &bull; Risiko Ekstrem
           </button>
-          <button onclick="applySimPreset('tech')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100 transition shadow-xs">
+          <button type="button" onclick="applySimPreset('tech')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100 transition shadow-xs">
             Informatika &amp; SI (ITB + ITS) &bull; Ambisius
           </button>
-          <button onclick="applySimPreset('balanced')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition shadow-xs">
+          <button type="button" onclick="applySimPreset('balanced')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition shadow-xs">
             Psikologi + Hukum (UGM + UNS) &bull; Seimbang
           </button>
-          <button onclick="applySimPreset('hybrid_it')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-purple-50 text-purple-700 border border-purple-200 hover:bg-purple-100 transition shadow-xs">
+          <button type="button" onclick="applySimPreset('hybrid_it')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-purple-50 text-purple-700 border border-purple-200 hover:bg-purple-100 transition shadow-xs">
             Ilmu Komputer UI (SNBT) + Informatika TELKOM (mandiri PTS, terpisah)
           </button>
-          <button onclick="applySimPreset('hybrid_med')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition shadow-xs">
+          <button type="button" onclick="applySimPreset('hybrid_med')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition shadow-xs">
             Kedokteran UGM (SNBT) + Kedokteran UMY (mandiri PTS, terpisah)
           </button>
         </div>
@@ -506,11 +506,11 @@
               <span class="text-xs text-sky-900 font-bold font-mono-num" id="sim-p1-ptn-count"></span>
             </div>
             <div>
-              <label id="sim-lbl-p1-ptn" class="block text-xs font-bold text-slate-700 mb-1.5">Perguruan Tinggi Negeri (PTN saja untuk SNBP/SNBT):</label>
+              <label id="sim-lbl-p1-ptn" for="sim-p1-ptn" class="block text-xs font-bold text-slate-700 mb-1.5">Perguruan Tinggi Negeri (PTN saja untuk SNBP/SNBT):</label>
               <select id="sim-p1-ptn" onchange="updateSimProdiOptions(1)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 shadow-sm focus:ring-2 focus:ring-sky-500"></select>
             </div>
             <div>
-              <label id="sim-lbl-p1-prodi" class="block text-xs font-bold text-slate-700 mb-1.5">Program Studi:</label>
+              <label id="sim-lbl-p1-prodi" for="sim-p1-prodi" class="block text-xs font-bold text-slate-700 mb-1.5">Program Studi:</label>
               <select id="sim-p1-prodi" onchange="runSimulation()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 shadow-sm focus:ring-2 focus:ring-sky-500"></select>
             </div>
             <div id="sim-p1-preview" class="p-3.5 bg-white rounded-xl border border-sky-200 text-xs text-slate-600 shadow-xs">
@@ -525,11 +525,11 @@
               <span class="text-xs text-slate-600 font-bold font-mono-num" id="sim-p2-ptn-count"></span>
             </div>
             <div>
-              <label id="sim-lbl-p2-ptn" class="block text-xs font-bold text-slate-700 mb-1.5">Pilihan 2 PTN, atau PTS mandiri terpisah (bukan pilihan SNBP/SNBT):</label>
+              <label id="sim-lbl-p2-ptn" for="sim-p2-ptn" class="block text-xs font-bold text-slate-700 mb-1.5">Pilihan 2 PTN, atau PTS mandiri terpisah (bukan pilihan SNBP/SNBT):</label>
               <select id="sim-p2-ptn" onchange="updateSimProdiOptions(2)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 shadow-sm focus:ring-2 focus:ring-sky-500"></select>
             </div>
             <div>
-              <label id="sim-lbl-p2-prodi" class="block text-xs font-bold text-slate-700 mb-1.5">Program Studi:</label>
+              <label id="sim-lbl-p2-prodi" for="sim-p2-prodi" class="block text-xs font-bold text-slate-700 mb-1.5">Program Studi:</label>
               <select id="sim-p2-prodi" onchange="runSimulation()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 shadow-sm focus:ring-2 focus:ring-sky-500"></select>
             </div>
             <div id="sim-p2-preview" class="p-3.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-600 shadow-xs">
@@ -543,19 +543,19 @@
         <div class="pt-3 flex items-center justify-between flex-wrap gap-3 border-t border-slate-100">
           <div class="flex items-center space-x-2.5">
             <span id="sim-lbl-evaltrack" class="text-xs font-bold text-slate-700 uppercase tracking-wide">Evaluasi Jalur:</span>
-            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-semibold">
-              <button id="sim-track-snbt" onclick="setSimTrack('snbt')" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition">SNBT (UTBK)</button>
-              <button id="sim-track-snbp" onclick="setSimTrack('snbp')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">SNBP</button>
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-semibold" role="group" aria-labelledby="sim-lbl-evaltrack">
+              <button id="sim-track-snbt" type="button" aria-pressed="true" onclick="setSimTrack('snbt')" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition">SNBT (UTBK)</button>
+              <button id="sim-track-snbp" type="button" aria-pressed="false" onclick="setSimTrack('snbp')" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition">SNBP</button>
             </div>
           </div>
-          <button onclick="runSimulation()" class="px-5 py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white font-bold text-xs transition shadow-md hover:shadow-lg active:scale-98">
+          <button type="button" onclick="runSimulation()" class="px-5 py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white font-bold text-xs transition shadow-md hover:shadow-lg active:scale-98">
             <span id="sim-btn-analyze">Analisis Portofolio Sekarang</span>
           </button>
         </div>
       </div>
 
       <!-- Simulation Evaluation Output Result Card -->
-      <div id="simulation-output-card" class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-4">
+      <div id="simulation-output-card" aria-live="polite" class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-4">
         <!-- Dynamically injected evaluation result -->
       </div>
     </div>
@@ -563,24 +563,24 @@
     <!-- ========================================== -->
     <!-- TAB 4: DIREKTORI SEMUA JURUSAN             -->
     <!-- ========================================== -->
-    <div id="section-directory" class="hidden space-y-6">
-      
+    <div id="section-directory" role="tabpanel" aria-labelledby="tab-btn-directory" class="hidden space-y-6">
+      <h3 class="sr-only">Direktori Semua Program Studi (Data Ilustratif)</h3>
       <!-- Filter Bar -->
       <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-4">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3.5">
           
           <!-- Search input -->
           <div class="sm:col-span-2 lg:col-span-2">
-            <label id="dir-lbl-search" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Cari Jurusan / Kampus:</label>
+            <label id="dir-lbl-search" for="dir-search" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Cari Jurusan / Kampus:</label>
             <div class="relative">
               <input type="text" id="dir-search" oninput="debouncedRenderDirectory()" placeholder="Contoh: Kedokteran, BINUS, Surabaya..." class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-sky-500 shadow-xs">
-              <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3 pointer-events-none" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
             </div>
           </div>
 
           <!-- Filter Wilayah -->
           <div>
-            <label id="dir-lbl-wilayah" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Wilayah:</label>
+            <label id="dir-lbl-wilayah" for="dir-wilayah-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Wilayah:</label>
             <select id="dir-wilayah-select" onchange="renderDirectory()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-medium bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 shadow-xs">
               <option value="ALL">Semua Wilayah</option>
               <option value="Jawa">Jawa</option>
@@ -593,7 +593,7 @@
 
           <!-- Filter Tipe (PTN / PTS) -->
           <div>
-            <label id="dir-lbl-tipe" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Tipe Kampus:</label>
+            <label id="dir-lbl-tipe" for="dir-tipe-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Tipe Kampus:</label>
             <select id="dir-tipe-select" onchange="renderDirectory()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-medium bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 shadow-xs">
               <option value="ALL">Semua Jenis</option>
               <option value="PTN">PTN (Negeri)</option>
@@ -603,7 +603,7 @@
 
           <!-- Filter Kampus -->
           <div>
-            <label id="dir-lbl-ptn" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Perguruan Tinggi:</label>
+            <label id="dir-lbl-ptn" for="dir-ptn-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Perguruan Tinggi:</label>
             <select id="dir-ptn-select" onchange="renderDirectory()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-medium bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 shadow-xs">
               <option value="ALL">Semua Kampus</option>
               <!-- Dynamically populated via JS -->
@@ -612,7 +612,7 @@
 
           <!-- Filter Rumpun -->
           <div>
-            <label id="dir-lbl-rumpun" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Rumpun Ilmu:</label>
+            <label id="dir-lbl-rumpun" for="dir-rumpun-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Rumpun Ilmu:</label>
             <select id="dir-rumpun-select" onchange="renderDirectory()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-medium bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 shadow-xs">
               <option value="ALL">Semua Rumpun</option>
               <option value="Saintek">Saintek (IPA)</option>
@@ -624,15 +624,15 @@
 
         <!-- Filter Sub-bar: Counter and View Switcher -->
         <div class="flex items-center justify-between pt-3 border-t border-slate-100 flex-wrap gap-2 text-xs">
-          <div class="text-slate-500 font-medium">
+          <div class="text-slate-600 font-medium" aria-live="polite">
             <span id="dir-lbl-showing">Menampilkan</span> <strong id="dir-count-val" class="text-slate-900 font-mono-num font-bold">0</strong> <span id="dir-lbl-of">dari</span> <strong id="dir-total-val" class="text-slate-900 font-mono-num font-bold">0</strong> program studi.
           </div>
           <div class="flex items-center space-x-2.5">
-            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 font-semibold text-xs">
-              <button id="dir-view-grid" onclick="setDirView('grid')" class="px-3 py-1.5 rounded-lg bg-white text-slate-900 shadow-xs transition">Kartu</button>
-              <button id="dir-view-table" onclick="setDirView('table')" class="px-3 py-1.5 rounded-lg text-slate-600 transition">Tabel</button>
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 font-semibold text-xs" role="group" aria-label="Tampilan direktori">
+              <button id="dir-view-grid" type="button" aria-pressed="true" onclick="setDirView('grid')" class="px-3 py-1.5 rounded-lg bg-white text-slate-900 shadow-xs transition">Kartu</button>
+              <button id="dir-view-table" type="button" aria-pressed="false" onclick="setDirView('table')" class="px-3 py-1.5 rounded-lg text-slate-600 transition">Tabel</button>
             </div>
-            <button onclick="resetDirFilters()" id="dir-btn-reset" class="px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-rose-600 hover:bg-rose-50 transition font-medium border border-transparent hover:border-rose-200">
+            <button type="button" onclick="resetDirFilters()" id="dir-btn-reset" class="px-3.5 py-2 rounded-lg text-slate-600 hover:text-rose-600 hover:bg-rose-50 transition font-medium border border-transparent hover:border-rose-200">
               Reset Filter
             </button>
           </div>
@@ -703,8 +703,8 @@
       
       <!-- Modal Header -->
       <div class="p-5 sm:p-6 border-b border-slate-100 relative bg-gradient-to-r from-sky-50/70 via-slate-50 to-white">
-        <button id="modal-close-btn" onclick="closeProdiModal()" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition absolute top-4 right-4" title="Tutup / Close">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        <button id="modal-close-btn" type="button" onclick="closeProdiModal()" class="p-2 rounded-xl text-slate-500 hover:text-slate-800 hover:bg-slate-100 transition absolute top-4 right-4 focus:outline-none focus:ring-2 focus:ring-sky-500" title="Tutup / Close" aria-label="Tutup dialog detail program studi">
+          <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
         </button>
 
         <div class="pr-8 space-y-2">
@@ -712,7 +712,7 @@
             <span id="modal-ptn-badge" class="px-2.5 py-0.5 rounded-md text-xs font-bold text-white bg-sky-700 shadow-xs"></span>
             <span id="modal-tipe-badge" class="px-2 py-0.5 rounded text-[11px] font-bold"></span>
             <span id="modal-wilayah-badge" class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-700 border border-slate-200"></span>
-            <span id="modal-kode" class="text-xs font-mono text-slate-400"></span>
+            <span id="modal-kode" class="text-xs font-mono text-slate-500"></span>
             <span id="modal-rumpun" class="px-2 py-0.5 rounded text-[11px] font-semibold"></span>
           </div>
           <h2 id="modal-prodi-name" class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-tight"></h2>
@@ -726,7 +726,7 @@
         <!-- Metrics Comparison: SNBT vs SNBP -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-            <span id="modal-track1-label" class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Jalur SNBT (UTBK) - ilustratif</span>
+            <span id="modal-track1-label" class="text-[11px] font-bold text-slate-600 uppercase tracking-wider">Jalur SNBT (UTBK) - ilustratif</span>
             <div class="flex items-baseline justify-between text-xs">
               <span class="text-slate-600">Daya Tampung: <strong id="modal-snbt-dt" class="text-slate-900 font-mono-num font-bold"></strong></span>
               <span class="text-slate-600">Peminat: <strong id="modal-snbt-pm" class="text-slate-900 font-mono-num font-bold"></strong></span>
@@ -738,7 +738,7 @@
           </div>
 
           <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-            <span id="modal-track2-label" class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Jalur SNBP (Prestasi) - ilustratif</span>
+            <span id="modal-track2-label" class="text-[11px] font-bold text-slate-600 uppercase tracking-wider">Jalur SNBP (Prestasi) - ilustratif</span>
             <div class="flex items-baseline justify-between text-xs">
               <span class="text-slate-600">Daya Tampung: <strong id="modal-snbp-dt" class="text-slate-900 font-mono-num font-bold"></strong></span>
               <span class="text-slate-600">Peminat: <strong id="modal-snbp-pm" class="text-slate-900 font-mono-num font-bold"></strong></span>
@@ -752,7 +752,7 @@
 
         <!-- 3-Year Historical Trend Bars -->
         <div class="space-y-2">
-          <h4 id="modal-sec-trend" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Riwayat Peminat Ilustratif</h4>
+          <h3 id="modal-sec-trend" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Riwayat Peminat Ilustratif</h3>
           <div id="modal-trend-bars" class="space-y-2.5 bg-slate-50 p-4 rounded-xl border border-slate-200">
             <!-- Dynamically injected bars via JS -->
           </div>
@@ -760,19 +760,19 @@
 
         <!-- About Description -->
         <div class="space-y-1.5">
-          <h4 id="modal-sec-about" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Tentang Program Studi</h4>
+          <h3 id="modal-sec-about" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Tentang Program Studi</h3>
           <p id="modal-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed bg-slate-50/70 p-4 rounded-xl border border-slate-100"></p>
         </div>
 
         <!-- Curriculum Focus -->
         <div class="space-y-2">
-          <h4 id="modal-sec-focus" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Fokus Pembelajaran &amp; Keilmuan</h4>
+          <h3 id="modal-sec-focus" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Fokus Pembelajaran &amp; Keilmuan</h3>
           <ul id="modal-focus-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs"></ul>
         </div>
 
         <!-- Career Opportunities -->
         <div class="space-y-2">
-          <h4 id="modal-sec-career" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Prospek Karir Lulusan</h4>
+          <h3 id="modal-sec-career" class="text-xs font-bold text-sky-900 tracking-wider uppercase">Prospek Karir Lulusan</h3>
           <div id="modal-career-tags" class="flex flex-wrap gap-1.5"></div>
         </div>
 
@@ -799,18 +799,18 @@
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition duration-300 ease-out bg-slate-900 text-white text-xs px-4 py-2.5 rounded-xl shadow-lg flex items-center space-x-2 pointer-events-none">
-    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition duration-300 ease-out bg-slate-900 text-white text-xs px-4 py-2.5 rounded-xl shadow-lg flex items-center space-x-2 pointer-events-none">
+    <svg class="w-4 h-4 text-emerald-400" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
     <span id="toast-message">Tautan berhasil disalin</span>
   </div>
 
   <!-- Footer -->
-  <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-500 mt-auto">
+  <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-600 mt-auto">
     <div class="max-w-7xl mx-auto px-4 space-y-2">
-      <p id="footer-source"><strong>Illustrative Benchmark Dataset (v1 Prototype)</strong> - data ilustratif, bukan resmi, bukan data BPPP/SNPMB. Verifikasi angka resmi di <a class="underline" href="https://snpmb.id" target="_blank" rel="noopener noreferrer">snpmb.id</a>.</p>
-      <p class="text-slate-400"><span id="footer-license">Kode berlisensi MIT. Dataset ilustratif ini adalah materi prototype orisinal dan tidak memuat data penerimaan resmi.</span></p>
+      <p id="footer-source"><strong>Illustrative Benchmark Dataset (v1 Prototype)</strong> - data ilustratif, bukan resmi, bukan data BPPP/SNPMB. Verifikasi angka resmi di <a class="underline font-medium" href="https://snpmb.id" target="_blank" rel="noopener noreferrer">snpmb.id</a>.</p>
+      <p class="text-slate-600"><span id="footer-license">Kode berlisensi MIT. Dataset ilustratif ini adalah materi prototype orisinal dan tidak memuat data penerimaan resmi.</span></p>
+      <p class="text-slate-600">Situs tidak resmi / unofficial - bukan afiliasi universitas atau SNPMB. Jangan gunakan angka ilustratif ini untuk keputusan pendaftaran nyata.</p>
     </div>
-        <p class="text-slate-400" style="margin-top:4px">Situs tidak resmi / unofficial - bukan afiliasi universitas atau SNPMB. Jangan gunakan angka ilustratif ini untuk keputusan pendaftaran nyata.</p>
   </footer>
 
   <!-- Data Script -->
@@ -878,6 +878,7 @@
     });
     document.addEventListener('keydown', (event) => {
       if (event.key !== 'Enter' && event.key !== ' ') return;
+      if (event.target.closest && event.target.closest('a')) return;
       const el = event.target.closest && event.target.closest('[data-prodi-id]');
       if (el && typeof openProdiModal === 'function') { event.preventDefault(); openProdiModal(el.getAttribute('data-prodi-id')); }
     });
@@ -955,6 +956,7 @@
     let ptnData = window.PTN_KEKETATAN_DATA || [];
     let ptnCatalog = window.PTN_CATALOG || {};
     let activeModalProdi = null;
+    let lastFocusedElement = null;
     let lbTrack = 'snbt';
     let compTrack = 'snbt';
     let simTrack = 'snbt';
@@ -1037,10 +1039,12 @@
           sec.classList.remove('hidden');
           btn.classList.add('tab-active');
           btn.classList.remove('text-slate-600', 'hover:text-slate-950', 'hover:bg-white/60');
+          btn.setAttribute('aria-selected', 'true');
         } else {
           sec.classList.add('hidden');
           btn.classList.remove('tab-active');
           btn.classList.add('text-slate-600', 'hover:text-slate-950', 'hover:bg-white/60');
+          btn.setAttribute('aria-selected', 'false');
         }
       });
 
@@ -1057,9 +1061,11 @@
     function setLeaderboardTrack(track) {
       if (!['snbp','snbt','mandiri'].includes(track)) track = 'snbt';
       lbTrack = track;
-      document.getElementById('lb-track-snbt').className = track === 'snbt' ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
-      document.getElementById('lb-track-snbp').className = track === 'snbp' ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
-      document.getElementById('lb-track-mandiri').className = track === 'mandiri' ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
+      ['snbt', 'snbp', 'mandiri'].forEach(t => {
+        const btn = document.getElementById(`lb-track-${t}`);
+        btn.className = track === t ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
+        btn.setAttribute('aria-pressed', track === t ? 'true' : 'false');
+      });
       renderLeaderboard();
     }
 
@@ -1087,7 +1093,11 @@
       const top50 = list.slice(0, 50);
       const tbody = document.getElementById('leaderboard-body');
       if (top50.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="9" class="p-8 text-center text-slate-500">Tidak ada program yang cocok dengan filter ini. Coba longgarkan filter wilayah/rumpun.</td></tr>';
+        const ptsMismatch = (lbTrack !== 'mandiri' && tipe === 'PTS') || (lbTrack === 'mandiri' && tipe === 'PTN');
+        const emptyMsg = ptsMismatch
+          ? 'PTS tidak ikut SNBP/SNBT, dan jalur Mandiri PTS hanya memuat PTS. Ubah filter tipe kampus ke "Sesuai jalur" atau pilih jalur lain.'
+          : 'Tidak ada program yang cocok dengan filter ini. Coba longgarkan filter wilayah/rumpun.';
+        tbody.innerHTML = `<tr><td colspan="9" class="p-8 text-center text-slate-600">${escapeHtml(emptyMsg)}</td></tr>`;
         return;
       }
       
@@ -1100,7 +1110,7 @@
         if (idx === 0) rankBadge = `<span class="inline-flex items-center justify-center w-7 h-7 rounded-xl rank-medal-1 font-extrabold text-xs">1</span>`;
         else if (idx === 1) rankBadge = `<span class="inline-flex items-center justify-center w-7 h-7 rounded-xl rank-medal-2 font-extrabold text-xs">2</span>`;
         else if (idx === 2) rankBadge = `<span class="inline-flex items-center justify-center w-7 h-7 rounded-xl rank-medal-3 font-extrabold text-xs">3</span>`;
-        else rankBadge = `<span class="font-mono-num text-slate-400 font-bold text-xs">${idx + 1}</span>`;
+        else rankBadge = `<span class="font-mono-num text-slate-600 font-bold text-xs">${idx + 1}</span>`;
 
         // Bar ratio width calculation (max ratio ~ 1:120)
         const ratioVal = parseFloat(m.rasio_persaingan.replace('1 : ', '')) || 20;
@@ -1111,11 +1121,11 @@
         else if (m.keketatan_persen <= 10.0) meterColor = "#2563eb";
 
         return `
-          <tr tabindex="0" data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100">
+          <tr tabindex="0" data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-sky-500">
             <td class="p-3.5 text-center">${rankBadge}</td>
             <td class="p-3.5">
               <div class="font-bold text-slate-900 group-hover:text-sky-700 transition text-sm">${escapeHtml(prodiTitle)}</div>
-              <div class="text-[11px] text-slate-400 mt-0.5">Kode ilustratif: <span class="font-mono">${escapeHtml(item.kode_ilustratif || item.id)}</span></div>
+              <div class="text-[11px] text-slate-500 mt-0.5">Kode ilustratif: <span class="font-mono">${escapeHtml(item.kode_ilustratif || item.id)}</span></div>
             </td>
             <td class="p-3.5">
               <div class="flex items-center space-x-1.5 flex-wrap gap-y-1">
@@ -1127,7 +1137,7 @@
                 </span>
                 <span class="text-slate-600 text-xs font-medium">${escapeHtml(item.ptn_kota)}</span>
               </div>
-              <div class="text-[10px] text-slate-400 mt-1">${escapeHtml(item.ptn_wilayah)}</div>
+              <div class="text-[10px] text-slate-500 mt-1">${escapeHtml(item.ptn_wilayah)}</div>
             </td>
             <td class="p-3.5">
               <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">
@@ -1167,9 +1177,11 @@
     function setCompareTrack(track) {
       if (!['snbp','snbt','mandiri'].includes(track)) track = 'snbt';
       compTrack = track;
-      document.getElementById('comp-track-snbt').className = track === 'snbt' ? "px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition";
-      document.getElementById('comp-track-snbp').className = track === 'snbp' ? "px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition";
-      document.getElementById('comp-track-mandiri').className = track === 'mandiri' ? "px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition";
+      ['snbt', 'snbp', 'mandiri'].forEach(t => {
+        const btn = document.getElementById(`comp-track-${t}`);
+        btn.className = track === t ? "px-4 py-2 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-4 py-2 rounded-lg text-slate-600 hover:text-slate-900 transition";
+        btn.setAttribute('aria-pressed', track === t ? 'true' : 'false');
+      });
       renderComparison();
     }
 
@@ -1183,7 +1195,7 @@
       const multiCampus = Object.keys(prodiCounts).filter(k => prodiCounts[k] >= 2).sort();
       const sel = document.getElementById('compare-prodi-select');
       sel.innerHTML = multiCampus.map(name => {
-        return `<option value="${escapeHtml(name)}">${escapeHtml(name)} (${escapeHtml(prodiCounts[name])} Kampus Terdaftar)</option>`;
+        return `<option value="${escapeHtml(name)}">${escapeHtml(name)} (${escapeHtml(prodiCounts[name])} Kampus)</option>`;
       }).join('');
     }
 
@@ -1198,7 +1210,7 @@
         return;
       }
       matched.sort((a, b) => trackData(a, compTrack).keketatan_persen - trackData(b, compTrack).keketatan_persen);
-      const maxPeminat = Math.max(...matched.map(m => trackData(m, compTrack).peminat));
+      const maxPeminat = Math.max(1, ...matched.map(m => Number(trackData(m, compTrack).peminat) || 0));
       const container = document.getElementById('compare-results-container');
 
       container.innerHTML = `
@@ -1235,7 +1247,7 @@
                         ${escapeHtml(item.ptn_tipe)}
                       </span>
                       <strong class="text-sm font-bold text-slate-900 group-hover:text-sky-700 transition">${escapeHtml(item.ptn_nama)}</strong>
-                      <span class="text-xs text-slate-400">(${escapeHtml(item.ptn_kota)}, ${escapeHtml(item.ptn_wilayah)})</span>
+                      <span class="text-xs text-slate-500">(${escapeHtml(item.ptn_kota)}, ${escapeHtml(item.ptn_wilayah)})</span>
                     </div>
                     <div class="flex items-center space-x-2">
                       <span class="px-2.5 py-0.5 rounded text-xs font-bold ${escapeHtml(m.badge_class)}">${escapeHtml(kat)}</span>
@@ -1267,9 +1279,13 @@
     // SIMULATOR LOGIC
     // ==========================================
     function setSimTrack(track) {
+      if (!['snbt', 'snbp'].includes(track)) track = 'snbt';
       simTrack = track;
-      document.getElementById('sim-track-snbt').className = track === 'snbt' ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
-      document.getElementById('sim-track-snbp').className = track === 'snbp' ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
+      ['snbt', 'snbp'].forEach(t => {
+        const btn = document.getElementById(`sim-track-${t}`);
+        btn.className = track === t ? "px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm transition" : "px-3.5 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition";
+        btn.setAttribute('aria-pressed', track === t ? 'true' : 'false');
+      });
       runSimulation();
     }
 
@@ -1355,12 +1371,19 @@
 
       const p1 = ptnData.find(p => p.id === id1);
       const p2 = ptnData.find(p => p.id === id2);
+      const card = document.getElementById('simulation-output-card');
 
-      if (!p1 || !p2) return;
+      if (!p1 || !p2) {
+        card.innerHTML = '<p class="text-sm text-rose-700 font-semibold">Pilih program studi yang valid pada Pilihan 1 dan Pilihan 2 untuk menjalankan evaluasi.</p>';
+        return;
+      }
 
       const m1 = trackData(p1, simTrack);
       const m2 = p2.ptn_tipe === 'PTS' ? p2.mandiri : trackData(p2, simTrack);
-      if (!m1 || !m2) return;
+      if (!m1 || !m2) {
+        card.innerHTML = '<p class="text-sm text-rose-700 font-semibold">Pilihan 1 SNBP/SNBT hanya berlaku untuk PTN. Silakan pilih PTN pada Pilihan 1.</p>';
+        return;
+      }
 
       // Update previews
       document.getElementById('sim-p1-preview').innerHTML = `
@@ -1381,7 +1404,7 @@
       // Portfolio evaluation algorithm
       let statusBorderColor = "border-emerald-500";
       let statusBgBadge = "bg-emerald-100 text-emerald-800";
-      let statusTitle = "Strategi Seimbang &amp; Rasional (Optimal Balanced Portfolio)";
+      let statusTitle = "Urutan Tidak Terbalik (Berdasarkan Data Ilustratif)";
       let statusDesc = "Kombinasi pilihan Anda memiliki struktur portofolio yang baik. Pilihan 1 menargetkan prodi prioritas, sementara cadangan lebih longgar secara ketat dalam rasio ilustratif ini (bukan probabilitas lolos).";
       let recommendations = [];
 
@@ -1393,7 +1416,7 @@
       const isNotLooser = m2.keketatan_persen <= m1.keketatan_persen;
       const extraNotes = [];
       if (simTrack === 'snbp' && !isHybrid) {
-        extraNotes.push('SNBP lintas provinsi: aturan umumnya mewajibkan minimal satu pilihan berada di provinsi asal sekolah. Simulator ini tidak meminta provinsi sekolah Anda, jadi tidak dapat memverifikasi aturan itu - periksa ketentuan resmi SNBP tahun berjalan sebelum finalisasi.');
+        extraNotes.push('SNBP lintas provinsi: jika memilih 2 program studi, aturan umumnya mewajibkan minimal satu pilihan berada di PTN pada provinsi yang sama dengan sekolah asal (jika memilih 1 prodi, boleh di provinsi mana pun). Simulator ini tidak meminta provinsi sekolah Anda, jadi tidak dapat memverifikasi aturan tersebut - periksa ketentuan resmi SNBP di snpmb.id sebelum finalisasi.');
       }
       if (simTrack === 'snbt') {
         extraNotes.push('Catatan SNBT: jumlah pilihan yang diizinkan dapat lebih dari 2 dan berubah per tahun; simulator ini hanya menilai 2 pilihan utama. Cek aturan resmi tahun berjalan.');
@@ -1454,13 +1477,12 @@
 
       recommendations.push(...extraNotes);
       // Render output card
-      const card = document.getElementById('simulation-output-card');
       card.innerHTML = `
         <div class="border-l-4 ${statusBorderColor} pl-4 sm:pl-5 py-1 space-y-2.5">
           <span class="px-2.5 py-0.5 rounded text-xs font-bold ${statusBgBadge} tracking-wide uppercase">
             Hasil Evaluasi Portofolio Strategis
           </span>
-          <h4 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight">${statusTitle}</h4>
+          <h4 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight">${escapeHtml(statusTitle)}</h4>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${escapeHtml(statusDesc)}</p>
         </div>
 
@@ -1505,9 +1527,12 @@
     }
 
     function setDirView(view) {
+      if (view !== 'grid' && view !== 'table') view = 'grid';
       dirView = view;
       document.getElementById('dir-view-grid').className = view === 'grid' ? "px-3 py-1.5 rounded-lg bg-white text-slate-900 shadow-xs transition" : "px-3 py-1.5 rounded-lg text-slate-600 transition";
       document.getElementById('dir-view-table').className = view === 'table' ? "px-3 py-1.5 rounded-lg bg-white text-slate-900 shadow-xs transition" : "px-3 py-1.5 rounded-lg text-slate-600 transition";
+      document.getElementById('dir-view-grid').setAttribute('aria-pressed', view === 'grid' ? 'true' : 'false');
+      document.getElementById('dir-view-table').setAttribute('aria-pressed', view === 'table' ? 'true' : 'false');
 
       if (view === 'grid') {
         document.getElementById('dir-grid-container').classList.remove('hidden');
@@ -1598,10 +1623,10 @@
 
             <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs">
               <div>
-                <span class="text-slate-400 font-medium">Rasio:</span> <strong class="font-mono text-slate-900">${escapeHtml(m.rasio_persaingan)}</strong>
+                <span class="text-slate-500 font-medium">Rasio:</span> <strong class="font-mono text-slate-900">${escapeHtml(m.rasio_persaingan)}</strong>
               </div>
               <div>
-                <span class="text-slate-400 font-medium">Keketatan ilustratif ${item.ptn_tipe === 'PTS' ? '(mandiri)' : '(SNBT)'}:</span> <strong class="text-slate-900 font-mono-num font-bold">${escapeHtml(m.keketatan_persen)}%</strong>
+                <span class="text-slate-500 font-medium">Keketatan ilustratif ${item.ptn_tipe === 'PTS' ? '(mandiri)' : '(SNBT)'}:</span> <strong class="text-slate-900 font-mono-num font-bold">${escapeHtml(m.keketatan_persen)}%</strong>
               </div>
             </div>
           </div>
@@ -1615,15 +1640,15 @@
         const prodiName = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
 
         return `
-          <tr tabindex="0" data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100">
-            <td class="p-3 text-center text-slate-400 font-mono-num">${idx + 1}</td>
+          <tr tabindex="0" data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-sky-500">
+            <td class="p-3 text-center text-slate-500 font-mono-num">${idx + 1}</td>
             <td class="p-3 font-bold text-slate-900 group-hover:text-sky-700 transition">${escapeHtml(prodiName)}</td>
             <td class="p-3 font-semibold text-slate-700">
               <div class="flex items-center space-x-1.5">
                 <span class="px-2 py-0.5 rounded text-xs font-bold" style="background-color: ${safeColor(ptnCatalog[item.ptn_id]?.warna)}; color: ${badgeTextColor(ptnCatalog[item.ptn_id]?.warna)}">${escapeHtml(item.ptn_singkatan)}</span>
                 <span class="text-[10px] px-1.5 py-0.5 rounded font-bold ${item.ptn_tipe === 'PTN' ? 'badge-ptn' : 'badge-pts'}">${escapeHtml(item.ptn_tipe)}</span>
               </div>
-              <div class="text-[10px] text-slate-400 mt-0.5">${escapeHtml(item.ptn_wilayah)}</div>
+              <div class="text-[10px] text-slate-500 mt-0.5">${escapeHtml(item.ptn_wilayah)}</div>
             </td>
             <td class="p-3"><span class="px-2 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(item.rumpun)}</span></td>
             <td class="p-3 text-right font-mono-num font-medium">${escapeHtml(m.daya_tampung)}</td>
@@ -1631,7 +1656,7 @@
             <td class="p-3 text-center font-mono-num font-extrabold text-slate-900">${escapeHtml(m.keketatan_persen)}%</td>
             <td class="p-3 text-center font-mono font-semibold">${escapeHtml(m.rasio_persaingan)}</td>
             <td class="p-3 text-center">
-              <a href="${escapeHtml(safeUrl(item.ptn_spmb_url))}" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-lg text-sky-700 hover:text-sky-900 hover:bg-sky-100 transition inline-block" title="Portal SPMB"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+              <a href="${escapeHtml(safeUrl(item.ptn_spmb_url))}" target="_blank" rel="noopener noreferrer" aria-label="Buka portal penerimaan ${escapeHtml(item.ptn_singkatan)}" class="p-2.5 rounded-lg text-sky-700 hover:text-sky-900 hover:bg-sky-100 transition inline-block" title="Portal SPMB"><svg class="w-4 h-4" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
             </td>
           </tr>
         `;
@@ -1644,6 +1669,7 @@
     function openProdiModal(id) {
       const item = ptnData.find(p => p.id === id);
       if (!item) return;
+      if (!activeModalProdi) lastFocusedElement = document.activeElement;
       activeModalProdi = item;
 
       const prodiName = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
@@ -1694,7 +1720,7 @@
       const maxVal = Math.max(...Object.values(history), 100);
       const barsDiv = document.getElementById('modal-trend-bars');
       barsDiv.innerHTML = Object.keys(history).sort().reverse().map(year => {
-        const val = history[year];
+        const val = Number(history[year]) || 0;
         const barWidth = Math.max(10, Math.round((val / maxVal) * 100));
         return `
           <div class="space-y-1">
@@ -1739,6 +1765,8 @@
       modal.classList.remove('hidden');
       modal.style.display = 'flex';
       document.body.classList.add('overflow-hidden');
+      const closeBtn = document.getElementById('modal-close-btn');
+      if (closeBtn) closeBtn.focus();
 
       syncUrl();
     }
@@ -1752,6 +1780,10 @@
         modal.style.display = 'none';
       }
       document.body.classList.remove('overflow-hidden');
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
+      lastFocusedElement = null;
       syncUrl();
     }
     window.closeProdiModal = closeProdiModal;
@@ -1760,7 +1792,11 @@
       if (!activeModalProdi) return;
       const url = window.location.origin + window.location.pathname + '?prodi=' + encodeURIComponent(activeModalProdi.id);
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(() => showToast(I18N[currentLang].toast_copied));
+        navigator.clipboard.writeText(url)
+          .then(() => showToast(I18N[currentLang].toast_copied))
+          .catch(() => showToast(I18N[currentLang].toast_failed));
+      } else {
+        showToast(I18N[currentLang].toast_failed);
       }
     }
     window.copyModalLink = copyModalLink;

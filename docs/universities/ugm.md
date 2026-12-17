@@ -41,4 +41,4 @@ Program studi soshum dan saintek di UGM secara konsisten mencatatkan persaingan 
 
 ## 3. Jalur Seleksi Mandiri Masuk UGM (UM UGM CBT)
 
-Sebanyak 40% dari total 8.200 daya tampung mahasiswa baru UGM dialokasikan melalui jalur Ujian Mandiri berbasis Computer Based Test (UM UGM CBT) yang dilaksanakan di Yogyakarta dan kota-kota pusat ujian nasional lainnya.
+UGM menyelenggarakan jalur Ujian Mandiri berbasis Computer Based Test (UM UGM CBT) yang dilaksanakan di Yogyakarta dan beberapa kota ujian lainnya (cek kuota dan ketentuan resmi tahun berjalan di um.ugm.ac.id).

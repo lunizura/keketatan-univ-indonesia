@@ -11,7 +11,7 @@ Bina Nusantara University (BINUS) didirikan pada tanggal 21 Oktober 1981 di bawa
 
 - **Kode Institusi:** BINUS
 - **Akreditasi Institusi:** tidak diverifikasi di proyek ini (periksa BAN-PT)
-- **Status Kelembagaan:** Perguruan Tinggi Swasta Unggul (PTS (ilustratif))
+- **Status Kelembagaan:** Perguruan Tinggi Swasta (PTS, ilustratif)
 - **Lokasi Kampus:** Kampus Kemanggisan, Palmerah, Jakarta Barat
 - **Portal SPMB:** https://binus.ac.id/admissions
 

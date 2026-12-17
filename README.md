@@ -273,7 +273,7 @@ The illustrative dataset covers 50 institutions across 5 geographical zones. Acc
 - **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under independent-admission illustrative data.
 - **Choice Portfolio Simulator:** Detects duplicate choices, inverted or equally selective backups (including PTN+PTS; equal is not a safety net, balanced requires the backup to be strictly less selective), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2, and its output card is labelled as separate independent PTS admission.
 - **Directory:** Illustrative applicant history (IPB Medicine 2024 only) and links to university admission portals.
-- **Partial English Support:** Key interface strings localized; simulator, filters and detail modal remain primarily Indonesian between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`).
+- **Partial English Support:** Key interface strings localized between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`); simulator, filters, and detail modal remain primarily Indonesian.
 - **Open Data Distribution:** Machine-readable datasets exported in JSON and CSV for researchers, educators, and prospective applicants.
 
 ---

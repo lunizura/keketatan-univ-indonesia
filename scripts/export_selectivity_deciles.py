@@ -73,10 +73,13 @@ def analyze_selectivity(dataset):
             "soshum": compute_distribution_metrics(vals([r for r in sel if r.get("rumpun") == "Soshum"])),
         }
 
+    ptn_count = sum(1 for r in dataset if r.get("ptn_tipe") == "PTN" and r.get("snbt"))
+    pts_count = sum(1 for r in dataset if r.get("ptn_tipe") == "PTS" and r.get("mandiri"))
+
     return {
         "metadata": {
             "source": "ptn_keketatan.json (Illustrative Benchmark Dataset v1 Prototype - not official)",
-            "note": "SNBP/SNBT deciles are PTN-only; PTS only under mandiri_pts_illustrative.",
+            "note": f"SNBP/SNBT deciles cover PTN rows only ({ptn_count}). PTS rows appear only under mandiri_pts_illustrative ({pts_count}); private universities do not participate in SNBP/SNBT.",
             "total_study_programs": len(dataset),
         },
         "snbp": collect("snbp", "PTN"),
@@ -116,12 +119,13 @@ def main():
 
     result = analyze_selectivity(dataset)
 
-    with open(args.output, "w", encoding="utf-8") as f:
+    with open(args.output, "w", encoding="utf-8", newline="\n") as f:
         json.dump(result, f, indent=2, ensure_ascii=False)
+        f.write("\n")
 
     print(f"Selectivity deciles successfully exported to: {args.output}")
 
-    if args.print_summary or True:
+    if args.print_summary:
         snbp = result["snbp"]["overall"]
         snbt = result["snbt"]["overall"]
         print("-" * 60)

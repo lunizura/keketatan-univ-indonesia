@@ -267,6 +267,39 @@ class TestHonestyAndSeparation(unittest.TestCase):
         self.assertNotIn("Compiled from official figures", self.readme)
         self.assertTrue(all(r["akreditasi_prodi"] == "belum diverifikasi" for r in self.rows))
 
+        # Cross-check generator & decile script parity
+        import sys
+        scripts_dir = os.path.join(ROOT_DIR, "scripts")
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        import build_ptn_dataset
+        import export_selectivity_deciles
+        self.assertEqual(build_ptn_dataset.build_dataset(), self.rows, "ptn_keketatan.json must match build_ptn_dataset.py output")
+        self.assertEqual(export_selectivity_deciles.analyze_selectivity(self.rows), self.deciles, "selectivity_deciles.json must match export_selectivity_deciles.py output")
+
+        with open(os.path.join(DATA_DIR, "ptn_keketatan.js"), encoding="utf-8") as f:
+            js_content = f.read()
+        meta_match = re.search(r"window\.KEKETATAN_METADATA\s*=\s*(\{[\s\S]*?\});", js_content)
+        self.assertIsNotNone(meta_match)
+        self.assertEqual(json.loads(meta_match.group(1)), self.metadata)
+
+        # No unverified accreditation/unggul claims in program descriptions; Ilmu Komputer translated consistently.
+        for r in self.rows:
+            desc_id = r["profil"]["deskripsi"]["id"].lower()
+            desc_en = r["profil"]["deskripsi"]["en"].lower()
+            self.assertNotIn("unggul", desc_id, f"Unverified 'unggul' claim in {r['id']}")
+            self.assertNotIn("accredited", desc_en, f"Unverified 'accredited' claim in {r['id']}")
+            if r["nama_prodi"] == "Ilmu Komputer":
+                self.assertEqual(r["nama_prodi_en"], "Computer Science", r["id"])
+
+        # All simulator preset IDs must exist in dataset.
+        row_ids = {r["id"] for r in self.rows}
+        for preset_id in (
+            "ui-kedokteran", "ugm-kedokteran", "itb-teknik-informatika", "its-sistem-informasi",
+            "ugm-psikologi", "uns-ilmu-hukum", "ui-ilmu-komputer", "telkom-teknik-informatika", "umy-kedokteran",
+        ):
+            self.assertIn(preset_id, row_ids)
+
     def test_simulator_logic_guards(self):
         # Duplicate and inverted checks must precede any hybrid/balanced praise.
         self.assertLess(self.html.index("isDuplicate"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
@@ -290,11 +323,27 @@ class TestHonestyAndSeparation(unittest.TestCase):
             portfolio = f.read()
         self.assertNotIn("tiga tingkatan probabilitas", portfolio)
         self.assertIn("bukan probabilitas lolos", portfolio)
-        # Routing whitelist + lang handling + a11y hooks.
+        # Routing whitelist + lang handling + a11y + security hooks.
         self.assertIn("includes(tab)", self.html)
         self.assertIn("document.documentElement.lang", self.html)
         self.assertIn("debouncedRenderDirectory", self.html)
         self.assertIn('tabindex="0"', self.html)
+        self.assertIn("escapeHtml(statusTitle)", self.html)
+        self.assertIn("Math.max(1,", self.html)
+        self.assertIn("if (!['snbt', 'snbp'].includes(track))", self.html)
+        self.assertIn("if (view !== 'grid' && view !== 'table')", self.html)
+        self.assertIn("if (event.target.closest && event.target.closest('a')) return;", self.html)
+        self.assertIn("jika memilih 1 prodi, boleh di provinsi mana pun", self.html)
+        self.assertNotIn("Kampus Terdaftar", self.html)
+        self.assertNotIn("remain primarily Indonesian between Indonesian and English", self.readme)
+        # Accessibility contracts
+        for marker in (
+            'role="tablist"', 'role="tab"', 'role="tabpanel"', 'aria-live="polite"',
+            'aria-pressed=', 'for="compare-prodi-select"', 'for="sim-p1-ptn"', 'for="dir-search"',
+            'aria-label="Filter tipe institusi pada peringkat"', '<h3 id="modal-sec-trend"',
+            'lastFocusedElement',
+        ):
+            self.assertIn(marker, self.html, f"Missing accessibility marker: {marker}")
 
 
 class TestEmojiExclusion(unittest.TestCase):

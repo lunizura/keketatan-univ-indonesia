@@ -880,6 +880,7 @@ window.PTN_CATALOG = {
 window.PTN_KEKETATAN_DATA = [
   {
     "id": "ugm-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UGM-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -898,6 +899,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 2480,
@@ -930,6 +932,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -965,16 +971,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ipb-kedokteran",
+    "kode_ilustratif": "ILU-IPB-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -993,6 +994,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ipb.ac.id",
     "ptn_spmb_url": "https://admisi.ipb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 20,
       "peminat": 1480,
@@ -1021,6 +1023,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": null
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -1057,16 +1063,11 @@ window.PTN_KEKETATAN_DATA = [
         ]
       }
     },
-    "kode_ilustratif": "ILU-IPB-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "catatan": "Program studi baru: tidak ada riwayat peminat 2022-2023 yang ditampilkan; angka 2024 pun ilustratif, bukan data resmi.",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    "catatan": "Program studi baru: tidak ada riwayat peminat 2022-2023 yang ditampilkan; angka 2024 pun ilustratif, bukan data resmi."
   },
   {
     "id": "ui-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UI-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -1085,6 +1086,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 2120,
@@ -1117,6 +1119,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -1152,16 +1158,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-hubungan-internasional",
+    "kode_ilustratif": "ILU-UI-002",
     "nama_prodi": "Hubungan Internasional",
     "nama_prodi_en": "International Relations",
     "jenjang": "S1",
@@ -1180,6 +1181,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 18,
       "peminat": 1340,
@@ -1212,6 +1214,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
@@ -1245,16 +1251,11 @@ window.PTN_KEKETATAN_DATA = [
           "Foreign Correspondent"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-ilmu-komputer",
+    "kode_ilustratif": "ILU-UGM-002",
     "nama_prodi": "Ilmu Komputer",
     "nama_prodi_en": "Computer Science",
     "jenjang": "S1",
@@ -1273,6 +1274,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1890,
@@ -1305,6 +1307,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -1340,16 +1346,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-hubungan-internasional",
+    "kode_ilustratif": "ILU-UGM-003",
     "nama_prodi": "Hubungan Internasional",
     "nama_prodi_en": "International Relations",
     "jenjang": "S1",
@@ -1368,6 +1369,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 1680,
@@ -1400,6 +1402,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
@@ -1433,16 +1439,11 @@ window.PTN_KEKETATAN_DATA = [
           "Foreign Correspondent"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-ilmu-komputer",
+    "kode_ilustratif": "ILU-UI-003",
     "nama_prodi": "Ilmu Komputer",
     "nama_prodi_en": "Computer Science",
     "jenjang": "S1",
@@ -1461,6 +1462,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 27,
       "peminat": 1460,
@@ -1493,6 +1495,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -1528,16 +1534,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-teknik-informatika",
+    "kode_ilustratif": "ILU-UNPAD-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -1556,6 +1557,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 2280,
@@ -1588,6 +1590,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -1623,16 +1629,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unj-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNJ-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -1651,6 +1652,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unj.ac.id",
     "ptn_spmb_url": "https://penmaba.unj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 2280,
@@ -1683,6 +1685,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -1718,16 +1724,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNJ-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uny-teknik-informatika",
+    "kode_ilustratif": "ILU-UNY-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -1746,6 +1747,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uny.ac.id",
     "ptn_spmb_url": "https://pmb.uny.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 1280,
@@ -1778,6 +1780,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -1813,16 +1819,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNY-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvj-kedokteran",
+    "kode_ilustratif": "ILU-UPNVJ-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -1841,6 +1842,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnvj.ac.id",
     "ptn_spmb_url": "https://penmaru.upnvj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1480,
@@ -1873,6 +1875,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -1908,18 +1914,13 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJ-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unj-ilmu-komputer",
+    "kode_ilustratif": "ILU-UNJ-002",
     "nama_prodi": "Ilmu Komputer",
-    "nama_prodi_en": "Ilmu Komputer",
+    "nama_prodi_en": "Computer Science",
     "jenjang": "S1",
     "rumpun": "Saintek",
     "ptn_id": "UNJ",
@@ -1936,6 +1937,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unj.ac.id",
     "ptn_spmb_url": "https://penmaba.unj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1380,
@@ -1968,49 +1970,50 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
-        "id": "Program studi Ilmu Komputer di Universitas Negeri Jakarta dengan kurikulum berstandar nasional dan keunggulan riset unggul.",
-        "en": "The Ilmu Komputer program at State University of Jakarta featuring accredited curricula and leading academic research."
+        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
+        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
       },
       "fokus": {
         "id": [
-          "Fondasi Keilmuan",
-          "Penerapan Praktik",
-          "Riset & Analisis",
-          "Etika Profesi"
+          "Algoritma & Struktur Data",
+          "Rekayasa Perangkat Lunak",
+          "Machine Learning & AI",
+          "Keamanan Siber & Jaringan"
         ],
         "en": [
-          "Core Foundations",
-          "Applied Practice",
-          "Research & Analytics",
-          "Professional Ethics"
+          "Algorithms & Data Structures",
+          "Software Engineering",
+          "Machine Learning & AI",
+          "Cybersecurity & Networks"
         ]
       },
       "karir": {
         "id": [
-          "Praktisi Profesional",
-          "Akademisi / Peneliti",
-          "Konsultan Spesialis",
-          "Wirausahawan"
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
         ],
         "en": [
-          "Professional Practitioner",
-          "Academic / Researcher",
-          "Specialist Consultant",
-          "Entrepreneur"
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNJ-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNPAD-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -2029,6 +2032,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 3280,
@@ -2061,6 +2065,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -2096,16 +2104,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uny-psikologi",
+    "kode_ilustratif": "ILU-UNY-002",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -2124,6 +2127,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uny.ac.id",
     "ptn_spmb_url": "https://pmb.uny.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 36,
       "peminat": 2180,
@@ -2156,6 +2160,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.8
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -2191,16 +2199,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNY-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-psikologi",
+    "kode_ilustratif": "ILU-UNPAD-003",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -2219,6 +2222,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 3580,
@@ -2251,6 +2255,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -2286,16 +2294,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upi-teknik-informatika",
+    "kode_ilustratif": "ILU-UPI-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -2314,6 +2317,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upi.edu",
     "ptn_spmb_url": "https://pmb.upi.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1480,
@@ -2346,6 +2350,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -2381,16 +2389,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPI-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-manajemen",
+    "kode_ilustratif": "ILU-ITB-001",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -2409,6 +2412,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 2780,
@@ -2441,6 +2445,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -2476,16 +2484,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ipb-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-IPB-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -2504,6 +2507,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ipb.ac.id",
     "ptn_spmb_url": "https://admisi.ipb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1820,
@@ -2536,6 +2540,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -2571,16 +2579,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-IPB-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unhas-teknik-informatika",
+    "kode_ilustratif": "ILU-UNHAS-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -2599,6 +2602,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unhas.ac.id",
     "ptn_spmb_url": "https://regpmb.unhas.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1520,
@@ -2631,6 +2635,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -2666,16 +2674,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNHAS-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uny-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNY-003",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -2694,6 +2697,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uny.ac.id",
     "ptn_spmb_url": "https://pmb.uny.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1920,
@@ -2726,6 +2730,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -2761,16 +2769,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNY-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNS-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -2789,6 +2792,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 2180,
@@ -2821,6 +2825,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -2856,16 +2864,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-teknik-informatika",
+    "kode_ilustratif": "ILU-ITB-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -2884,6 +2887,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 2680,
@@ -2916,6 +2920,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -2951,16 +2959,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upi-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UPI-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -2979,6 +2982,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upi.edu",
     "ptn_spmb_url": "https://pmb.upi.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 2580,
@@ -3011,6 +3015,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -3046,16 +3054,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPI-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-teknik-informatika",
+    "kode_ilustratif": "ILU-UNS-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -3074,6 +3077,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1580,
@@ -3106,6 +3110,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -3141,16 +3149,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "um-teknik-informatika",
+    "kode_ilustratif": "ILU-UM-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -3169,6 +3172,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://um.ac.id",
     "ptn_spmb_url": "https://seleksi.um.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1410,
@@ -3201,6 +3205,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -3236,16 +3244,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UM-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNAIR-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -3264,6 +3267,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1980,
@@ -3296,6 +3300,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -3331,16 +3339,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-sistem-informasi",
+    "kode_ilustratif": "ILU-ITB-003",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -3359,6 +3362,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1420,
@@ -3391,6 +3395,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -3426,16 +3434,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNDIP-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -3454,6 +3457,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 2450,
@@ -3486,6 +3490,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -3521,16 +3529,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-manajemen",
+    "kode_ilustratif": "ILU-UGM-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -3549,6 +3552,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 2670,
@@ -3581,6 +3585,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.8
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -3616,16 +3624,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unj-psikologi",
+    "kode_ilustratif": "ILU-UNJ-003",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -3644,6 +3647,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unj.ac.id",
     "ptn_spmb_url": "https://penmaba.unj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 2580,
@@ -3676,6 +3680,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -3711,16 +3719,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNJ-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unnes-psikologi",
+    "kode_ilustratif": "ILU-UNNES-001",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -3739,6 +3742,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unnes.ac.id",
     "ptn_spmb_url": "https://spmb.unnes.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 2240,
@@ -3771,6 +3775,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -3806,16 +3814,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNNES-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-ITB-004",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -3834,6 +3837,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 36,
       "peminat": 1890,
@@ -3866,6 +3870,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -3901,16 +3909,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-farmasi",
+    "kode_ilustratif": "ILU-UNS-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -3929,6 +3932,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 1180,
@@ -3961,6 +3965,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -3996,16 +4004,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvyk-teknik-pertambangan",
+    "kode_ilustratif": "ILU-UPNVYK-001",
     "nama_prodi": "Teknik Pertambangan",
     "nama_prodi_en": "Teknik Pertambangan",
     "jenjang": "S1",
@@ -4024,6 +4027,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnyk.ac.id",
     "ptn_spmb_url": "https://pmb.upnyk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1580,
@@ -4056,10 +4060,14 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
-        "id": "Program studi Teknik Pertambangan di UPN Veteran Yogyakarta dengan kurikulum berstandar nasional dan keunggulan riset unggul.",
-        "en": "The Teknik Pertambangan program at UPN Veteran Yogyakarta featuring accredited curricula and leading academic research."
+        "id": "Program studi Teknik Pertambangan di UPN Veteran Yogyakarta yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Teknik Pertambangan program at UPN Veteran Yogyakarta covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
@@ -4089,16 +4097,11 @@ window.PTN_KEKETATAN_DATA = [
           "Entrepreneur"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVYK-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-sistem-informasi",
+    "kode_ilustratif": "ILU-UI-004",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -4117,6 +4120,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 27,
       "peminat": 1120,
@@ -4149,6 +4153,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -4184,16 +4192,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-farmasi",
+    "kode_ilustratif": "ILU-UNDIP-002",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -4212,6 +4215,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 25,
       "peminat": 1280,
@@ -4244,6 +4248,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -4279,16 +4287,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upi-psikologi",
+    "kode_ilustratif": "ILU-UPI-003",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -4307,6 +4310,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upi.edu",
     "ptn_spmb_url": "https://pmb.upi.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 2890,
@@ -4339,6 +4343,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -4374,16 +4382,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPI-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unj-sistem-informasi",
+    "kode_ilustratif": "ILU-UNJ-004",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -4402,6 +4405,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unj.ac.id",
     "ptn_spmb_url": "https://penmaba.unj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 1050,
@@ -4434,6 +4438,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -4469,16 +4477,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNJ-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untirta-kedokteran",
+    "kode_ilustratif": "ILU-UNTIRTA-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -4497,6 +4500,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untirta.ac.id",
     "ptn_spmb_url": "https://spmb.untirta.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 25,
       "peminat": 980,
@@ -4529,6 +4533,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -4564,16 +4572,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTIRTA-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-teknik-informatika",
+    "kode_ilustratif": "ILU-UNDIP-003",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -4592,6 +4595,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1780,
@@ -4624,6 +4628,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -4659,16 +4667,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-hubungan-internasional",
+    "kode_ilustratif": "ILU-UNPAD-004",
     "nama_prodi": "Hubungan Internasional",
     "nama_prodi_en": "International Relations",
     "jenjang": "S1",
@@ -4687,6 +4690,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1980,
@@ -4719,6 +4723,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
@@ -4752,16 +4760,11 @@ window.PTN_KEKETATAN_DATA = [
           "Foreign Correspondent"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unp-psikologi",
+    "kode_ilustratif": "ILU-UNP-001",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -4780,6 +4783,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unp.ac.id",
     "ptn_spmb_url": "https://spmb.unp.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1890,
@@ -4812,6 +4816,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -4847,16 +4855,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNP-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-psikologi",
+    "kode_ilustratif": "ILU-UI-005",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -4875,6 +4878,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 54,
       "peminat": 2870,
@@ -4907,6 +4911,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -4942,16 +4950,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unj-manajemen",
+    "kode_ilustratif": "ILU-UNJ-005",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -4970,6 +4973,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unj.ac.id",
     "ptn_spmb_url": "https://penmaba.unj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 2720,
@@ -5002,6 +5006,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -5037,16 +5045,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNJ-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-kedokteran",
+    "kode_ilustratif": "ILU-UI-006",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -5065,6 +5068,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1820,
@@ -5097,6 +5101,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -5132,16 +5140,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvj-teknik-informatika",
+    "kode_ilustratif": "ILU-UPNVJ-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -5160,6 +5163,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnvj.ac.id",
     "ptn_spmb_url": "https://penmaru.upnvj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1350,
@@ -5192,6 +5196,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -5227,16 +5235,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJ-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unand-teknik-informatika",
+    "kode_ilustratif": "ILU-UNAND-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -5255,6 +5258,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unand.ac.id",
     "ptn_spmb_url": "https://pmb.unand.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1290,
@@ -5287,6 +5291,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -5322,16 +5330,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAND-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-sistem-informasi",
+    "kode_ilustratif": "ILU-UNAIR-002",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -5350,6 +5353,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1150,
@@ -5382,6 +5386,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -5417,16 +5425,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-psikologi",
+    "kode_ilustratif": "ILU-UNS-004",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -5445,6 +5448,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2980,
@@ -5477,6 +5481,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -5512,16 +5520,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvyk-teknik-informatika",
+    "kode_ilustratif": "ILU-UPNVYK-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -5540,6 +5543,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnyk.ac.id",
     "ptn_spmb_url": "https://pmb.upnyk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1240,
@@ -5572,6 +5576,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -5607,16 +5615,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVYK-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unnes-teknik-informatika",
+    "kode_ilustratif": "ILU-UNNES-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -5635,6 +5638,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unnes.ac.id",
     "ptn_spmb_url": "https://spmb.unnes.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1350,
@@ -5667,6 +5671,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -5702,16 +5710,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNNES-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usu-teknik-informatika",
+    "kode_ilustratif": "ILU-USU-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -5730,6 +5733,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usu.ac.id",
     "ptn_spmb_url": "https://penerimaan.usu.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1580,
@@ -5762,6 +5766,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -5797,16 +5805,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USU-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uny-manajemen",
+    "kode_ilustratif": "ILU-UNY-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -5825,6 +5828,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uny.ac.id",
     "ptn_spmb_url": "https://pmb.uny.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 2480,
@@ -5857,6 +5861,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -5892,16 +5900,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNY-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvj-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UPNVJ-003",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -5920,6 +5923,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnvj.ac.id",
     "ptn_spmb_url": "https://penmaru.upnvj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 2450,
@@ -5952,6 +5956,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -5987,16 +5995,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJ-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvyk-teknik-perminyakan",
+    "kode_ilustratif": "ILU-UPNVYK-003",
     "nama_prodi": "Teknik Perminyakan",
     "nama_prodi_en": "Teknik Perminyakan",
     "jenjang": "S1",
@@ -6015,6 +6018,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnyk.ac.id",
     "ptn_spmb_url": "https://pmb.upnyk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1420,
@@ -6047,10 +6051,14 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
-        "id": "Program studi Teknik Perminyakan di UPN Veteran Yogyakarta dengan kurikulum berstandar nasional dan keunggulan riset unggul.",
-        "en": "The Teknik Perminyakan program at UPN Veteran Yogyakarta featuring accredited curricula and leading academic research."
+        "id": "Program studi Teknik Perminyakan di UPN Veteran Yogyakarta yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Teknik Perminyakan program at UPN Veteran Yogyakarta covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
@@ -6080,16 +6088,11 @@ window.PTN_KEKETATAN_DATA = [
           "Entrepreneur"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVYK-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvj-farmasi",
+    "kode_ilustratif": "ILU-UPNVJ-004",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -6108,6 +6111,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnvj.ac.id",
     "ptn_spmb_url": "https://penmaru.upnvj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 980,
@@ -6140,6 +6144,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -6175,16 +6183,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJ-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unesa-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNESA-001",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -6203,6 +6206,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unesa.ac.id",
     "ptn_spmb_url": "https://admisi.unesa.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 38,
       "peminat": 1820,
@@ -6235,6 +6239,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -6270,16 +6278,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNESA-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsoed-kedokteran",
+    "kode_ilustratif": "ILU-UNSOED-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -6298,6 +6301,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsoed.ac.id",
     "ptn_spmb_url": "https://spmb.unsoed.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1520,
@@ -6330,6 +6334,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -6365,16 +6373,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSOED-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-ITS-001",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -6393,6 +6396,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1120,
@@ -6425,6 +6429,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -6460,16 +6468,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-kedokteran",
+    "kode_ilustratif": "ILU-UGM-005",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -6488,6 +6491,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 53,
       "peminat": 2150,
@@ -6520,6 +6524,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -6555,16 +6563,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-kedokteran",
+    "kode_ilustratif": "ILU-UNAIR-003",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -6583,6 +6586,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1980,
@@ -6615,6 +6619,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -6650,16 +6658,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "um-psikologi",
+    "kode_ilustratif": "ILU-UM-002",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -6678,6 +6681,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://um.ac.id",
     "ptn_spmb_url": "https://seleksi.um.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 2080,
@@ -6710,6 +6714,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -6745,16 +6753,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UM-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-manajemen",
+    "kode_ilustratif": "ILU-UNPAD-005",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -6773,6 +6776,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 3180,
@@ -6805,6 +6809,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -6840,16 +6848,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upi-manajemen",
+    "kode_ilustratif": "ILU-UPI-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -6868,6 +6871,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upi.edu",
     "ptn_spmb_url": "https://pmb.upi.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 3120,
@@ -6900,6 +6904,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -6935,16 +6943,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPI-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvj-hubungan-internasional",
+    "kode_ilustratif": "ILU-UPNVJ-005",
     "nama_prodi": "Hubungan Internasional",
     "nama_prodi_en": "International Relations",
     "jenjang": "S1",
@@ -6963,6 +6966,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnvj.ac.id",
     "ptn_spmb_url": "https://penmaru.upnvj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1280,
@@ -6995,6 +6999,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
@@ -7028,16 +7036,11 @@ window.PTN_KEKETATAN_DATA = [
           "Foreign Correspondent"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJ-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untan-kedokteran",
+    "kode_ilustratif": "ILU-UNTAN-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -7056,6 +7059,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untan.ac.id",
     "ptn_spmb_url": "https://scmb.untan.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1180,
@@ -7088,6 +7092,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -7123,16 +7131,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAN-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-manajemen",
+    "kode_ilustratif": "ILU-UNS-005",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -7151,6 +7154,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2780,
@@ -7183,6 +7187,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -7218,16 +7226,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unri-teknik-informatika",
+    "kode_ilustratif": "ILU-UNRI-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -7246,6 +7249,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unri.ac.id",
     "ptn_spmb_url": "https://um.unri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1120,
@@ -7278,6 +7282,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -7313,16 +7321,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRI-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-arsitektur",
+    "kode_ilustratif": "ILU-ITB-005",
     "nama_prodi": "Arsitektur",
     "nama_prodi_en": "Architecture",
     "jenjang": "S1",
@@ -7341,6 +7344,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1390,
@@ -7373,6 +7377,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
@@ -7408,16 +7416,11 @@ window.PTN_KEKETATAN_DATA = [
           "Interior Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unnes-farmasi",
+    "kode_ilustratif": "ILU-UNNES-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -7436,6 +7439,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unnes.ac.id",
     "ptn_spmb_url": "https://spmb.unnes.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1080,
@@ -7468,6 +7472,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -7503,16 +7511,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNNES-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unmul-kedokteran",
+    "kode_ilustratif": "ILU-UNMUL-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -7531,6 +7534,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unmul.ac.id",
     "ptn_spmb_url": "https://spmb.unmul.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1280,
@@ -7563,6 +7567,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -7598,16 +7606,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNMUL-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ipb-manajemen",
+    "kode_ilustratif": "ILU-IPB-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -7626,6 +7629,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ipb.ac.id",
     "ptn_spmb_url": "https://admisi.ipb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 2450,
@@ -7658,6 +7662,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -7693,16 +7701,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-IPB-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-psikologi",
+    "kode_ilustratif": "ILU-UGM-006",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -7721,6 +7724,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 68,
       "peminat": 3420,
@@ -7753,6 +7757,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -7788,16 +7796,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvyk-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UPNVYK-004",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -7816,6 +7819,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnyk.ac.id",
     "ptn_spmb_url": "https://pmb.upnyk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 42,
       "peminat": 1980,
@@ -7848,6 +7852,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -7883,16 +7891,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVYK-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usu-kedokteran",
+    "kode_ilustratif": "ILU-USU-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -7911,6 +7914,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usu.ac.id",
     "ptn_spmb_url": "https://penerimaan.usu.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 1890,
@@ -7943,6 +7947,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -7978,16 +7986,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USU-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usu-psikologi",
+    "kode_ilustratif": "ILU-USU-003",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -8006,6 +8009,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usu.ac.id",
     "ptn_spmb_url": "https://penerimaan.usu.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 2180,
@@ -8038,6 +8042,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -8073,16 +8081,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USU-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unesa-psikologi",
+    "kode_ilustratif": "ILU-UNESA-002",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -8101,6 +8104,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unesa.ac.id",
     "ptn_spmb_url": "https://admisi.unesa.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 2150,
@@ -8133,6 +8137,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.8
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -8168,16 +8176,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNESA-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsri-teknik-informatika",
+    "kode_ilustratif": "ILU-UNSRI-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -8196,6 +8199,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsri.ac.id",
     "ptn_spmb_url": "https://usm.unsri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1280,
@@ -8228,6 +8232,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -8263,16 +8271,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRI-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unila-teknik-informatika",
+    "kode_ilustratif": "ILU-UNILA-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -8291,6 +8294,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unila.ac.id",
     "ptn_spmb_url": "https://simanila.unila.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 1080,
@@ -8323,6 +8327,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -8358,16 +8366,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNILA-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-teknik-informatika",
+    "kode_ilustratif": "ILU-ITS-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -8386,6 +8389,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 54,
       "peminat": 2150,
@@ -8418,6 +8422,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -8453,16 +8461,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvj-manajemen",
+    "kode_ilustratif": "ILU-UPNVJ-006",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -8481,6 +8484,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnvj.ac.id",
     "ptn_spmb_url": "https://penmaru.upnvj.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 54,
       "peminat": 2580,
@@ -8513,6 +8517,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -8548,16 +8556,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJ-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unud-teknik-informatika",
+    "kode_ilustratif": "ILU-UNUD-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -8576,6 +8579,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unud.ac.id",
     "ptn_spmb_url": "https://utbk.unud.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1180,
@@ -8608,6 +8612,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -8643,16 +8651,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNUD-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsoed-teknik-informatika",
+    "kode_ilustratif": "ILU-UNSOED-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -8671,6 +8674,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsoed.ac.id",
     "ptn_spmb_url": "https://spmb.unsoed.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1150,
@@ -8703,6 +8707,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -8738,16 +8746,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSOED-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsri-kedokteran",
+    "kode_ilustratif": "ILU-UNSRI-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -8766,6 +8769,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsri.ac.id",
     "ptn_spmb_url": "https://usm.unsri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1680,
@@ -8798,6 +8802,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -8833,16 +8841,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRI-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ipb-ilmu-komputer",
+    "kode_ilustratif": "ILU-IPB-004",
     "nama_prodi": "Ilmu Komputer",
     "nama_prodi_en": "Computer Science",
     "jenjang": "S1",
@@ -8861,6 +8864,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ipb.ac.id",
     "ptn_spmb_url": "https://admisi.ipb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 42,
       "peminat": 1650,
@@ -8893,6 +8897,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -8928,16 +8936,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-IPB-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unila-kedokteran",
+    "kode_ilustratif": "ILU-UNILA-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -8956,6 +8959,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unila.ac.id",
     "ptn_spmb_url": "https://simanila.unila.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 42,
       "peminat": 1540,
@@ -8988,6 +8992,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -9023,16 +9031,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNILA-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvjt-teknik-informatika",
+    "kode_ilustratif": "ILU-UPNVJT-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -9051,6 +9054,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnjatim.ac.id",
     "ptn_spmb_url": "https://simaba.upnjatim.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1320,
@@ -9083,6 +9087,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -9118,16 +9126,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJT-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upi-sistem-informasi",
+    "kode_ilustratif": "ILU-UPI-005",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -9146,6 +9149,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upi.edu",
     "ptn_spmb_url": "https://pmb.upi.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 25,
       "peminat": 980,
@@ -9178,6 +9182,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -9213,16 +9221,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPI-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unp-teknik-informatika",
+    "kode_ilustratif": "ILU-UNP-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -9241,6 +9244,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unp.ac.id",
     "ptn_spmb_url": "https://spmb.unp.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 1280,
@@ -9273,6 +9277,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -9308,16 +9316,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNP-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "um-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-UM-003",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -9336,6 +9339,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://um.ac.id",
     "ptn_spmb_url": "https://seleksi.um.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 1340,
@@ -9368,6 +9372,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -9403,16 +9411,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UM-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ulm-kedokteran",
+    "kode_ilustratif": "ILU-ULM-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -9431,6 +9434,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ulm.ac.id",
     "ptn_spmb_url": "https://admisi.ulm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1320,
@@ -9463,6 +9467,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -9498,16 +9506,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ULM-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-farmasi",
+    "kode_ilustratif": "ILU-UI-007",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -9526,6 +9529,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 890,
@@ -9558,6 +9562,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -9593,16 +9601,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-akuntansi",
+    "kode_ilustratif": "ILU-UGM-007",
     "nama_prodi": "Akuntansi",
     "nama_prodi_en": "Accounting",
     "jenjang": "S1",
@@ -9621,6 +9624,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 2120,
@@ -9653,6 +9657,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
@@ -9688,16 +9696,11 @@ window.PTN_KEKETATAN_DATA = [
           "Certified Public Accountant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsoed-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNSOED-003",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -9716,6 +9719,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsoed.ac.id",
     "ptn_spmb_url": "https://spmb.unsoed.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1780,
@@ -9748,6 +9752,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -9783,16 +9791,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSOED-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unri-kedokteran",
+    "kode_ilustratif": "ILU-UNRI-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -9811,6 +9814,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unri.ac.id",
     "ptn_spmb_url": "https://um.unri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 38,
       "peminat": 1420,
@@ -9843,6 +9847,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -9878,16 +9886,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRI-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unhas-kedokteran",
+    "kode_ilustratif": "ILU-UNHAS-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -9906,6 +9909,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unhas.ac.id",
     "ptn_spmb_url": "https://regpmb.unhas.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2080,
@@ -9938,6 +9942,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -9973,16 +9981,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNHAS-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-kedokteran",
+    "kode_ilustratif": "ILU-UNPAD-006",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -10001,6 +10004,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2180,
@@ -10033,6 +10037,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -10068,16 +10076,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usu-manajemen",
+    "kode_ilustratif": "ILU-USU-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -10096,6 +10099,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usu.ac.id",
     "ptn_spmb_url": "https://penerimaan.usu.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2680,
@@ -10128,6 +10132,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -10163,16 +10171,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USU-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unesa-teknik-informatika",
+    "kode_ilustratif": "ILU-UNESA-003",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -10191,6 +10194,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unesa.ac.id",
     "ptn_spmb_url": "https://admisi.unesa.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 36,
       "peminat": 1290,
@@ -10223,6 +10227,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -10258,16 +10266,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNESA-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-psikologi",
+    "kode_ilustratif": "ILU-UNAIR-004",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -10286,6 +10289,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 65,
       "peminat": 2980,
@@ -10318,6 +10322,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -10353,16 +10361,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-kedokteran",
+    "kode_ilustratif": "ILU-UNS-006",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -10381,6 +10384,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1680,
@@ -10413,6 +10417,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -10448,16 +10456,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-farmasi",
+    "kode_ilustratif": "ILU-UB-001",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -10476,6 +10479,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1480,
@@ -10508,6 +10512,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -10543,16 +10551,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-farmasi",
+    "kode_ilustratif": "ILU-UNPAD-007",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -10571,6 +10574,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 1980,
@@ -10603,6 +10607,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -10638,16 +10646,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "um-manajemen",
+    "kode_ilustratif": "ILU-UM-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -10666,6 +10669,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://um.ac.id",
     "ptn_spmb_url": "https://seleksi.um.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2450,
@@ -10698,6 +10702,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -10733,16 +10741,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UM-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsoed-farmasi",
+    "kode_ilustratif": "ILU-UNSOED-004",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -10761,6 +10764,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsoed.ac.id",
     "ptn_spmb_url": "https://spmb.unsoed.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1210,
@@ -10793,6 +10797,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -10828,16 +10836,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSOED-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-manajemen",
+    "kode_ilustratif": "ILU-UI-008",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -10856,6 +10859,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 2540,
@@ -10888,6 +10892,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 4.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -10923,16 +10931,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-teknik-industri",
+    "kode_ilustratif": "ILU-ITB-006",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -10951,6 +10954,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1680,
@@ -10983,6 +10987,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -11016,16 +11024,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-statistika",
+    "kode_ilustratif": "ILU-UGM-008",
     "nama_prodi": "Statistika",
     "nama_prodi_en": "Statistics / Data Science",
     "jenjang": "S1",
@@ -11044,6 +11047,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 870,
@@ -11076,6 +11080,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Metodologi pemodelan probabilistik, komputasi inferensial, riset data kuantitatif, analisis multivariat, dan pemodelan prediktif.",
@@ -11111,16 +11119,11 @@ window.PTN_KEKETATAN_DATA = [
           "Market Research Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-kedokteran",
+    "kode_ilustratif": "ILU-UNDIP-004",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -11139,6 +11142,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1920,
@@ -11171,6 +11175,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -11206,16 +11214,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ulm-farmasi",
+    "kode_ilustratif": "ILU-ULM-002",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -11234,6 +11237,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ulm.ac.id",
     "ptn_spmb_url": "https://admisi.ulm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 25,
       "peminat": 840,
@@ -11266,6 +11270,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -11301,16 +11309,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ULM-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untan-teknik-informatika",
+    "kode_ilustratif": "ILU-UNTAN-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -11329,6 +11332,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untan.ac.id",
     "ptn_spmb_url": "https://scmb.untan.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 25,
       "peminat": 940,
@@ -11361,6 +11365,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -11396,16 +11404,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAN-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unram-kedokteran",
+    "kode_ilustratif": "ILU-UNRAM-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -11424,6 +11427,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unram.ac.id",
     "ptn_spmb_url": "https://pmb.unram.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1240,
@@ -11456,6 +11460,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -11491,16 +11499,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRAM-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unnes-manajemen",
+    "kode_ilustratif": "ILU-UNNES-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -11519,6 +11522,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unnes.ac.id",
     "ptn_spmb_url": "https://spmb.unnes.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 2680,
@@ -11551,6 +11555,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -11586,16 +11594,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNNES-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-sistem-informasi",
+    "kode_ilustratif": "ILU-ITS-003",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -11614,6 +11617,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1380,
@@ -11646,6 +11650,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -11681,16 +11689,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvjt-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UPNVJT-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -11709,6 +11712,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnjatim.ac.id",
     "ptn_spmb_url": "https://simaba.upnjatim.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1880,
@@ -11741,6 +11745,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -11776,16 +11784,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJT-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-kedokteran-gigi",
+    "kode_ilustratif": "ILU-UI-009",
     "nama_prodi": "Kedokteran Gigi",
     "nama_prodi_en": "Dentistry",
     "jenjang": "S1",
@@ -11804,6 +11807,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 20,
       "peminat": 720,
@@ -11836,6 +11840,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan medis khusus kesehatan gigi, mulut, rahang, dan maksilofasial dengan pelatihan keterampilan klinis komprehensif.",
@@ -11869,16 +11877,11 @@ window.PTN_KEKETATAN_DATA = [
           "Oral Biology Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-009",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unand-kedokteran",
+    "kode_ilustratif": "ILU-UNAND-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -11897,6 +11900,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unand.ac.id",
     "ptn_spmb_url": "https://pmb.unand.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1780,
@@ -11929,6 +11933,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -11964,16 +11972,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAND-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsrat-kedokteran",
+    "kode_ilustratif": "ILU-UNSRAT-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -11992,6 +11995,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsrat.ac.id",
     "ptn_spmb_url": "https://pmb.unsrat.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 38,
       "peminat": 1290,
@@ -12024,6 +12028,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -12059,16 +12067,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRAT-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsrat-teknik-informatika",
+    "kode_ilustratif": "ILU-UNSRAT-002",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -12087,6 +12090,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsrat.ac.id",
     "ptn_spmb_url": "https://pmb.unsrat.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 26,
       "peminat": 890,
@@ -12119,6 +12123,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 6.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -12154,16 +12162,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRAT-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsoed-manajemen",
+    "kode_ilustratif": "ILU-UNSOED-005",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -12182,6 +12185,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsoed.ac.id",
     "ptn_spmb_url": "https://spmb.unsoed.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 2150,
@@ -12214,6 +12218,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-sangat-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -12249,16 +12257,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSOED-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-kedokteran",
+    "kode_ilustratif": "ILU-UB-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -12277,6 +12280,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 2080,
@@ -12309,6 +12313,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -12344,16 +12352,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvyk-manajemen",
+    "kode_ilustratif": "ILU-UPNVYK-005",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -12372,6 +12375,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnyk.ac.id",
     "ptn_spmb_url": "https://pmb.upnyk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 2450,
@@ -12404,6 +12408,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -12439,16 +12447,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVYK-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-farmasi",
+    "kode_ilustratif": "ILU-ITB-007",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -12467,6 +12470,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1280,
@@ -12499,6 +12503,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.8
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -12534,16 +12542,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untirta-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UNTIRTA-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -12562,6 +12565,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untirta.ac.id",
     "ptn_spmb_url": "https://spmb.untirta.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1420,
@@ -12594,6 +12598,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -12629,16 +12637,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTIRTA-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usk-kedokteran",
+    "kode_ilustratif": "ILU-USK-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -12657,6 +12660,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usk.ac.id",
     "ptn_spmb_url": "https://penerimaan.usk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1480,
@@ -12689,6 +12693,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -12724,16 +12732,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USK-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unesa-sistem-informasi",
+    "kode_ilustratif": "ILU-UNESA-004",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -12752,6 +12755,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unesa.ac.id",
     "ptn_spmb_url": "https://admisi.unesa.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 980,
@@ -12784,6 +12788,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -12819,16 +12827,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNESA-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unmul-farmasi",
+    "kode_ilustratif": "ILU-UNMUL-002",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -12847,6 +12850,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unmul.ac.id",
     "ptn_spmb_url": "https://spmb.unmul.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 890,
@@ -12879,6 +12883,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -12914,16 +12922,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNMUL-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvjt-sistem-informasi",
+    "kode_ilustratif": "ILU-UPNVJT-003",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -12942,6 +12945,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnjatim.ac.id",
     "ptn_spmb_url": "https://simaba.upnjatim.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 980,
@@ -12974,6 +12978,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -13009,16 +13017,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJT-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsrat-farmasi",
+    "kode_ilustratif": "ILU-UNSRAT-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -13037,6 +13040,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsrat.ac.id",
     "ptn_spmb_url": "https://pmb.unsrat.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 780,
@@ -13069,6 +13073,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -13104,16 +13112,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRAT-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-teknik-informatika",
+    "kode_ilustratif": "ILU-UB-003",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -13132,6 +13135,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 65,
       "peminat": 2380,
@@ -13164,6 +13168,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -13199,16 +13207,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unp-manajemen",
+    "kode_ilustratif": "ILU-UNP-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -13227,6 +13230,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unp.ac.id",
     "ptn_spmb_url": "https://spmb.unp.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 2480,
@@ -13259,6 +13263,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -13294,16 +13302,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNP-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unand-manajemen",
+    "kode_ilustratif": "ILU-UNAND-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -13322,6 +13325,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unand.ac.id",
     "ptn_spmb_url": "https://pmb.unand.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2280,
@@ -13354,6 +13358,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -13389,16 +13397,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAND-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unila-farmasi",
+    "kode_ilustratif": "ILU-UNILA-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -13417,6 +13420,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unila.ac.id",
     "ptn_spmb_url": "https://simanila.unila.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 980,
@@ -13449,6 +13453,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -13484,16 +13492,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNILA-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unud-kedokteran",
+    "kode_ilustratif": "ILU-UNUD-002",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -13512,6 +13515,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unud.ac.id",
     "ptn_spmb_url": "https://utbk.unud.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1680,
@@ -13544,6 +13548,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -13579,16 +13587,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNUD-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-arsitektur",
+    "kode_ilustratif": "ILU-ITS-004",
     "nama_prodi": "Arsitektur",
     "nama_prodi_en": "Architecture",
     "jenjang": "S1",
@@ -13607,6 +13610,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 980,
@@ -13639,6 +13643,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
@@ -13674,16 +13682,11 @@ window.PTN_KEKETATAN_DATA = [
           "Interior Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-psikologi",
+    "kode_ilustratif": "ILU-UNDIP-005",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -13702,6 +13705,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 85,
       "peminat": 3680,
@@ -13734,6 +13738,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -13769,16 +13777,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unhas-farmasi",
+    "kode_ilustratif": "ILU-UNHAS-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -13797,6 +13800,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unhas.ac.id",
     "ptn_spmb_url": "https://regpmb.unhas.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1480,
@@ -13829,6 +13833,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -13864,16 +13872,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNHAS-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsri-farmasi",
+    "kode_ilustratif": "ILU-UNSRI-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -13892,6 +13895,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsri.ac.id",
     "ptn_spmb_url": "https://usm.unsri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1210,
@@ -13924,6 +13928,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -13959,16 +13967,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRI-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unila-manajemen",
+    "kode_ilustratif": "ILU-UNILA-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -13987,6 +13990,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unila.ac.id",
     "ptn_spmb_url": "https://simanila.unila.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2120,
@@ -14019,6 +14023,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -14054,16 +14062,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNILA-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unram-farmasi",
+    "kode_ilustratif": "ILU-UNRAM-002",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -14082,6 +14085,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unram.ac.id",
     "ptn_spmb_url": "https://pmb.unram.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 760,
@@ -14114,6 +14118,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -14149,16 +14157,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRAM-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usk-farmasi",
+    "kode_ilustratif": "ILU-USK-002",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -14177,6 +14180,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usk.ac.id",
     "ptn_spmb_url": "https://penerimaan.usk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 980,
@@ -14209,6 +14213,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -14244,16 +14252,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USK-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-manajemen",
+    "kode_ilustratif": "ILU-UNDIP-006",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -14272,6 +14275,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 80,
       "peminat": 3120,
@@ -14304,6 +14308,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -14339,16 +14347,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unri-manajemen",
+    "kode_ilustratif": "ILU-UNRI-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -14367,6 +14370,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unri.ac.id",
     "ptn_spmb_url": "https://um.unri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 2080,
@@ -14399,6 +14403,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -14434,16 +14442,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRI-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usu-farmasi",
+    "kode_ilustratif": "ILU-USU-005",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -14462,6 +14465,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usu.ac.id",
     "ptn_spmb_url": "https://penerimaan.usu.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1380,
@@ -14494,6 +14498,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -14529,16 +14537,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USU-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unhas-manajemen",
+    "kode_ilustratif": "ILU-UNHAS-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -14557,6 +14560,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unhas.ac.id",
     "ptn_spmb_url": "https://regpmb.unhas.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 65,
       "peminat": 2580,
@@ -14589,6 +14593,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -14624,16 +14632,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNHAS-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unesa-manajemen",
+    "kode_ilustratif": "ILU-UNESA-005",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -14652,6 +14655,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unesa.ac.id",
     "ptn_spmb_url": "https://admisi.unesa.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 65,
       "peminat": 2580,
@@ -14684,6 +14688,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -14719,16 +14727,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNESA-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uny-statistika",
+    "kode_ilustratif": "ILU-UNY-005",
     "nama_prodi": "Statistika",
     "nama_prodi_en": "Statistics / Data Science",
     "jenjang": "S1",
@@ -14747,6 +14750,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uny.ac.id",
     "ptn_spmb_url": "https://pmb.uny.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 20,
       "peminat": 640,
@@ -14779,6 +14783,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 7.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Metodologi pemodelan probabilistik, komputasi inferensial, riset data kuantitatif, analisis multivariat, dan pemodelan prediktif.",
@@ -14814,16 +14822,11 @@ window.PTN_KEKETATAN_DATA = [
           "Market Research Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNY-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-ilmu-hukum",
+    "kode_ilustratif": "ILU-UI-010",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -14842,6 +14845,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 90,
       "peminat": 3210,
@@ -14874,6 +14878,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 4.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -14909,16 +14917,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-010",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untirta-manajemen",
+    "kode_ilustratif": "ILU-UNTIRTA-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -14937,6 +14940,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untirta.ac.id",
     "ptn_spmb_url": "https://spmb.untirta.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1980,
@@ -14969,6 +14973,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -15004,16 +15012,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTIRTA-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-teknik-elektro",
+    "kode_ilustratif": "ILU-ITB-008",
     "nama_prodi": "Teknik Elektro",
     "nama_prodi_en": "Electrical Engineering",
     "jenjang": "S1",
@@ -15032,6 +15035,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1320,
@@ -15064,6 +15068,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Rekayasa sistem kelistrikan, pembangkitan energi, elektronika daya, sistem kontrol terotomasi, telekomunikasi, dan pemrosesan sinyal.",
@@ -15097,16 +15105,11 @@ window.PTN_KEKETATAN_DATA = [
           "Telecommunications Engineer"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unud-farmasi",
+    "kode_ilustratif": "ILU-UNUD-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -15125,6 +15128,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unud.ac.id",
     "ptn_spmb_url": "https://utbk.unud.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 1120,
@@ -15157,6 +15161,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -15192,16 +15200,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNUD-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-ilmu-hukum",
+    "kode_ilustratif": "ILU-UGM-009",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -15220,6 +15223,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 99,
       "peminat": 3890,
@@ -15252,6 +15256,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 4.8
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -15287,16 +15295,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-009",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-psikologi",
+    "kode_ilustratif": "ILU-UB-004",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -15315,6 +15318,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 85,
       "peminat": 3380,
@@ -15347,6 +15351,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -15382,16 +15390,11 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvjt-manajemen",
+    "kode_ilustratif": "ILU-UPNVJT-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -15410,6 +15413,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnjatim.ac.id",
     "ptn_spmb_url": "https://simaba.upnjatim.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 65,
       "peminat": 2450,
@@ -15442,6 +15446,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -15477,16 +15485,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJT-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsri-manajemen",
+    "kode_ilustratif": "ILU-UNSRI-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -15505,6 +15508,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsri.ac.id",
     "ptn_spmb_url": "https://usm.unsri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 2240,
@@ -15537,6 +15541,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -15572,16 +15580,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRI-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usk-manajemen",
+    "kode_ilustratif": "ILU-USK-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -15600,6 +15603,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usk.ac.id",
     "ptn_spmb_url": "https://penerimaan.usk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1980,
@@ -15632,6 +15636,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -15667,16 +15675,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USK-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-akuntansi",
+    "kode_ilustratif": "ILU-UI-011",
     "nama_prodi": "Akuntansi",
     "nama_prodi_en": "Accounting",
     "jenjang": "S1",
@@ -15695,6 +15698,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1980,
@@ -15727,6 +15731,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 4.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
@@ -15762,16 +15770,11 @@ window.PTN_KEKETATAN_DATA = [
           "Certified Public Accountant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-011",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unmul-manajemen",
+    "kode_ilustratif": "ILU-UNMUL-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -15790,6 +15793,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unmul.ac.id",
     "ptn_spmb_url": "https://spmb.unmul.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1820,
@@ -15822,6 +15826,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -15857,16 +15865,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNMUL-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-teknik-industri",
+    "kode_ilustratif": "ILU-UI-012",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -15885,6 +15888,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 29,
       "peminat": 790,
@@ -15917,6 +15921,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -15950,16 +15958,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-012",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unand-farmasi",
+    "kode_ilustratif": "ILU-UNAND-004",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -15978,6 +15981,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unand.ac.id",
     "ptn_spmb_url": "https://pmb.unand.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1280,
@@ -16010,6 +16014,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -16045,16 +16053,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAND-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unp-akuntansi",
+    "kode_ilustratif": "ILU-UNP-004",
     "nama_prodi": "Akuntansi",
     "nama_prodi_en": "Accounting",
     "jenjang": "S1",
@@ -16073,6 +16076,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unp.ac.id",
     "ptn_spmb_url": "https://spmb.unp.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1780,
@@ -16105,6 +16109,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
@@ -16140,16 +16148,11 @@ window.PTN_KEKETATAN_DATA = [
           "Certified Public Accountant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNP-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-statistika",
+    "kode_ilustratif": "ILU-ITS-005",
     "nama_prodi": "Statistika",
     "nama_prodi_en": "Statistics / Data Science",
     "jenjang": "S1",
@@ -16168,6 +16171,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 890,
@@ -16200,6 +16204,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Metodologi pemodelan probabilistik, komputasi inferensial, riset data kuantitatif, analisis multivariat, dan pemodelan prediktif.",
@@ -16235,16 +16243,11 @@ window.PTN_KEKETATAN_DATA = [
           "Market Research Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-teknik-industri",
+    "kode_ilustratif": "ILU-ITS-006",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -16263,6 +16266,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1280,
@@ -16295,6 +16299,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -16328,16 +16336,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsrat-manajemen",
+    "kode_ilustratif": "ILU-UNSRAT-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -16356,6 +16359,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsrat.ac.id",
     "ptn_spmb_url": "https://pmb.unsrat.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1750,
@@ -16388,6 +16392,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -16423,16 +16431,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRAT-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-farmasi",
+    "kode_ilustratif": "ILU-UNAIR-005",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -16451,6 +16454,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1650,
@@ -16483,6 +16487,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -16518,16 +16526,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "um-teknik-industri",
+    "kode_ilustratif": "ILU-UM-005",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -16546,6 +16549,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://um.ac.id",
     "ptn_spmb_url": "https://seleksi.um.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 24,
       "peminat": 620,
@@ -16578,6 +16582,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -16611,16 +16619,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UM-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UB-005",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -16639,6 +16642,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 80,
       "peminat": 2890,
@@ -16671,6 +16675,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -16706,16 +16714,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ulm-manajemen",
+    "kode_ilustratif": "ILU-ULM-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -16734,6 +16737,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ulm.ac.id",
     "ptn_spmb_url": "https://admisi.ulm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 52,
       "peminat": 1780,
@@ -16766,6 +16770,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -16801,16 +16809,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ULM-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-farmasi",
+    "kode_ilustratif": "ILU-UGM-010",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -16829,6 +16832,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 60,
       "peminat": 1780,
@@ -16861,6 +16865,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -16896,16 +16904,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-010",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-teknik-industri",
+    "kode_ilustratif": "ILU-UGM-011",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -16924,6 +16927,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 42,
       "peminat": 1190,
@@ -16956,6 +16960,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -16989,16 +16997,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-011",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "upnvjt-akuntansi",
+    "kode_ilustratif": "ILU-UPNVJT-005",
     "nama_prodi": "Akuntansi",
     "nama_prodi_en": "Accounting",
     "jenjang": "S1",
@@ -17017,6 +17020,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://upnjatim.ac.id",
     "ptn_spmb_url": "https://simaba.upnjatim.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1720,
@@ -17049,6 +17053,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
@@ -17084,16 +17092,11 @@ window.PTN_KEKETATAN_DATA = [
           "Certified Public Accountant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPNVJT-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "itb-teknik-sipil",
+    "kode_ilustratif": "ILU-ITB-009",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -17112,6 +17115,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.itb.ac.id",
     "ptn_spmb_url": "https://admission.itb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 42,
       "peminat": 1210,
@@ -17144,6 +17148,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -17177,16 +17185,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITB-009",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-manajemen",
+    "kode_ilustratif": "ILU-UNAIR-006",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -17205,6 +17208,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 75,
       "peminat": 2450,
@@ -17237,6 +17241,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -17272,16 +17280,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unmul-teknik-pertambangan",
+    "kode_ilustratif": "ILU-UNMUL-004",
     "nama_prodi": "Teknik Pertambangan",
     "nama_prodi_en": "Teknik Pertambangan",
     "jenjang": "S1",
@@ -17300,6 +17303,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unmul.ac.id",
     "ptn_spmb_url": "https://spmb.unmul.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 780,
@@ -17332,10 +17336,14 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
-        "id": "Program studi Teknik Pertambangan di Universitas Mulawarman dengan kurikulum berstandar nasional dan keunggulan riset unggul.",
-        "en": "The Teknik Pertambangan program at Mulawarman University featuring accredited curricula and leading academic research."
+        "id": "Program studi Teknik Pertambangan di Universitas Mulawarman yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Teknik Pertambangan program at Mulawarman University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
@@ -17365,16 +17373,11 @@ window.PTN_KEKETATAN_DATA = [
           "Entrepreneur"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNMUL-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untan-manajemen",
+    "kode_ilustratif": "ILU-UNTAN-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -17393,6 +17396,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untan.ac.id",
     "ptn_spmb_url": "https://scmb.untan.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1840,
@@ -17425,6 +17429,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -17460,16 +17468,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAN-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNAIR-007",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -17488,6 +17491,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 80,
       "peminat": 2780,
@@ -17520,6 +17524,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -17555,16 +17563,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unri-akuntansi",
+    "kode_ilustratif": "ILU-UNRI-004",
     "nama_prodi": "Akuntansi",
     "nama_prodi_en": "Accounting",
     "jenjang": "S1",
@@ -17583,6 +17586,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unri.ac.id",
     "ptn_spmb_url": "https://um.unri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 48,
       "peminat": 1580,
@@ -17615,6 +17619,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
@@ -17650,16 +17658,11 @@ window.PTN_KEKETATAN_DATA = [
           "Certified Public Accountant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRI-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-sistem-informasi",
+    "kode_ilustratif": "ILU-UB-006",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -17678,6 +17681,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1680,
@@ -17710,6 +17714,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.5
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -17745,16 +17753,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unram-manajemen",
+    "kode_ilustratif": "ILU-UNRAM-003",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -17773,6 +17776,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unram.ac.id",
     "ptn_spmb_url": "https://pmb.unram.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 55,
       "peminat": 1820,
@@ -17805,6 +17809,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -17840,16 +17848,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRAM-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unair-kedokteran-gigi",
+    "kode_ilustratif": "ILU-UNAIR-008",
     "nama_prodi": "Kedokteran Gigi",
     "nama_prodi_en": "Dentistry",
     "jenjang": "S1",
@@ -17868,6 +17871,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unair.ac.id",
     "ptn_spmb_url": "https://ppmb.unair.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1120,
@@ -17900,6 +17904,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan medis khusus kesehatan gigi, mulut, rahang, dan maksilofasial dengan pelatihan keterampilan klinis komprehensif.",
@@ -17933,16 +17941,11 @@ window.PTN_KEKETATAN_DATA = [
           "Oral Biology Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAIR-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unnes-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNNES-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -17961,6 +17964,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unnes.ac.id",
     "ptn_spmb_url": "https://spmb.unnes.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 85,
       "peminat": 2890,
@@ -17993,6 +17997,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -18028,16 +18036,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNNES-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsoed-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNSOED-006",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -18056,6 +18059,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsoed.ac.id",
     "ptn_spmb_url": "https://spmb.unsoed.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 75,
       "peminat": 2450,
@@ -18088,6 +18092,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -18123,16 +18131,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSOED-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unud-manajemen",
+    "kode_ilustratif": "ILU-UNUD-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -18151,6 +18154,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unud.ac.id",
     "ptn_spmb_url": "https://utbk.unud.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 70,
       "peminat": 2380,
@@ -18183,6 +18187,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -18218,16 +18226,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNUD-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ui-teknik-elektro",
+    "kode_ilustratif": "ILU-UI-013",
     "nama_prodi": "Teknik Elektro",
     "nama_prodi_en": "Electrical Engineering",
     "jenjang": "S1",
@@ -18246,6 +18249,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.ui.ac.id",
     "ptn_spmb_url": "https://penerimaan.ui.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 25,
       "peminat": 630,
@@ -18278,6 +18282,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.8
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Rekayasa sistem kelistrikan, pembangkitan energi, elektronika daya, sistem kontrol terotomasi, telekomunikasi, dan pemrosesan sinyal.",
@@ -18311,16 +18319,11 @@ window.PTN_KEKETATAN_DATA = [
           "Telecommunications Engineer"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UI-013",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-kedokteran-gigi",
+    "kode_ilustratif": "ILU-UGM-012",
     "nama_prodi": "Kedokteran Gigi",
     "nama_prodi_en": "Dentistry",
     "jenjang": "S1",
@@ -18339,6 +18342,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 40,
       "peminat": 1080,
@@ -18371,6 +18375,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan medis khusus kesehatan gigi, mulut, rahang, dan maksilofasial dengan pelatihan keterampilan klinis komprehensif.",
@@ -18404,16 +18412,11 @@ window.PTN_KEKETATAN_DATA = [
           "Oral Biology Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-012",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ipb-statistika",
+    "kode_ilustratif": "ILU-IPB-005",
     "nama_prodi": "Statistika",
     "nama_prodi_en": "Statistics / Data Science",
     "jenjang": "S1",
@@ -18432,6 +18435,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ipb.ac.id",
     "ptn_spmb_url": "https://admisi.ipb.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 940,
@@ -18464,6 +18468,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Metodologi pemodelan probabilistik, komputasi inferensial, riset data kuantitatif, analisis multivariat, dan pemodelan prediktif.",
@@ -18499,16 +18507,11 @@ window.PTN_KEKETATAN_DATA = [
           "Market Research Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-IPB-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-manajemen",
+    "kode_ilustratif": "ILU-UB-007",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -18527,6 +18530,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 110,
       "peminat": 3580,
@@ -18559,6 +18563,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -18594,16 +18602,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unpad-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNPAD-008",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -18622,6 +18625,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpad.ac.id",
     "ptn_spmb_url": "https://smup.unpad.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 120,
       "peminat": 3890,
@@ -18654,6 +18658,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -18689,16 +18697,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAD-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-teknik-sipil",
+    "kode_ilustratif": "ILU-ITS-007",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -18717,6 +18720,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 1080,
@@ -18749,6 +18753,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -18782,16 +18790,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untirta-teknik-industri",
+    "kode_ilustratif": "ILU-UNTIRTA-004",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -18810,6 +18813,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untirta.ac.id",
     "ptn_spmb_url": "https://spmb.untirta.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 680,
@@ -18842,6 +18846,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -18875,16 +18883,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTIRTA-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unp-teknik-elektro",
+    "kode_ilustratif": "ILU-UNP-005",
     "nama_prodi": "Teknik Elektro",
     "nama_prodi_en": "Electrical Engineering",
     "jenjang": "S1",
@@ -18903,6 +18906,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unp.ac.id",
     "ptn_spmb_url": "https://spmb.unp.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 28,
       "peminat": 580,
@@ -18935,6 +18939,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.9
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Rekayasa sistem kelistrikan, pembangkitan energi, elektronika daya, sistem kontrol terotomasi, telekomunikasi, dan pemrosesan sinyal.",
@@ -18968,16 +18976,11 @@ window.PTN_KEKETATAN_DATA = [
           "Telecommunications Engineer"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNP-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unri-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNRI-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -18996,6 +18999,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unri.ac.id",
     "ptn_spmb_url": "https://um.unri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 80,
       "peminat": 2340,
@@ -19028,6 +19032,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -19063,16 +19071,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRI-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsri-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNSRI-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -19091,6 +19094,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsri.ac.id",
     "ptn_spmb_url": "https://usm.unsri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 90,
       "peminat": 2580,
@@ -19123,6 +19127,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -19158,16 +19166,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRI-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unhas-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNHAS-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -19186,6 +19189,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unhas.ac.id",
     "ptn_spmb_url": "https://regpmb.unhas.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 110,
       "peminat": 3280,
@@ -19218,6 +19222,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -19253,16 +19261,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNHAS-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "its-teknik-elektro",
+    "kode_ilustratif": "ILU-ITS-008",
     "nama_prodi": "Teknik Elektro",
     "nama_prodi_en": "Electrical Engineering",
     "jenjang": "S1",
@@ -19281,6 +19284,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://www.its.ac.id",
     "ptn_spmb_url": "https://admission.its.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 980,
@@ -19313,6 +19317,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Rekayasa sistem kelistrikan, pembangkitan energi, elektronika daya, sistem kontrol terotomasi, telekomunikasi, dan pemrosesan sinyal.",
@@ -19346,16 +19354,11 @@ window.PTN_KEKETATAN_DATA = [
           "Telecommunications Engineer"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ITS-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unila-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNILA-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -19374,6 +19377,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unila.ac.id",
     "ptn_spmb_url": "https://simanila.unila.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 95,
       "peminat": 2680,
@@ -19406,6 +19410,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -19441,16 +19449,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNILA-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usu-ilmu-hukum",
+    "kode_ilustratif": "ILU-USU-006",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -19469,6 +19472,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usu.ac.id",
     "ptn_spmb_url": "https://penerimaan.usu.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 120,
       "peminat": 3450,
@@ -19501,6 +19505,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -19536,16 +19544,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USU-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untan-teknik-sipil",
+    "kode_ilustratif": "ILU-UNTAN-004",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -19564,6 +19567,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untan.ac.id",
     "ptn_spmb_url": "https://scmb.untan.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 580,
@@ -19596,6 +19600,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -19629,16 +19637,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAN-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unram-teknik-sipil",
+    "kode_ilustratif": "ILU-UNRAM-004",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -19657,6 +19660,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unram.ac.id",
     "ptn_spmb_url": "https://pmb.unram.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 30,
       "peminat": 590,
@@ -19689,6 +19693,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.7
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -19722,16 +19730,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRAM-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unmul-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNMUL-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -19750,6 +19753,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unmul.ac.id",
     "ptn_spmb_url": "https://spmb.unmul.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 75,
       "peminat": 1980,
@@ -19782,6 +19786,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -19817,16 +19825,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNMUL-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ugm-teknik-sipil",
+    "kode_ilustratif": "ILU-UGM-013",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -19845,6 +19848,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ugm.ac.id",
     "ptn_spmb_url": "https://um.ugm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 50,
       "peminat": 1120,
@@ -19877,6 +19881,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -19910,16 +19918,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UGM-013",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-teknik-sipil",
+    "kode_ilustratif": "ILU-UNS-007",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -19938,6 +19941,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 45,
       "peminat": 980,
@@ -19970,6 +19974,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.6
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -20003,16 +20011,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untirta-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNTIRTA-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20031,6 +20034,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untirta.ac.id",
     "ptn_spmb_url": "https://spmb.untirta.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 75,
       "peminat": 1890,
@@ -20063,6 +20067,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20098,16 +20106,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTIRTA-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usk-ilmu-hukum",
+    "kode_ilustratif": "ILU-USK-004",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20126,6 +20129,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usk.ac.id",
     "ptn_spmb_url": "https://penerimaan.usk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 85,
       "peminat": 2150,
@@ -20158,6 +20162,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20193,16 +20201,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USK-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ulm-teknik-sipil",
+    "kode_ilustratif": "ILU-ULM-004",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -20221,6 +20224,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ulm.ac.id",
     "ptn_spmb_url": "https://admisi.ulm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 32,
       "peminat": 620,
@@ -20253,6 +20257,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -20286,16 +20294,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ULM-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ulm-ilmu-hukum",
+    "kode_ilustratif": "ILU-ULM-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20314,6 +20317,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ulm.ac.id",
     "ptn_spmb_url": "https://admisi.ulm.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 80,
       "peminat": 2050,
@@ -20346,6 +20350,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20381,16 +20389,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-ULM-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unram-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNRAM-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20409,6 +20412,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unram.ac.id",
     "ptn_spmb_url": "https://pmb.unram.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 85,
       "peminat": 2150,
@@ -20441,6 +20445,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20476,16 +20484,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNRAM-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "usk-teknik-sipil",
+    "kode_ilustratif": "ILU-USK-005",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -20504,6 +20507,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usk.ac.id",
     "ptn_spmb_url": "https://penerimaan.usk.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 35,
       "peminat": 680,
@@ -20536,6 +20540,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -20569,16 +20577,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USK-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "untan-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNTAN-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20597,6 +20600,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untan.ac.id",
     "ptn_spmb_url": "https://scmb.untan.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 85,
       "peminat": 2120,
@@ -20629,6 +20633,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20664,16 +20672,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAN-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unsrat-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNSRAT-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20692,6 +20695,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unsrat.ac.id",
     "ptn_spmb_url": "https://pmb.unsrat.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 80,
       "peminat": 1980,
@@ -20724,6 +20728,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 6.4
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20759,16 +20767,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNSRAT-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "undip-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNDIP-007",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20787,6 +20790,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://undip.ac.id",
     "ptn_spmb_url": "https://pmb.undip.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 180,
       "peminat": 4580,
@@ -20819,6 +20823,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.0
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20854,16 +20862,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNDIP-007",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uns-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNS-008",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20882,6 +20885,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uns.ac.id",
     "ptn_spmb_url": "https://spmb.uns.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 140,
       "peminat": 3450,
@@ -20914,6 +20918,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -20949,16 +20957,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNS-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "ub-ilmu-hukum",
+    "kode_ilustratif": "ILU-UB-008",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -20977,6 +20980,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ub.ac.id",
     "ptn_spmb_url": "https://selma.ub.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 160,
       "peminat": 3980,
@@ -21009,6 +21013,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.1
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -21044,16 +21052,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UB-008",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unud-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNUD-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -21072,6 +21075,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unud.ac.id",
     "ptn_spmb_url": "https://utbk.unud.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 110,
       "peminat": 2680,
@@ -21104,6 +21108,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.3
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -21139,16 +21147,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNUD-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "unand-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNAND-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -21167,6 +21170,7 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unand.ac.id",
     "ptn_spmb_url": "https://pmb.unand.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 130,
       "peminat": 2980,
@@ -21199,6 +21203,10 @@ window.PTN_KEKETATAN_DATA = [
       "badge_class": "badge-ketat",
       "tren_pertumbuhan_persen": 5.2
     },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -21234,16 +21242,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNAND-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "jalur": [
-      "snbp",
-      "snbt"
-    ]
+    }
   },
   {
     "id": "uii-kedokteran",
+    "kode_ilustratif": "ILU-UII-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -21262,43 +21265,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uii.ac.id",
     "ptn_spmb_url": "https://pmb.uii.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
-        "en": "Comprehensive medical education equipping students with biomedical sciences, clinical skills, disease diagnosis, and professional medical ethics."
-      },
-      "fokus": {
-        "id": [
-          "Anatomi & Fisiologi Manusia",
-          "Patologi & Farmakologi Klinis",
-          "Rotasi Kepaniteraan Klinik (Koas)",
-          "Pelayanan Kesehatan Primer"
-        ],
-        "en": [
-          "Human Anatomy & Physiology",
-          "Pathology & Clinical Pharmacology",
-          "Clinical Clerkship Rotations",
-          "Primary Healthcare Services"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Dokter Umum",
-          "Dokter Spesialis",
-          "Peneliti Biomedis",
-          "Konsultan Kesehatan",
-          "Direktur Rumah Sakit"
-        ],
-        "en": [
-          "General Practitioner",
-          "Medical Specialist",
-          "Biomedical Researcher",
-          "Healthcare Consultant",
-          "Hospital Director"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UII-001",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -21318,28 +21284,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "ums-kedokteran",
-    "nama_prodi": "Kedokteran",
-    "nama_prodi_en": "Medicine",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "UMS",
-    "ptn_nama": "Universitas Muhammadiyah Surakarta",
-    "ptn_nama_en": "Muhammadiyah University of Surakarta",
-    "ptn_singkatan": "UMS",
-    "ptn_kota": "Surakarta",
-    "ptn_provinsi": "Jawa Tengah",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#2563EB",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://ums.ac.id",
-    "ptn_spmb_url": "https://pmb.ums.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -21375,8 +21320,29 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "ums-kedokteran",
     "kode_ilustratif": "ILU-UMS-001",
+    "nama_prodi": "Kedokteran",
+    "nama_prodi_en": "Medicine",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UMS",
+    "ptn_nama": "Universitas Muhammadiyah Surakarta",
+    "ptn_nama_en": "Muhammadiyah University of Surakarta",
+    "ptn_singkatan": "UMS",
+    "ptn_kota": "Surakarta",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ums.ac.id",
+    "ptn_spmb_url": "https://pmb.ums.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -21396,28 +21362,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "umy-kedokteran",
-    "nama_prodi": "Kedokteran",
-    "nama_prodi_en": "Medicine",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "UMY",
-    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
-    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
-    "ptn_singkatan": "UMY",
-    "ptn_kota": "Bantul",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#CA8A04",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://umy.ac.id",
-    "ptn_spmb_url": "https://admisi.umy.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -21453,8 +21398,29 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "umy-kedokteran",
     "kode_ilustratif": "ILU-UMY-001",
+    "nama_prodi": "Kedokteran",
+    "nama_prodi_en": "Medicine",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UMY",
+    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
+    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
+    "ptn_singkatan": "UMY",
+    "ptn_kota": "Bantul",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#CA8A04",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umy.ac.id",
+    "ptn_spmb_url": "https://admisi.umy.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -21474,28 +21440,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "atmajaya-kedokteran",
-    "nama_prodi": "Kedokteran",
-    "nama_prodi_en": "Medicine",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "ATMAJAYA",
-    "ptn_nama": "Unika Atma Jaya",
-    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
-    "ptn_singkatan": "ATMAJAYA",
-    "ptn_kota": "Jakarta Selatan",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E3A8A",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://atmajaya.ac.id",
-    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -21531,8 +21476,29 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "atmajaya-kedokteran",
     "kode_ilustratif": "ILU-ATMAJAYA-001",
+    "nama_prodi": "Kedokteran",
+    "nama_prodi_en": "Medicine",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "ATMAJAYA",
+    "ptn_nama": "Unika Atma Jaya",
+    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
+    "ptn_singkatan": "ATMAJAYA",
+    "ptn_kota": "Jakarta Selatan",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E3A8A",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://atmajaya.ac.id",
+    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -21552,28 +21518,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "trisakti-kedokteran",
-    "nama_prodi": "Kedokteran",
-    "nama_prodi_en": "Medicine",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "TRISAKTI",
-    "ptn_nama": "Universitas Trisakti",
-    "ptn_nama_en": "Trisakti University",
-    "ptn_singkatan": "TRISAKTI",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0284C7",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://trisakti.ac.id",
-    "ptn_spmb_url": "https://spmb.trisakti.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -21609,8 +21554,29 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "trisakti-kedokteran",
     "kode_ilustratif": "ILU-TRISAKTI-001",
+    "nama_prodi": "Kedokteran",
+    "nama_prodi_en": "Medicine",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "TRISAKTI",
+    "ptn_nama": "Universitas Trisakti",
+    "ptn_nama_en": "Trisakti University",
+    "ptn_singkatan": "TRISAKTI",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://trisakti.ac.id",
+    "ptn_spmb_url": "https://spmb.trisakti.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 90,
@@ -21630,10 +21596,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
+        "en": "Comprehensive medical education equipping students with biomedical sciences, clinical skills, disease diagnosis, and professional medical ethics."
+      },
+      "fokus": {
+        "id": [
+          "Anatomi & Fisiologi Manusia",
+          "Patologi & Farmakologi Klinis",
+          "Rotasi Kepaniteraan Klinik (Koas)",
+          "Pelayanan Kesehatan Primer"
+        ],
+        "en": [
+          "Human Anatomy & Physiology",
+          "Pathology & Clinical Pharmacology",
+          "Clinical Clerkship Rotations",
+          "Primary Healthcare Services"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Dokter Umum",
+          "Dokter Spesialis",
+          "Peneliti Biomedis",
+          "Konsultan Kesehatan",
+          "Direktur Rumah Sakit"
+        ],
+        "en": [
+          "General Practitioner",
+          "Medical Specialist",
+          "Biomedical Researcher",
+          "Healthcare Consultant",
+          "Hospital Director"
+        ]
+      }
+    }
   },
   {
     "id": "uph-kedokteran",
+    "kode_ilustratif": "ILU-UPH-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -21652,6 +21655,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uph.edu",
     "ptn_spmb_url": "https://admission.uph.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 3680,
+      "riwayat_peminat": {
+        "2024": 3680,
+        "2023": 3480,
+        "2022": 3300
+      },
+      "keketatan_persen": 2.45,
+      "rasio_persaingan": "1 : 41",
+      "rasio_angka": 41,
+      "kategori": "Sangat Ketat",
+      "kategori_en": "Very Competitive",
+      "badge_class": "badge-sangat-ketat",
+      "tren_pertumbuhan_persen": 5.7
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -21687,31 +21710,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPH-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 3680,
-      "riwayat_peminat": {
-        "2024": 3680,
-        "2023": 3480,
-        "2022": 3300
-      },
-      "keketatan_persen": 2.45,
-      "rasio_persaingan": "1 : 41",
-      "rasio_angka": 41,
-      "kategori": "Sangat Ketat",
-      "kategori_en": "Very Competitive",
-      "badge_class": "badge-sangat-ketat",
-      "tren_pertumbuhan_persen": 5.7
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "untar-kedokteran",
+    "kode_ilustratif": "ILU-UNTAR-001",
     "nama_prodi": "Kedokteran",
     "nama_prodi_en": "Medicine",
     "jenjang": "S1",
@@ -21730,6 +21733,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untar.ac.id",
     "ptn_spmb_url": "https://admisi.untar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 3680,
+      "riwayat_peminat": {
+        "2024": 3680,
+        "2023": 3480,
+        "2022": 3300
+      },
+      "keketatan_persen": 2.45,
+      "rasio_persaingan": "1 : 41",
+      "rasio_angka": 41,
+      "kategori": "Sangat Ketat",
+      "kategori_en": "Very Competitive",
+      "badge_class": "badge-sangat-ketat",
+      "tren_pertumbuhan_persen": 5.7
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan dokter komprehensif yang membekali mahasiswa dengan ilmu biomedis, keterampilan klinis, diagnosis penyakit, dan etika medis profesional.",
@@ -21765,31 +21788,11 @@ window.PTN_KEKETATAN_DATA = [
           "Hospital Director"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAR-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 3680,
-      "riwayat_peminat": {
-        "2024": 3680,
-        "2023": 3480,
-        "2022": 3300
-      },
-      "keketatan_persen": 2.45,
-      "rasio_persaingan": "1 : 41",
-      "rasio_angka": 41,
-      "kategori": "Sangat Ketat",
-      "kategori_en": "Very Competitive",
-      "badge_class": "badge-sangat-ketat",
-      "tren_pertumbuhan_persen": 5.7
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "umy-kedokteran-gigi",
+    "kode_ilustratif": "ILU-UMY-002",
     "nama_prodi": "Kedokteran Gigi",
     "nama_prodi_en": "Dentistry",
     "jenjang": "S1",
@@ -21808,6 +21811,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://umy.ac.id",
     "ptn_spmb_url": "https://admisi.umy.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 50,
+      "peminat": 1980,
+      "riwayat_peminat": {
+        "2024": 1980,
+        "2023": 1870,
+        "2022": 1770
+      },
+      "keketatan_persen": 2.53,
+      "rasio_persaingan": "1 : 40",
+      "rasio_angka": 40,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan medis khusus kesehatan gigi, mulut, rahang, dan maksilofasial dengan pelatihan keterampilan klinis komprehensif.",
@@ -21841,31 +21864,11 @@ window.PTN_KEKETATAN_DATA = [
           "Oral Biology Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UMY-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 50,
-      "peminat": 1980,
-      "riwayat_peminat": {
-        "2024": 1980,
-        "2023": 1870,
-        "2022": 1770
-      },
-      "keketatan_persen": 2.53,
-      "rasio_persaingan": "1 : 40",
-      "rasio_angka": 40,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "unpar-arsitektur",
+    "kode_ilustratif": "ILU-UNPAR-001",
     "nama_prodi": "Arsitektur",
     "nama_prodi_en": "Architecture",
     "jenjang": "S1",
@@ -21884,6 +21887,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpar.ac.id",
     "ptn_spmb_url": "https://pmb.unpar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 3280,
+      "riwayat_peminat": {
+        "2024": 3280,
+        "2023": 3100,
+        "2022": 2940
+      },
+      "keketatan_persen": 2.74,
+      "rasio_persaingan": "1 : 36",
+      "rasio_angka": 36,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
@@ -21919,31 +21942,11 @@ window.PTN_KEKETATAN_DATA = [
           "Interior Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAR-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 3280,
-      "riwayat_peminat": {
-        "2024": 3280,
-        "2023": 3100,
-        "2022": 2940
-      },
-      "keketatan_persen": 2.74,
-      "rasio_persaingan": "1 : 36",
-      "rasio_angka": 36,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "trisakti-teknik-perminyakan",
+    "kode_ilustratif": "ILU-TRISAKTI-002",
     "nama_prodi": "Teknik Perminyakan",
     "nama_prodi_en": "Teknik Perminyakan",
     "jenjang": "S1",
@@ -21962,10 +21965,30 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://trisakti.ac.id",
     "ptn_spmb_url": "https://spmb.trisakti.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 80,
+      "peminat": 2890,
+      "riwayat_peminat": {
+        "2024": 2890,
+        "2023": 2730,
+        "2022": 2590
+      },
+      "keketatan_persen": 2.77,
+      "rasio_persaingan": "1 : 36",
+      "rasio_angka": 36,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
-        "id": "Program studi Teknik Perminyakan di Universitas Trisakti dengan kurikulum berstandar nasional dan keunggulan riset unggul.",
-        "en": "The Teknik Perminyakan program at Trisakti University featuring accredited curricula and leading academic research."
+        "id": "Program studi Teknik Perminyakan di Universitas Trisakti yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Teknik Perminyakan program at Trisakti University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
@@ -21995,31 +22018,11 @@ window.PTN_KEKETATAN_DATA = [
           "Entrepreneur"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TRISAKTI-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 80,
-      "peminat": 2890,
-      "riwayat_peminat": {
-        "2024": 2890,
-        "2023": 2730,
-        "2022": 2590
-      },
-      "keketatan_persen": 2.77,
-      "rasio_persaingan": "1 : 36",
-      "rasio_angka": 36,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "usd-farmasi",
+    "kode_ilustratif": "ILU-USD-001",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -22038,6 +22041,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usd.ac.id",
     "ptn_spmb_url": "https://pmb.usd.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 80,
+      "peminat": 2890,
+      "riwayat_peminat": {
+        "2024": 2890,
+        "2023": 2730,
+        "2022": 2580
+      },
+      "keketatan_persen": 2.77,
+      "rasio_persaingan": "1 : 36",
+      "rasio_angka": 36,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -22073,31 +22096,11 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USD-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 80,
-      "peminat": 2890,
-      "riwayat_peminat": {
-        "2024": 2890,
-        "2023": 2730,
-        "2022": 2580
-      },
-      "keketatan_persen": 2.77,
-      "rasio_persaingan": "1 : 36",
-      "rasio_angka": 36,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "umn-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-UMN-001",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -22116,6 +22119,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://umn.ac.id",
     "ptn_spmb_url": "https://pmb.umn.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 4980,
+      "riwayat_peminat": {
+        "2024": 4980,
+        "2023": 4700,
+        "2022": 4460
+      },
+      "keketatan_persen": 2.81,
+      "rasio_persaingan": "1 : 36",
+      "rasio_angka": 36,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -22151,31 +22174,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UMN-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 140,
-      "peminat": 4980,
-      "riwayat_peminat": {
-        "2024": 4980,
-        "2023": 4700,
-        "2022": 4460
-      },
-      "keketatan_persen": 2.81,
-      "rasio_persaingan": "1 : 36",
-      "rasio_angka": 36,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "trisakti-kedokteran-gigi",
+    "kode_ilustratif": "ILU-TRISAKTI-003",
     "nama_prodi": "Kedokteran Gigi",
     "nama_prodi_en": "Dentistry",
     "jenjang": "S1",
@@ -22194,6 +22197,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://trisakti.ac.id",
     "ptn_spmb_url": "https://spmb.trisakti.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 70,
+      "peminat": 2480,
+      "riwayat_peminat": {
+        "2024": 2480,
+        "2023": 2340,
+        "2022": 2220
+      },
+      "keketatan_persen": 2.82,
+      "rasio_persaingan": "1 : 35",
+      "rasio_angka": 35,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pendidikan medis khusus kesehatan gigi, mulut, rahang, dan maksilofasial dengan pelatihan keterampilan klinis komprehensif.",
@@ -22227,31 +22250,11 @@ window.PTN_KEKETATAN_DATA = [
           "Oral Biology Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TRISAKTI-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 70,
-      "peminat": 2480,
-      "riwayat_peminat": {
-        "2024": 2480,
-        "2023": 2340,
-        "2022": 2220
-      },
-      "keketatan_persen": 2.82,
-      "rasio_persaingan": "1 : 35",
-      "rasio_angka": 35,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "usd-psikologi",
+    "kode_ilustratif": "ILU-USD-002",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
@@ -22270,43 +22273,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usd.ac.id",
     "ptn_spmb_url": "https://pmb.usd.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
-        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
-      },
-      "fokus": {
-        "id": [
-          "Psikologi Klinis & Konseling",
-          "Psikologi Industri & Organisasi (PIO)",
-          "Psikometri & Asesmen",
-          "Psikologi Perkembangan"
-        ],
-        "en": [
-          "Clinical & Counseling Psychology",
-          "Industrial & Organizational Psychology",
-          "Psychometrics & Assessment",
-          "Developmental Psychology"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Human Resource Specialist (HRD)",
-          "Asesor Psikologi",
-          "Konselor Pendidikan & Karir",
-          "Talent Acquisition Lead",
-          "Peneliti Perilaku"
-        ],
-        "en": [
-          "HR Specialist",
-          "Psychological Assessor",
-          "Career & Education Counselor",
-          "Talent Acquisition Lead",
-          "Behavioral Researcher"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-USD-002",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 90,
@@ -22326,10 +22292,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
+        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
+      },
+      "fokus": {
+        "id": [
+          "Psikologi Klinis & Konseling",
+          "Psikologi Industri & Organisasi (PIO)",
+          "Psikometri & Asesmen",
+          "Psikologi Perkembangan"
+        ],
+        "en": [
+          "Clinical & Counseling Psychology",
+          "Industrial & Organizational Psychology",
+          "Psychometrics & Assessment",
+          "Developmental Psychology"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Human Resource Specialist (HRD)",
+          "Asesor Psikologi",
+          "Konselor Pendidikan & Karir",
+          "Talent Acquisition Lead",
+          "Peneliti Perilaku"
+        ],
+        "en": [
+          "HR Specialist",
+          "Psychological Assessor",
+          "Career & Education Counselor",
+          "Talent Acquisition Lead",
+          "Behavioral Researcher"
+        ]
+      }
+    }
   },
   {
     "id": "presuniv-teknik-informatika",
+    "kode_ilustratif": "ILU-PRESUNIV-001",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -22348,43 +22351,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://president.ac.id",
     "ptn_spmb_url": "https://admission.president.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
-        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
-      },
-      "fokus": {
-        "id": [
-          "Algoritma & Struktur Data",
-          "Rekayasa Perangkat Lunak",
-          "Machine Learning & AI",
-          "Keamanan Siber & Jaringan"
-        ],
-        "en": [
-          "Algorithms & Data Structures",
-          "Software Engineering",
-          "Machine Learning & AI",
-          "Cybersecurity & Networks"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ],
-        "en": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PRESUNIV-001",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -22404,28 +22370,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "umn-teknik-informatika",
-    "nama_prodi": "Teknik Informatika",
-    "nama_prodi_en": "Informatics / Computer Science",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "UMN",
-    "ptn_nama": "Universitas Multimedia Nusantara",
-    "ptn_nama_en": "Multimedia Nusantara University",
-    "ptn_singkatan": "UMN",
-    "ptn_kota": "Tangerang",
-    "ptn_provinsi": "Banten",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0284C7",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://umn.ac.id",
-    "ptn_spmb_url": "https://pmb.umn.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -22461,8 +22406,29 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "umn-teknik-informatika",
     "kode_ilustratif": "ILU-UMN-002",
+    "nama_prodi": "Teknik Informatika",
+    "nama_prodi_en": "Informatics / Computer Science",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UMN",
+    "ptn_nama": "Universitas Multimedia Nusantara",
+    "ptn_nama_en": "Multimedia Nusantara University",
+    "ptn_singkatan": "UMN",
+    "ptn_kota": "Tangerang",
+    "ptn_provinsi": "Banten",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umn.ac.id",
+    "ptn_spmb_url": "https://pmb.umn.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 120,
@@ -22482,10 +22448,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
+        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
+      },
+      "fokus": {
+        "id": [
+          "Algoritma & Struktur Data",
+          "Rekayasa Perangkat Lunak",
+          "Machine Learning & AI",
+          "Keamanan Siber & Jaringan"
+        ],
+        "en": [
+          "Algorithms & Data Structures",
+          "Software Engineering",
+          "Machine Learning & AI",
+          "Cybersecurity & Networks"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ],
+        "en": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ]
+      }
+    }
   },
   {
     "id": "petra-arsitektur",
+    "kode_ilustratif": "ILU-PETRA-001",
     "nama_prodi": "Arsitektur",
     "nama_prodi_en": "Architecture",
     "jenjang": "S1",
@@ -22504,43 +22507,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://petra.ac.id",
     "ptn_spmb_url": "https://admission.petra.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
-        "en": "Spatial design, building aesthetics, environmental sustainability, materials technology, and urban landscape integration."
-      },
-      "fokus": {
-        "id": [
-          "Studio Perancangan Arsitektur",
-          "Teknologi Bangunan & Struktur",
-          "Arsitektur Berkelanjutan (Green Building)",
-          "Perencanaan Kawasan Perkotaan"
-        ],
-        "en": [
-          "Architectural Design Studio",
-          "Building & Structural Tech",
-          "Sustainable / Green Building",
-          "Urban Planning & Design"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Arsitek Perancang",
-          "Urban Designer",
-          "BIM Specialist",
-          "Konsultan Bangunan Hijau",
-          "Interior Architect"
-        ],
-        "en": [
-          "Design Architect",
-          "Urban Designer",
-          "BIM Specialist",
-          "Green Building Consultant",
-          "Interior Architect"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PETRA-001",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 90,
@@ -22560,1272 +22526,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "untar-psikologi",
-    "nama_prodi": "Psikologi",
-    "nama_prodi_en": "Psychology",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNTAR",
-    "ptn_nama": "Universitas Tarumanagara",
-    "ptn_nama_en": "Tarumanagara University",
-    "ptn_singkatan": "UNTAR",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#B91C1C",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://untar.ac.id",
-    "ptn_spmb_url": "https://admisi.untar.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
-        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
-      },
-      "fokus": {
-        "id": [
-          "Psikologi Klinis & Konseling",
-          "Psikologi Industri & Organisasi (PIO)",
-          "Psikometri & Asesmen",
-          "Psikologi Perkembangan"
-        ],
-        "en": [
-          "Clinical & Counseling Psychology",
-          "Industrial & Organizational Psychology",
-          "Psychometrics & Assessment",
-          "Developmental Psychology"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Human Resource Specialist (HRD)",
-          "Asesor Psikologi",
-          "Konselor Pendidikan & Karir",
-          "Talent Acquisition Lead",
-          "Peneliti Perilaku"
-        ],
-        "en": [
-          "HR Specialist",
-          "Psychological Assessor",
-          "Career & Education Counselor",
-          "Talent Acquisition Lead",
-          "Behavioral Researcher"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UNTAR-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 120,
-      "peminat": 3920,
-      "riwayat_peminat": {
-        "2024": 3920,
-        "2023": 3700,
-        "2022": 3510
-      },
-      "keketatan_persen": 3.06,
-      "rasio_persaingan": "1 : 33",
-      "rasio_angka": 33,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "atmajaya-psikologi",
-    "nama_prodi": "Psikologi",
-    "nama_prodi_en": "Psychology",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "ATMAJAYA",
-    "ptn_nama": "Unika Atma Jaya",
-    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
-    "ptn_singkatan": "ATMAJAYA",
-    "ptn_kota": "Jakarta Selatan",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E3A8A",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://atmajaya.ac.id",
-    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
-        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
-      },
-      "fokus": {
-        "id": [
-          "Psikologi Klinis & Konseling",
-          "Psikologi Industri & Organisasi (PIO)",
-          "Psikometri & Asesmen",
-          "Psikologi Perkembangan"
-        ],
-        "en": [
-          "Clinical & Counseling Psychology",
-          "Industrial & Organizational Psychology",
-          "Psychometrics & Assessment",
-          "Developmental Psychology"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Human Resource Specialist (HRD)",
-          "Asesor Psikologi",
-          "Konselor Pendidikan & Karir",
-          "Talent Acquisition Lead",
-          "Peneliti Perilaku"
-        ],
-        "en": [
-          "HR Specialist",
-          "Psychological Assessor",
-          "Career & Education Counselor",
-          "Talent Acquisition Lead",
-          "Behavioral Researcher"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-ATMAJAYA-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 120,
-      "peminat": 3890,
-      "riwayat_peminat": {
-        "2024": 3890,
-        "2023": 3670,
-        "2022": 3480
-      },
-      "keketatan_persen": 3.08,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "presuniv-hubungan-internasional",
-    "nama_prodi": "Hubungan Internasional",
-    "nama_prodi_en": "International Relations",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "PRESUNIV",
-    "ptn_nama": "President University",
-    "ptn_nama_en": "President University",
-    "ptn_singkatan": "PRESUNIV",
-    "ptn_kota": "Cikarang",
-    "ptn_provinsi": "Jawa Barat",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#991B1B",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://president.ac.id",
-    "ptn_spmb_url": "https://admission.president.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
-        "en": "Study of global diplomacy, multilateral negotiations, regional security, international political economy, and conflict resolution."
-      },
-      "fokus": {
-        "id": [
-          "Diplomasi & Negosiasi",
-          "Ekonomi Politik Global",
-          "Keamanan Internasional",
-          "Hukum & Organisasi Multilateral"
-        ],
-        "en": [
-          "Diplomacy & Negotiation",
-          "Global Political Economy",
-          "International Security",
-          "International Organizations & Law"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Diplomat Kementerian Luar Negeri",
-          "Petugas Lembaga Internasional (UN/ASEAN)",
-          "Risk & Intelligence Analyst",
-          "Jurnalis Luar Negeri"
-        ],
-        "en": [
-          "Foreign Service Diplomat",
-          "UN/ASEAN International Officer",
-          "Risk & Geopolitical Analyst",
-          "Foreign Correspondent"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PRESUNIV-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 2890,
-      "riwayat_peminat": {
-        "2024": 2890,
-        "2023": 2730,
-        "2022": 2590
-      },
-      "keketatan_persen": 3.11,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "usd-teknik-informatika",
-    "nama_prodi": "Teknik Informatika",
-    "nama_prodi_en": "Informatics / Computer Science",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "USD",
-    "ptn_nama": "Universitas Sanata Dharma",
-    "ptn_nama_en": "Sanata Dharma University",
-    "ptn_singkatan": "USD",
-    "ptn_kota": "Sleman / Yogyakarta",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#047857",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://usd.ac.id",
-    "ptn_spmb_url": "https://pmb.usd.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
-        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
-      },
-      "fokus": {
-        "id": [
-          "Algoritma & Struktur Data",
-          "Rekayasa Perangkat Lunak",
-          "Machine Learning & AI",
-          "Keamanan Siber & Jaringan"
-        ],
-        "en": [
-          "Algorithms & Data Structures",
-          "Software Engineering",
-          "Machine Learning & AI",
-          "Cybersecurity & Networks"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ],
-        "en": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-USD-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 70,
-      "peminat": 2240,
-      "riwayat_peminat": {
-        "2024": 2240,
-        "2023": 2110,
-        "2022": 2000
-      },
-      "keketatan_persen": 3.12,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.2
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "umn-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UMN",
-    "ptn_nama": "Universitas Multimedia Nusantara",
-    "ptn_nama_en": "Multimedia Nusantara University",
-    "ptn_singkatan": "UMN",
-    "ptn_kota": "Tangerang",
-    "ptn_provinsi": "Banten",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0284C7",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://umn.ac.id",
-    "ptn_spmb_url": "https://pmb.umn.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
-        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
-      },
-      "fokus": {
-        "id": [
-          "Manajemen Keuangan Korporasi",
-          "Manajemen Pemasaran Strategis",
-          "Manajemen SDM & Kepemimpinan",
-          "Manajemen Operasional"
-        ],
-        "en": [
-          "Corporate Financial Management",
-          "Strategic Marketing",
-          "HR Management & Leadership",
-          "Operational Management"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ],
-        "en": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UMN-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 100,
-      "peminat": 3180,
-      "riwayat_peminat": {
-        "2024": 3180,
-        "2023": 3000,
-        "2022": 2850
-      },
-      "keketatan_persen": 3.14,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "mercu-desain-komunikasi-visual",
-    "nama_prodi": "Desain Komunikasi Visual",
-    "nama_prodi_en": "Visual Communication Design (DKV)",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "MERCU",
-    "ptn_nama": "Universitas Mercu Buana",
-    "ptn_nama_en": "Mercu Buana University",
-    "ptn_singkatan": "MERCU",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0369A1",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://mercubuana.ac.id",
-    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
-        "en": "Creation of visual communication, brand identity, typography, illustration, UI/UX interaction design, and motion graphics."
-      },
-      "fokus": {
-        "id": [
-          "Branding & Identitas Visual",
-          "Desain UI/UX & Interaksi",
-          "Tipografi & Ilustrasi Digital",
-          "Animasi & Motion Graphics"
-        ],
-        "en": [
-          "Branding & Visual Identity",
-          "UI/UX & Interaction Design",
-          "Typography & Digital Illustration",
-          "Animation & Motion Graphics"
-        ]
-      },
-      "karir": {
-        "id": [
-          "UI/UX Designer",
-          "Creative Director",
-          "Brand Identity Specialist",
-          "Motion Designer",
-          "Ilustrator Profesional"
-        ],
-        "en": [
-          "UI/UX Designer",
-          "Creative Director",
-          "Brand Identity Specialist",
-          "Motion Designer",
-          "Professional Illustrator"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-MERCU-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 100,
-      "peminat": 3180,
-      "riwayat_peminat": {
-        "2024": 3180,
-        "2023": 3000,
-        "2022": 2850
-      },
-      "keketatan_persen": 3.14,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "unpar-hubungan-internasional",
-    "nama_prodi": "Hubungan Internasional",
-    "nama_prodi_en": "International Relations",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNPAR",
-    "ptn_nama": "Universitas Katolik Parahyangan",
-    "ptn_nama_en": "Parahyangan Catholic University",
-    "ptn_singkatan": "UNPAR",
-    "ptn_kota": "Bandung",
-    "ptn_provinsi": "Jawa Barat",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0369A1",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unpar.ac.id",
-    "ptn_spmb_url": "https://pmb.unpar.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
-        "en": "Study of global diplomacy, multilateral negotiations, regional security, international political economy, and conflict resolution."
-      },
-      "fokus": {
-        "id": [
-          "Diplomasi & Negosiasi",
-          "Ekonomi Politik Global",
-          "Keamanan Internasional",
-          "Hukum & Organisasi Multilateral"
-        ],
-        "en": [
-          "Diplomacy & Negotiation",
-          "Global Political Economy",
-          "International Security",
-          "International Organizations & Law"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Diplomat Kementerian Luar Negeri",
-          "Petugas Lembaga Internasional (UN/ASEAN)",
-          "Risk & Intelligence Analyst",
-          "Jurnalis Luar Negeri"
-        ],
-        "en": [
-          "Foreign Service Diplomat",
-          "UN/ASEAN International Officer",
-          "Risk & Geopolitical Analyst",
-          "Foreign Correspondent"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UNPAR-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 110,
-      "peminat": 3490,
-      "riwayat_peminat": {
-        "2024": 3490,
-        "2023": 3300,
-        "2022": 3130
-      },
-      "keketatan_persen": 3.15,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "umn-ilmu-komunikasi",
-    "nama_prodi": "Ilmu Komunikasi",
-    "nama_prodi_en": "Communication Studies",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UMN",
-    "ptn_nama": "Universitas Multimedia Nusantara",
-    "ptn_nama_en": "Multimedia Nusantara University",
-    "ptn_singkatan": "UMN",
-    "ptn_kota": "Tangerang",
-    "ptn_provinsi": "Banten",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0284C7",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://umn.ac.id",
-    "ptn_spmb_url": "https://pmb.umn.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
-        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
-      },
-      "fokus": {
-        "id": [
-          "Hubungan Masyarakat (PR)",
-          "Jurnalistik Multimedia",
-          "Komunikasi Pemasaran Terpadu",
-          "Produksi Media Digital"
-        ],
-        "en": [
-          "Public Relations (PR)",
-          "Multimedia Journalism",
-          "Integrated Marketing Comm",
-          "Digital Media Production"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Jurnalis Investigasi"
-        ],
-        "en": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Investigative Journalist"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UMN-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 130,
-      "peminat": 4120,
-      "riwayat_peminat": {
-        "2024": 4120,
-        "2023": 3890,
-        "2022": 3690
-      },
-      "keketatan_persen": 3.16,
-      "rasio_persaingan": "1 : 32",
-      "rasio_angka": 32,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "mercu-ilmu-komunikasi",
-    "nama_prodi": "Ilmu Komunikasi",
-    "nama_prodi_en": "Communication Studies",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "MERCU",
-    "ptn_nama": "Universitas Mercu Buana",
-    "ptn_nama_en": "Mercu Buana University",
-    "ptn_singkatan": "MERCU",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0369A1",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://mercubuana.ac.id",
-    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
-        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
-      },
-      "fokus": {
-        "id": [
-          "Hubungan Masyarakat (PR)",
-          "Jurnalistik Multimedia",
-          "Komunikasi Pemasaran Terpadu",
-          "Produksi Media Digital"
-        ],
-        "en": [
-          "Public Relations (PR)",
-          "Multimedia Journalism",
-          "Integrated Marketing Comm",
-          "Digital Media Production"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Jurnalis Investigasi"
-        ],
-        "en": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Investigative Journalist"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-MERCU-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 140,
-      "peminat": 4350,
-      "riwayat_peminat": {
-        "2024": 4350,
-        "2023": 4110,
-        "2022": 3900
-      },
-      "keketatan_persen": 3.22,
-      "rasio_persaingan": "1 : 31",
-      "rasio_angka": 31,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "petra-desain-komunikasi-visual",
-    "nama_prodi": "Desain Komunikasi Visual",
-    "nama_prodi_en": "Visual Communication Design (DKV)",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "PETRA",
-    "ptn_nama": "Universitas Kristen Petra",
-    "ptn_nama_en": "Petra Christian University",
-    "ptn_singkatan": "PETRA",
-    "ptn_kota": "Surabaya",
-    "ptn_provinsi": "Jawa Timur",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E40AF",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://petra.ac.id",
-    "ptn_spmb_url": "https://admission.petra.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
-        "en": "Creation of visual communication, brand identity, typography, illustration, UI/UX interaction design, and motion graphics."
-      },
-      "fokus": {
-        "id": [
-          "Branding & Identitas Visual",
-          "Desain UI/UX & Interaksi",
-          "Tipografi & Ilustrasi Digital",
-          "Animasi & Motion Graphics"
-        ],
-        "en": [
-          "Branding & Visual Identity",
-          "UI/UX & Interaction Design",
-          "Typography & Digital Illustration",
-          "Animation & Motion Graphics"
-        ]
-      },
-      "karir": {
-        "id": [
-          "UI/UX Designer",
-          "Creative Director",
-          "Brand Identity Specialist",
-          "Motion Designer",
-          "Ilustrator Profesional"
-        ],
-        "en": [
-          "UI/UX Designer",
-          "Creative Director",
-          "Brand Identity Specialist",
-          "Motion Designer",
-          "Professional Illustrator"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PETRA-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 110,
-      "peminat": 3340,
-      "riwayat_peminat": {
-        "2024": 3340,
-        "2023": 3150,
-        "2022": 2990
-      },
-      "keketatan_persen": 3.29,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "uph-ilmu-hukum",
-    "nama_prodi": "Ilmu Hukum",
-    "nama_prodi_en": "Law / Legal Studies",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UPH",
-    "ptn_nama": "Universitas Pelita Harapan",
-    "ptn_nama_en": "Pelita Harapan University",
-    "ptn_singkatan": "UPH",
-    "ptn_kota": "Tangerang",
-    "ptn_provinsi": "Banten",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1D4ED8",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://uph.edu",
-    "ptn_spmb_url": "https://admission.uph.edu",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
-        "en": "Mastery of national and international legal systems, litigation, corporate contracts, civil, criminal, and constitutional law."
-      },
-      "fokus": {
-        "id": [
-          "Hukum Bisnis & Korporasi",
-          "Hukum Pidana & Acara Pidana",
-          "Hukum Perdata & Kontrak",
-          "Hukum Tata Negara & HAM"
-        ],
-        "en": [
-          "Business & Corporate Law",
-          "Criminal Law & Procedure",
-          "Civil & Contract Law",
-          "Constitutional Law & Human Rights"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Corporate Legal Counsel",
-          "Advokat / Pengacara",
-          "Hakim & Jaksa",
-          "Diplomat Hukum",
-          "Konsultan Kebijakan Publik"
-        ],
-        "en": [
-          "Corporate Legal Counsel",
-          "Advocate / Lawyer",
-          "Judge & Public Prosecutor",
-          "Legal Diplomat",
-          "Public Policy Consultant"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UPH-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 140,
-      "peminat": 4180,
-      "riwayat_peminat": {
-        "2024": 4180,
-        "2023": 3950,
-        "2022": 3750
-      },
-      "keketatan_persen": 3.35,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "ums-psikologi",
-    "nama_prodi": "Psikologi",
-    "nama_prodi_en": "Psychology",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UMS",
-    "ptn_nama": "Universitas Muhammadiyah Surakarta",
-    "ptn_nama_en": "Muhammadiyah University of Surakarta",
-    "ptn_singkatan": "UMS",
-    "ptn_kota": "Surakarta",
-    "ptn_provinsi": "Jawa Tengah",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#2563EB",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://ums.ac.id",
-    "ptn_spmb_url": "https://pmb.ums.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
-        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
-      },
-      "fokus": {
-        "id": [
-          "Psikologi Klinis & Konseling",
-          "Psikologi Industri & Organisasi (PIO)",
-          "Psikometri & Asesmen",
-          "Psikologi Perkembangan"
-        ],
-        "en": [
-          "Clinical & Counseling Psychology",
-          "Industrial & Organizational Psychology",
-          "Psychometrics & Assessment",
-          "Developmental Psychology"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Human Resource Specialist (HRD)",
-          "Asesor Psikologi",
-          "Konselor Pendidikan & Karir",
-          "Talent Acquisition Lead",
-          "Peneliti Perilaku"
-        ],
-        "en": [
-          "HR Specialist",
-          "Psychological Assessor",
-          "Career & Education Counselor",
-          "Talent Acquisition Lead",
-          "Behavioral Researcher"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UMS-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 110,
-      "peminat": 3280,
-      "riwayat_peminat": {
-        "2024": 3280,
-        "2023": 3090,
-        "2022": 2940
-      },
-      "keketatan_persen": 3.35,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.1
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "usd-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "USD",
-    "ptn_nama": "Universitas Sanata Dharma",
-    "ptn_nama_en": "Sanata Dharma University",
-    "ptn_singkatan": "USD",
-    "ptn_kota": "Sleman / Yogyakarta",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#047857",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://usd.ac.id",
-    "ptn_spmb_url": "https://pmb.usd.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
-        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
-      },
-      "fokus": {
-        "id": [
-          "Manajemen Keuangan Korporasi",
-          "Manajemen Pemasaran Strategis",
-          "Manajemen SDM & Kepemimpinan",
-          "Manajemen Operasional"
-        ],
-        "en": [
-          "Corporate Financial Management",
-          "Strategic Marketing",
-          "HR Management & Leadership",
-          "Operational Management"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ],
-        "en": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-USD-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 110,
-      "peminat": 3280,
-      "riwayat_peminat": {
-        "2024": 3280,
-        "2023": 3090,
-        "2022": 2940
-      },
-      "keketatan_persen": 3.35,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.1
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "mercu-teknik-informatika",
-    "nama_prodi": "Teknik Informatika",
-    "nama_prodi_en": "Informatics / Computer Science",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "MERCU",
-    "ptn_nama": "Universitas Mercu Buana",
-    "ptn_nama_en": "Mercu Buana University",
-    "ptn_singkatan": "MERCU",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0369A1",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://mercubuana.ac.id",
-    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
-        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
-      },
-      "fokus": {
-        "id": [
-          "Algoritma & Struktur Data",
-          "Rekayasa Perangkat Lunak",
-          "Machine Learning & AI",
-          "Keamanan Siber & Jaringan"
-        ],
-        "en": [
-          "Algorithms & Data Structures",
-          "Software Engineering",
-          "Machine Learning & AI",
-          "Cybersecurity & Networks"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ],
-        "en": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-MERCU-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 110,
-      "peminat": 3280,
-      "riwayat_peminat": {
-        "2024": 3280,
-        "2023": 3090,
-        "2022": 2940
-      },
-      "keketatan_persen": 3.35,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.1
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "ums-farmasi",
-    "nama_prodi": "Farmasi",
-    "nama_prodi_en": "Pharmacy",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "UMS",
-    "ptn_nama": "Universitas Muhammadiyah Surakarta",
-    "ptn_nama_en": "Muhammadiyah University of Surakarta",
-    "ptn_singkatan": "UMS",
-    "ptn_kota": "Surakarta",
-    "ptn_provinsi": "Jawa Tengah",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#2563EB",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://ums.ac.id",
-    "ptn_spmb_url": "https://pmb.ums.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
-        "en": "The science of drug formulation, synthesis, efficacy evaluation, quality control, and clinical-community pharmacy services."
-      },
-      "fokus": {
-        "id": [
-          "Kimia Farmasi & Medisinal",
-          "Farmakologi & Toksikologi",
-          "Teknologi Formulasi Sediaan",
-          "Farmasi Klinis"
-        ],
-        "en": [
-          "Pharmaceutical & Medicinal Chemistry",
-          "Pharmacology & Toxicology",
-          "Dosage Form Formulation",
-          "Clinical Pharmacy"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Apoteker Klinis",
-          "Formulator Obat Industri",
-          "Regulatory Affairs Specialist",
-          "Peneliti Farmasi",
-          "Quality Assurance Analyst"
-        ],
-        "en": [
-          "Clinical Pharmacist",
-          "Industrial Drug Formulator",
-          "Regulatory Affairs Specialist",
-          "Pharmaceutical Researcher",
-          "QA Analyst"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UMS-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 2680,
-      "riwayat_peminat": {
-        "2024": 2680,
-        "2023": 2530,
-        "2022": 2400
-      },
-      "keketatan_persen": 3.36,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "petra-teknik-informatika",
-    "nama_prodi": "Teknik Informatika",
-    "nama_prodi_en": "Informatics / Computer Science",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "PETRA",
-    "ptn_nama": "Universitas Kristen Petra",
-    "ptn_nama_en": "Petra Christian University",
-    "ptn_singkatan": "PETRA",
-    "ptn_kota": "Surabaya",
-    "ptn_provinsi": "Jawa Timur",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E40AF",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://petra.ac.id",
-    "ptn_spmb_url": "https://admission.petra.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
-        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
-      },
-      "fokus": {
-        "id": [
-          "Algoritma & Struktur Data",
-          "Rekayasa Perangkat Lunak",
-          "Machine Learning & AI",
-          "Keamanan Siber & Jaringan"
-        ],
-        "en": [
-          "Algorithms & Data Structures",
-          "Software Engineering",
-          "Machine Learning & AI",
-          "Cybersecurity & Networks"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ],
-        "en": [
-          "Software Engineer",
-          "AI/ML Engineer",
-          "Data Scientist",
-          "Solutions Architect",
-          "Cybersecurity Analyst"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PETRA-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 100,
-      "peminat": 2950,
-      "riwayat_peminat": {
-        "2024": 2950,
-        "2023": 2780,
-        "2022": 2640
-      },
-      "keketatan_persen": 3.39,
-      "rasio_persaingan": "1 : 30",
-      "rasio_angka": 30,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.1
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "untar-arsitektur",
-    "nama_prodi": "Arsitektur",
-    "nama_prodi_en": "Architecture",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "UNTAR",
-    "ptn_nama": "Universitas Tarumanagara",
-    "ptn_nama_en": "Tarumanagara University",
-    "ptn_singkatan": "UNTAR",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#B91C1C",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://untar.ac.id",
-    "ptn_spmb_url": "https://admisi.untar.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
@@ -23861,127 +22562,49 @@ window.PTN_KEKETATAN_DATA = [
           "Interior Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAR-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 80,
-      "peminat": 2340,
-      "riwayat_peminat": {
-        "2024": 2340,
-        "2023": 2210,
-        "2022": 2090
-      },
-      "keketatan_persen": 3.42,
-      "rasio_persaingan": "1 : 29",
-      "rasio_angka": 29,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
-    "id": "presuniv-ilmu-komunikasi",
-    "nama_prodi": "Ilmu Komunikasi",
-    "nama_prodi_en": "Communication Studies",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "PRESUNIV",
-    "ptn_nama": "President University",
-    "ptn_nama_en": "President University",
-    "ptn_singkatan": "PRESUNIV",
-    "ptn_kota": "Cikarang",
-    "ptn_provinsi": "Jawa Barat",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#991B1B",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://president.ac.id",
-    "ptn_spmb_url": "https://admission.president.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
-        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
-      },
-      "fokus": {
-        "id": [
-          "Hubungan Masyarakat (PR)",
-          "Jurnalistik Multimedia",
-          "Komunikasi Pemasaran Terpadu",
-          "Produksi Media Digital"
-        ],
-        "en": [
-          "Public Relations (PR)",
-          "Multimedia Journalism",
-          "Integrated Marketing Comm",
-          "Digital Media Production"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Jurnalis Investigasi"
-        ],
-        "en": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Investigative Journalist"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PRESUNIV-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 80,
-      "peminat": 2340,
-      "riwayat_peminat": {
-        "2024": 2340,
-        "2023": 2210,
-        "2022": 2090
-      },
-      "keketatan_persen": 3.42,
-      "rasio_persaingan": "1 : 29",
-      "rasio_angka": 29,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "uii-psikologi",
+    "id": "untar-psikologi",
+    "kode_ilustratif": "ILU-UNTAR-002",
     "nama_prodi": "Psikologi",
     "nama_prodi_en": "Psychology",
     "jenjang": "S1",
     "rumpun": "Soshum",
-    "ptn_id": "UII",
-    "ptn_nama": "Universitas Islam Indonesia",
-    "ptn_nama_en": "Universitas Islam Indonesia",
-    "ptn_singkatan": "UII",
-    "ptn_kota": "Sleman",
-    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_id": "UNTAR",
+    "ptn_nama": "Universitas Tarumanagara",
+    "ptn_nama_en": "Tarumanagara University",
+    "ptn_singkatan": "UNTAR",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
     "ptn_wilayah": "Jawa",
     "ptn_tipe": "PTS",
-    "ptn_warna": "#1D4ED8",
+    "ptn_warna": "#B91C1C",
     "ptn_klaster": "PTS (ilustratif)",
     "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://uii.ac.id",
-    "ptn_spmb_url": "https://pmb.uii.ac.id",
+    "ptn_website": "https://untar.ac.id",
+    "ptn_spmb_url": "https://admisi.untar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 120,
+      "peminat": 3920,
+      "riwayat_peminat": {
+        "2024": 3920,
+        "2023": 3700,
+        "2022": 3510
+      },
+      "keketatan_persen": 3.06,
+      "rasio_persaingan": "1 : 33",
+      "rasio_angka": 33,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
@@ -24017,20 +22640,119 @@ window.PTN_KEKETATAN_DATA = [
           "Behavioral Researcher"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UII-002",
+    }
+  },
+  {
+    "id": "atmajaya-psikologi",
+    "kode_ilustratif": "ILU-ATMAJAYA-002",
+    "nama_prodi": "Psikologi",
+    "nama_prodi_en": "Psychology",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "ATMAJAYA",
+    "ptn_nama": "Unika Atma Jaya",
+    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
+    "ptn_singkatan": "ATMAJAYA",
+    "ptn_kota": "Jakarta Selatan",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E3A8A",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://atmajaya.ac.id",
+    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
-      "daya_tampung": 110,
-      "peminat": 3210,
+      "daya_tampung": 120,
+      "peminat": 3890,
       "riwayat_peminat": {
-        "2024": 3210,
-        "2023": 3030,
-        "2022": 2870
+        "2024": 3890,
+        "2023": 3670,
+        "2022": 3480
       },
-      "keketatan_persen": 3.43,
-      "rasio_persaingan": "1 : 29",
-      "rasio_angka": 29,
+      "keketatan_persen": 3.08,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
+        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
+      },
+      "fokus": {
+        "id": [
+          "Psikologi Klinis & Konseling",
+          "Psikologi Industri & Organisasi (PIO)",
+          "Psikometri & Asesmen",
+          "Psikologi Perkembangan"
+        ],
+        "en": [
+          "Clinical & Counseling Psychology",
+          "Industrial & Organizational Psychology",
+          "Psychometrics & Assessment",
+          "Developmental Psychology"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Human Resource Specialist (HRD)",
+          "Asesor Psikologi",
+          "Konselor Pendidikan & Karir",
+          "Talent Acquisition Lead",
+          "Peneliti Perilaku"
+        ],
+        "en": [
+          "HR Specialist",
+          "Psychological Assessor",
+          "Career & Education Counselor",
+          "Talent Acquisition Lead",
+          "Behavioral Researcher"
+        ]
+      }
+    }
+  },
+  {
+    "id": "presuniv-hubungan-internasional",
+    "kode_ilustratif": "ILU-PRESUNIV-002",
+    "nama_prodi": "Hubungan Internasional",
+    "nama_prodi_en": "International Relations",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "PRESUNIV",
+    "ptn_nama": "President University",
+    "ptn_nama_en": "President University",
+    "ptn_singkatan": "PRESUNIV",
+    "ptn_kota": "Cikarang",
+    "ptn_provinsi": "Jawa Barat",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#991B1B",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://president.ac.id",
+    "ptn_spmb_url": "https://admission.president.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 2890,
+      "riwayat_peminat": {
+        "2024": 2890,
+        "2023": 2730,
+        "2022": 2590
+      },
+      "keketatan_persen": 3.11,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
       "kategori": "Ketat",
       "kategori_en": "Competitive",
       "badge_class": "badge-ketat",
@@ -24038,28 +22760,83 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
+        "en": "Study of global diplomacy, multilateral negotiations, regional security, international political economy, and conflict resolution."
+      },
+      "fokus": {
+        "id": [
+          "Diplomasi & Negosiasi",
+          "Ekonomi Politik Global",
+          "Keamanan Internasional",
+          "Hukum & Organisasi Multilateral"
+        ],
+        "en": [
+          "Diplomacy & Negotiation",
+          "Global Political Economy",
+          "International Security",
+          "International Organizations & Law"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Diplomat Kementerian Luar Negeri",
+          "Petugas Lembaga Internasional (UN/ASEAN)",
+          "Risk & Intelligence Analyst",
+          "Jurnalis Luar Negeri"
+        ],
+        "en": [
+          "Foreign Service Diplomat",
+          "UN/ASEAN International Officer",
+          "Risk & Geopolitical Analyst",
+          "Foreign Correspondent"
+        ]
+      }
+    }
   },
   {
-    "id": "telkom-teknik-informatika",
+    "id": "usd-teknik-informatika",
+    "kode_ilustratif": "ILU-USD-003",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
     "rumpun": "Saintek",
-    "ptn_id": "TELKOM",
-    "ptn_nama": "Telkom University",
-    "ptn_nama_en": "Telkom University",
-    "ptn_singkatan": "TELKOM",
-    "ptn_kota": "Bandung",
-    "ptn_provinsi": "Jawa Barat",
+    "ptn_id": "USD",
+    "ptn_nama": "Universitas Sanata Dharma",
+    "ptn_nama_en": "Sanata Dharma University",
+    "ptn_singkatan": "USD",
+    "ptn_kota": "Sleman / Yogyakarta",
+    "ptn_provinsi": "D.I. Yogyakarta",
     "ptn_wilayah": "Jawa",
     "ptn_tipe": "PTS",
-    "ptn_warna": "#DC2626",
+    "ptn_warna": "#047857",
     "ptn_klaster": "PTS (ilustratif)",
     "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://telkomuniversity.ac.id",
-    "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
+    "ptn_website": "https://usd.ac.id",
+    "ptn_spmb_url": "https://pmb.usd.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 70,
+      "peminat": 2240,
+      "riwayat_peminat": {
+        "2024": 2240,
+        "2023": 2110,
+        "2022": 2000
+      },
+      "keketatan_persen": 3.12,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.2
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -24095,98 +22872,273 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TELKOM-001",
+    }
+  },
+  {
+    "id": "umn-manajemen",
+    "kode_ilustratif": "ILU-UMN-003",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMN",
+    "ptn_nama": "Universitas Multimedia Nusantara",
+    "ptn_nama_en": "Multimedia Nusantara University",
+    "ptn_singkatan": "UMN",
+    "ptn_kota": "Tangerang",
+    "ptn_provinsi": "Banten",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umn.ac.id",
+    "ptn_spmb_url": "https://pmb.umn.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
-      "daya_tampung": 240,
-      "peminat": 6980,
+      "daya_tampung": 100,
+      "peminat": 3180,
       "riwayat_peminat": {
-        "2024": 6980,
-        "2023": 6620,
-        "2022": 6290
+        "2024": 3180,
+        "2023": 3000,
+        "2022": 2850
       },
-      "keketatan_persen": 3.44,
-      "rasio_persaingan": "1 : 29",
-      "rasio_angka": 29,
+      "keketatan_persen": 3.14,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
       "kategori": "Ketat",
       "kategori_en": "Competitive",
       "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.4
+      "tren_pertumbuhan_persen": 6.0
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "uii-farmasi",
-    "nama_prodi": "Farmasi",
-    "nama_prodi_en": "Pharmacy",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "UII",
-    "ptn_nama": "Universitas Islam Indonesia",
-    "ptn_nama_en": "Universitas Islam Indonesia",
-    "ptn_singkatan": "UII",
-    "ptn_kota": "Sleman",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1D4ED8",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://uii.ac.id",
-    "ptn_spmb_url": "https://pmb.uii.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
-        "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
-        "en": "The science of drug formulation, synthesis, efficacy evaluation, quality control, and clinical-community pharmacy services."
+        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
+        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
       },
       "fokus": {
         "id": [
-          "Kimia Farmasi & Medisinal",
-          "Farmakologi & Toksikologi",
-          "Teknologi Formulasi Sediaan",
-          "Farmasi Klinis"
+          "Manajemen Keuangan Korporasi",
+          "Manajemen Pemasaran Strategis",
+          "Manajemen SDM & Kepemimpinan",
+          "Manajemen Operasional"
         ],
         "en": [
-          "Pharmaceutical & Medicinal Chemistry",
-          "Pharmacology & Toxicology",
-          "Dosage Form Formulation",
-          "Clinical Pharmacy"
+          "Corporate Financial Management",
+          "Strategic Marketing",
+          "HR Management & Leadership",
+          "Operational Management"
         ]
       },
       "karir": {
         "id": [
-          "Apoteker Klinis",
-          "Formulator Obat Industri",
-          "Regulatory Affairs Specialist",
-          "Peneliti Farmasi",
-          "Quality Assurance Analyst"
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
         ],
         "en": [
-          "Clinical Pharmacist",
-          "Industrial Drug Formulator",
-          "Regulatory Affairs Specialist",
-          "Pharmaceutical Researcher",
-          "QA Analyst"
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UII-003",
+    }
+  },
+  {
+    "id": "mercu-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-MERCU-001",
+    "nama_prodi": "Desain Komunikasi Visual",
+    "nama_prodi_en": "Visual Communication Design (DKV)",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "MERCU",
+    "ptn_nama": "Universitas Mercu Buana",
+    "ptn_nama_en": "Mercu Buana University",
+    "ptn_singkatan": "MERCU",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://mercubuana.ac.id",
+    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 100,
-      "peminat": 2890,
+      "peminat": 3180,
       "riwayat_peminat": {
-        "2024": 2890,
-        "2023": 2730,
-        "2022": 2590
+        "2024": 3180,
+        "2023": 3000,
+        "2022": 2850
       },
-      "keketatan_persen": 3.46,
-      "rasio_persaingan": "1 : 29",
-      "rasio_angka": 29,
+      "keketatan_persen": 3.14,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
+        "en": "Creation of visual communication, brand identity, typography, illustration, UI/UX interaction design, and motion graphics."
+      },
+      "fokus": {
+        "id": [
+          "Branding & Identitas Visual",
+          "Desain UI/UX & Interaksi",
+          "Tipografi & Ilustrasi Digital",
+          "Animasi & Motion Graphics"
+        ],
+        "en": [
+          "Branding & Visual Identity",
+          "UI/UX & Interaction Design",
+          "Typography & Digital Illustration",
+          "Animation & Motion Graphics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "UI/UX Designer",
+          "Creative Director",
+          "Brand Identity Specialist",
+          "Motion Designer",
+          "Ilustrator Profesional"
+        ],
+        "en": [
+          "UI/UX Designer",
+          "Creative Director",
+          "Brand Identity Specialist",
+          "Motion Designer",
+          "Professional Illustrator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unpar-hubungan-internasional",
+    "kode_ilustratif": "ILU-UNPAR-002",
+    "nama_prodi": "Hubungan Internasional",
+    "nama_prodi_en": "International Relations",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNPAR",
+    "ptn_nama": "Universitas Katolik Parahyangan",
+    "ptn_nama_en": "Parahyangan Catholic University",
+    "ptn_singkatan": "UNPAR",
+    "ptn_kota": "Bandung",
+    "ptn_provinsi": "Jawa Barat",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unpar.ac.id",
+    "ptn_spmb_url": "https://pmb.unpar.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 3490,
+      "riwayat_peminat": {
+        "2024": 3490,
+        "2023": 3300,
+        "2022": 3130
+      },
+      "keketatan_persen": 3.15,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
+        "en": "Study of global diplomacy, multilateral negotiations, regional security, international political economy, and conflict resolution."
+      },
+      "fokus": {
+        "id": [
+          "Diplomasi & Negosiasi",
+          "Ekonomi Politik Global",
+          "Keamanan Internasional",
+          "Hukum & Organisasi Multilateral"
+        ],
+        "en": [
+          "Diplomacy & Negotiation",
+          "Global Political Economy",
+          "International Security",
+          "International Organizations & Law"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Diplomat Kementerian Luar Negeri",
+          "Petugas Lembaga Internasional (UN/ASEAN)",
+          "Risk & Intelligence Analyst",
+          "Jurnalis Luar Negeri"
+        ],
+        "en": [
+          "Foreign Service Diplomat",
+          "UN/ASEAN International Officer",
+          "Risk & Geopolitical Analyst",
+          "Foreign Correspondent"
+        ]
+      }
+    }
+  },
+  {
+    "id": "umn-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-UMN-004",
+    "nama_prodi": "Ilmu Komunikasi",
+    "nama_prodi_en": "Communication Studies",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMN",
+    "ptn_nama": "Universitas Multimedia Nusantara",
+    "ptn_nama_en": "Multimedia Nusantara University",
+    "ptn_singkatan": "UMN",
+    "ptn_kota": "Tangerang",
+    "ptn_provinsi": "Banten",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umn.ac.id",
+    "ptn_spmb_url": "https://pmb.umn.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 130,
+      "peminat": 4120,
+      "riwayat_peminat": {
+        "2024": 4120,
+        "2023": 3890,
+        "2022": 3690
+      },
+      "keketatan_persen": 3.16,
+      "rasio_persaingan": "1 : 32",
+      "rasio_angka": 32,
       "kategori": "Ketat",
       "kategori_en": "Competitive",
       "badge_class": "badge-ketat",
@@ -24194,28 +23146,241 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
+        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
+      },
+      "fokus": {
+        "id": [
+          "Hubungan Masyarakat (PR)",
+          "Jurnalistik Multimedia",
+          "Komunikasi Pemasaran Terpadu",
+          "Produksi Media Digital"
+        ],
+        "en": [
+          "Public Relations (PR)",
+          "Multimedia Journalism",
+          "Integrated Marketing Comm",
+          "Digital Media Production"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Jurnalis Investigasi"
+        ],
+        "en": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Investigative Journalist"
+        ]
+      }
+    }
   },
   {
-    "id": "atmajaya-ilmu-hukum",
+    "id": "mercu-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-MERCU-002",
+    "nama_prodi": "Ilmu Komunikasi",
+    "nama_prodi_en": "Communication Studies",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "MERCU",
+    "ptn_nama": "Universitas Mercu Buana",
+    "ptn_nama_en": "Mercu Buana University",
+    "ptn_singkatan": "MERCU",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://mercubuana.ac.id",
+    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 4350,
+      "riwayat_peminat": {
+        "2024": 4350,
+        "2023": 4110,
+        "2022": 3900
+      },
+      "keketatan_persen": 3.22,
+      "rasio_persaingan": "1 : 31",
+      "rasio_angka": 31,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
+        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
+      },
+      "fokus": {
+        "id": [
+          "Hubungan Masyarakat (PR)",
+          "Jurnalistik Multimedia",
+          "Komunikasi Pemasaran Terpadu",
+          "Produksi Media Digital"
+        ],
+        "en": [
+          "Public Relations (PR)",
+          "Multimedia Journalism",
+          "Integrated Marketing Comm",
+          "Digital Media Production"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Jurnalis Investigasi"
+        ],
+        "en": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Investigative Journalist"
+        ]
+      }
+    }
+  },
+  {
+    "id": "petra-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-PETRA-002",
+    "nama_prodi": "Desain Komunikasi Visual",
+    "nama_prodi_en": "Visual Communication Design (DKV)",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "PETRA",
+    "ptn_nama": "Universitas Kristen Petra",
+    "ptn_nama_en": "Petra Christian University",
+    "ptn_singkatan": "PETRA",
+    "ptn_kota": "Surabaya",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E40AF",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://petra.ac.id",
+    "ptn_spmb_url": "https://admission.petra.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 3340,
+      "riwayat_peminat": {
+        "2024": 3340,
+        "2023": 3150,
+        "2022": 2990
+      },
+      "keketatan_persen": 3.29,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
+        "en": "Creation of visual communication, brand identity, typography, illustration, UI/UX interaction design, and motion graphics."
+      },
+      "fokus": {
+        "id": [
+          "Branding & Identitas Visual",
+          "Desain UI/UX & Interaksi",
+          "Tipografi & Ilustrasi Digital",
+          "Animasi & Motion Graphics"
+        ],
+        "en": [
+          "Branding & Visual Identity",
+          "UI/UX & Interaction Design",
+          "Typography & Digital Illustration",
+          "Animation & Motion Graphics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "UI/UX Designer",
+          "Creative Director",
+          "Brand Identity Specialist",
+          "Motion Designer",
+          "Ilustrator Profesional"
+        ],
+        "en": [
+          "UI/UX Designer",
+          "Creative Director",
+          "Brand Identity Specialist",
+          "Motion Designer",
+          "Professional Illustrator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "uph-ilmu-hukum",
+    "kode_ilustratif": "ILU-UPH-002",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
     "rumpun": "Soshum",
-    "ptn_id": "ATMAJAYA",
-    "ptn_nama": "Unika Atma Jaya",
-    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
-    "ptn_singkatan": "ATMAJAYA",
-    "ptn_kota": "Jakarta Selatan",
-    "ptn_provinsi": "DKI Jakarta",
+    "ptn_id": "UPH",
+    "ptn_nama": "Universitas Pelita Harapan",
+    "ptn_nama_en": "Pelita Harapan University",
+    "ptn_singkatan": "UPH",
+    "ptn_kota": "Tangerang",
+    "ptn_provinsi": "Banten",
     "ptn_wilayah": "Jawa",
     "ptn_tipe": "PTS",
-    "ptn_warna": "#1E3A8A",
+    "ptn_warna": "#1D4ED8",
     "ptn_klaster": "PTS (ilustratif)",
     "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://atmajaya.ac.id",
-    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "ptn_website": "https://uph.edu",
+    "ptn_spmb_url": "https://admission.uph.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 4180,
+      "riwayat_peminat": {
+        "2024": 4180,
+        "2023": 3950,
+        "2022": 3750
+      },
+      "keketatan_persen": 3.35,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -24251,8 +23416,809 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
+    }
+  },
+  {
+    "id": "ums-psikologi",
+    "kode_ilustratif": "ILU-UMS-002",
+    "nama_prodi": "Psikologi",
+    "nama_prodi_en": "Psychology",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMS",
+    "ptn_nama": "Universitas Muhammadiyah Surakarta",
+    "ptn_nama_en": "Muhammadiyah University of Surakarta",
+    "ptn_singkatan": "UMS",
+    "ptn_kota": "Surakarta",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ums.ac.id",
+    "ptn_spmb_url": "https://pmb.ums.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 3280,
+      "riwayat_peminat": {
+        "2024": 3280,
+        "2023": 3090,
+        "2022": 2940
+      },
+      "keketatan_persen": 3.35,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.1
     },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
+        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
+      },
+      "fokus": {
+        "id": [
+          "Psikologi Klinis & Konseling",
+          "Psikologi Industri & Organisasi (PIO)",
+          "Psikometri & Asesmen",
+          "Psikologi Perkembangan"
+        ],
+        "en": [
+          "Clinical & Counseling Psychology",
+          "Industrial & Organizational Psychology",
+          "Psychometrics & Assessment",
+          "Developmental Psychology"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Human Resource Specialist (HRD)",
+          "Asesor Psikologi",
+          "Konselor Pendidikan & Karir",
+          "Talent Acquisition Lead",
+          "Peneliti Perilaku"
+        ],
+        "en": [
+          "HR Specialist",
+          "Psychological Assessor",
+          "Career & Education Counselor",
+          "Talent Acquisition Lead",
+          "Behavioral Researcher"
+        ]
+      }
+    }
+  },
+  {
+    "id": "usd-manajemen",
+    "kode_ilustratif": "ILU-USD-004",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "USD",
+    "ptn_nama": "Universitas Sanata Dharma",
+    "ptn_nama_en": "Sanata Dharma University",
+    "ptn_singkatan": "USD",
+    "ptn_kota": "Sleman / Yogyakarta",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#047857",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://usd.ac.id",
+    "ptn_spmb_url": "https://pmb.usd.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 3280,
+      "riwayat_peminat": {
+        "2024": 3280,
+        "2023": 3090,
+        "2022": 2940
+      },
+      "keketatan_persen": 3.35,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.1
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
+        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
+      },
+      "fokus": {
+        "id": [
+          "Manajemen Keuangan Korporasi",
+          "Manajemen Pemasaran Strategis",
+          "Manajemen SDM & Kepemimpinan",
+          "Manajemen Operasional"
+        ],
+        "en": [
+          "Corporate Financial Management",
+          "Strategic Marketing",
+          "HR Management & Leadership",
+          "Operational Management"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ],
+        "en": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mercu-teknik-informatika",
+    "kode_ilustratif": "ILU-MERCU-003",
+    "nama_prodi": "Teknik Informatika",
+    "nama_prodi_en": "Informatics / Computer Science",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "MERCU",
+    "ptn_nama": "Universitas Mercu Buana",
+    "ptn_nama_en": "Mercu Buana University",
+    "ptn_singkatan": "MERCU",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://mercubuana.ac.id",
+    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 3280,
+      "riwayat_peminat": {
+        "2024": 3280,
+        "2023": 3090,
+        "2022": 2940
+      },
+      "keketatan_persen": 3.35,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.1
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
+        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
+      },
+      "fokus": {
+        "id": [
+          "Algoritma & Struktur Data",
+          "Rekayasa Perangkat Lunak",
+          "Machine Learning & AI",
+          "Keamanan Siber & Jaringan"
+        ],
+        "en": [
+          "Algorithms & Data Structures",
+          "Software Engineering",
+          "Machine Learning & AI",
+          "Cybersecurity & Networks"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ],
+        "en": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ums-farmasi",
+    "kode_ilustratif": "ILU-UMS-003",
+    "nama_prodi": "Farmasi",
+    "nama_prodi_en": "Pharmacy",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UMS",
+    "ptn_nama": "Universitas Muhammadiyah Surakarta",
+    "ptn_nama_en": "Muhammadiyah University of Surakarta",
+    "ptn_singkatan": "UMS",
+    "ptn_kota": "Surakarta",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ums.ac.id",
+    "ptn_spmb_url": "https://pmb.ums.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 2680,
+      "riwayat_peminat": {
+        "2024": 2680,
+        "2023": 2530,
+        "2022": 2400
+      },
+      "keketatan_persen": 3.36,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
+        "en": "The science of drug formulation, synthesis, efficacy evaluation, quality control, and clinical-community pharmacy services."
+      },
+      "fokus": {
+        "id": [
+          "Kimia Farmasi & Medisinal",
+          "Farmakologi & Toksikologi",
+          "Teknologi Formulasi Sediaan",
+          "Farmasi Klinis"
+        ],
+        "en": [
+          "Pharmaceutical & Medicinal Chemistry",
+          "Pharmacology & Toxicology",
+          "Dosage Form Formulation",
+          "Clinical Pharmacy"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Apoteker Klinis",
+          "Formulator Obat Industri",
+          "Regulatory Affairs Specialist",
+          "Peneliti Farmasi",
+          "Quality Assurance Analyst"
+        ],
+        "en": [
+          "Clinical Pharmacist",
+          "Industrial Drug Formulator",
+          "Regulatory Affairs Specialist",
+          "Pharmaceutical Researcher",
+          "QA Analyst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "petra-teknik-informatika",
+    "kode_ilustratif": "ILU-PETRA-003",
+    "nama_prodi": "Teknik Informatika",
+    "nama_prodi_en": "Informatics / Computer Science",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "PETRA",
+    "ptn_nama": "Universitas Kristen Petra",
+    "ptn_nama_en": "Petra Christian University",
+    "ptn_singkatan": "PETRA",
+    "ptn_kota": "Surabaya",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E40AF",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://petra.ac.id",
+    "ptn_spmb_url": "https://admission.petra.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 100,
+      "peminat": 2950,
+      "riwayat_peminat": {
+        "2024": 2950,
+        "2023": 2780,
+        "2022": 2640
+      },
+      "keketatan_persen": 3.39,
+      "rasio_persaingan": "1 : 30",
+      "rasio_angka": 30,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.1
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
+        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
+      },
+      "fokus": {
+        "id": [
+          "Algoritma & Struktur Data",
+          "Rekayasa Perangkat Lunak",
+          "Machine Learning & AI",
+          "Keamanan Siber & Jaringan"
+        ],
+        "en": [
+          "Algorithms & Data Structures",
+          "Software Engineering",
+          "Machine Learning & AI",
+          "Cybersecurity & Networks"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ],
+        "en": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "untar-arsitektur",
+    "kode_ilustratif": "ILU-UNTAR-003",
+    "nama_prodi": "Arsitektur",
+    "nama_prodi_en": "Architecture",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNTAR",
+    "ptn_nama": "Universitas Tarumanagara",
+    "ptn_nama_en": "Tarumanagara University",
+    "ptn_singkatan": "UNTAR",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#B91C1C",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://untar.ac.id",
+    "ptn_spmb_url": "https://admisi.untar.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 80,
+      "peminat": 2340,
+      "riwayat_peminat": {
+        "2024": 2340,
+        "2023": 2210,
+        "2022": 2090
+      },
+      "keketatan_persen": 3.42,
+      "rasio_persaingan": "1 : 29",
+      "rasio_angka": 29,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
+        "en": "Spatial design, building aesthetics, environmental sustainability, materials technology, and urban landscape integration."
+      },
+      "fokus": {
+        "id": [
+          "Studio Perancangan Arsitektur",
+          "Teknologi Bangunan & Struktur",
+          "Arsitektur Berkelanjutan (Green Building)",
+          "Perencanaan Kawasan Perkotaan"
+        ],
+        "en": [
+          "Architectural Design Studio",
+          "Building & Structural Tech",
+          "Sustainable / Green Building",
+          "Urban Planning & Design"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Arsitek Perancang",
+          "Urban Designer",
+          "BIM Specialist",
+          "Konsultan Bangunan Hijau",
+          "Interior Architect"
+        ],
+        "en": [
+          "Design Architect",
+          "Urban Designer",
+          "BIM Specialist",
+          "Green Building Consultant",
+          "Interior Architect"
+        ]
+      }
+    }
+  },
+  {
+    "id": "presuniv-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-PRESUNIV-003",
+    "nama_prodi": "Ilmu Komunikasi",
+    "nama_prodi_en": "Communication Studies",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "PRESUNIV",
+    "ptn_nama": "President University",
+    "ptn_nama_en": "President University",
+    "ptn_singkatan": "PRESUNIV",
+    "ptn_kota": "Cikarang",
+    "ptn_provinsi": "Jawa Barat",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#991B1B",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://president.ac.id",
+    "ptn_spmb_url": "https://admission.president.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 80,
+      "peminat": 2340,
+      "riwayat_peminat": {
+        "2024": 2340,
+        "2023": 2210,
+        "2022": 2090
+      },
+      "keketatan_persen": 3.42,
+      "rasio_persaingan": "1 : 29",
+      "rasio_angka": 29,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
+        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
+      },
+      "fokus": {
+        "id": [
+          "Hubungan Masyarakat (PR)",
+          "Jurnalistik Multimedia",
+          "Komunikasi Pemasaran Terpadu",
+          "Produksi Media Digital"
+        ],
+        "en": [
+          "Public Relations (PR)",
+          "Multimedia Journalism",
+          "Integrated Marketing Comm",
+          "Digital Media Production"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Jurnalis Investigasi"
+        ],
+        "en": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Investigative Journalist"
+        ]
+      }
+    }
+  },
+  {
+    "id": "uii-psikologi",
+    "kode_ilustratif": "ILU-UII-002",
+    "nama_prodi": "Psikologi",
+    "nama_prodi_en": "Psychology",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UII",
+    "ptn_nama": "Universitas Islam Indonesia",
+    "ptn_nama_en": "Universitas Islam Indonesia",
+    "ptn_singkatan": "UII",
+    "ptn_kota": "Sleman",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1D4ED8",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://uii.ac.id",
+    "ptn_spmb_url": "https://pmb.uii.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 3210,
+      "riwayat_peminat": {
+        "2024": 3210,
+        "2023": 3030,
+        "2022": 2870
+      },
+      "keketatan_persen": 3.43,
+      "rasio_persaingan": "1 : 29",
+      "rasio_angka": 29,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Kajian ilmiah proses mental, perilaku manusia, asesmen psikodiagnostik, dinamika perkembangan, dan intervensi sosial-organisasi.",
+        "en": "Scientific study of mental processes, human behavior, psychodiagnostic assessment, developmental dynamics, and organizational interventions."
+      },
+      "fokus": {
+        "id": [
+          "Psikologi Klinis & Konseling",
+          "Psikologi Industri & Organisasi (PIO)",
+          "Psikometri & Asesmen",
+          "Psikologi Perkembangan"
+        ],
+        "en": [
+          "Clinical & Counseling Psychology",
+          "Industrial & Organizational Psychology",
+          "Psychometrics & Assessment",
+          "Developmental Psychology"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Human Resource Specialist (HRD)",
+          "Asesor Psikologi",
+          "Konselor Pendidikan & Karir",
+          "Talent Acquisition Lead",
+          "Peneliti Perilaku"
+        ],
+        "en": [
+          "HR Specialist",
+          "Psychological Assessor",
+          "Career & Education Counselor",
+          "Talent Acquisition Lead",
+          "Behavioral Researcher"
+        ]
+      }
+    }
+  },
+  {
+    "id": "telkom-teknik-informatika",
+    "kode_ilustratif": "ILU-TELKOM-001",
+    "nama_prodi": "Teknik Informatika",
+    "nama_prodi_en": "Informatics / Computer Science",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "TELKOM",
+    "ptn_nama": "Telkom University",
+    "ptn_nama_en": "Telkom University",
+    "ptn_singkatan": "TELKOM",
+    "ptn_kota": "Bandung",
+    "ptn_provinsi": "Jawa Barat",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#DC2626",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://telkomuniversity.ac.id",
+    "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 240,
+      "peminat": 6980,
+      "riwayat_peminat": {
+        "2024": 6980,
+        "2023": 6620,
+        "2022": 6290
+      },
+      "keketatan_persen": 3.44,
+      "rasio_persaingan": "1 : 29",
+      "rasio_angka": 29,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
+        "en": "Study of modern computing, algorithms, software engineering, artificial intelligence, and large-scale information systems architecture."
+      },
+      "fokus": {
+        "id": [
+          "Algoritma & Struktur Data",
+          "Rekayasa Perangkat Lunak",
+          "Machine Learning & AI",
+          "Keamanan Siber & Jaringan"
+        ],
+        "en": [
+          "Algorithms & Data Structures",
+          "Software Engineering",
+          "Machine Learning & AI",
+          "Cybersecurity & Networks"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ],
+        "en": [
+          "Software Engineer",
+          "AI/ML Engineer",
+          "Data Scientist",
+          "Solutions Architect",
+          "Cybersecurity Analyst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "uii-farmasi",
+    "kode_ilustratif": "ILU-UII-003",
+    "nama_prodi": "Farmasi",
+    "nama_prodi_en": "Pharmacy",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UII",
+    "ptn_nama": "Universitas Islam Indonesia",
+    "ptn_nama_en": "Universitas Islam Indonesia",
+    "ptn_singkatan": "UII",
+    "ptn_kota": "Sleman",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1D4ED8",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://uii.ac.id",
+    "ptn_spmb_url": "https://pmb.uii.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 100,
+      "peminat": 2890,
+      "riwayat_peminat": {
+        "2024": 2890,
+        "2023": 2730,
+        "2022": 2590
+      },
+      "keketatan_persen": 3.46,
+      "rasio_persaingan": "1 : 29",
+      "rasio_angka": 29,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
+        "en": "The science of drug formulation, synthesis, efficacy evaluation, quality control, and clinical-community pharmacy services."
+      },
+      "fokus": {
+        "id": [
+          "Kimia Farmasi & Medisinal",
+          "Farmakologi & Toksikologi",
+          "Teknologi Formulasi Sediaan",
+          "Farmasi Klinis"
+        ],
+        "en": [
+          "Pharmaceutical & Medicinal Chemistry",
+          "Pharmacology & Toxicology",
+          "Dosage Form Formulation",
+          "Clinical Pharmacy"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Apoteker Klinis",
+          "Formulator Obat Industri",
+          "Regulatory Affairs Specialist",
+          "Peneliti Farmasi",
+          "Quality Assurance Analyst"
+        ],
+        "en": [
+          "Clinical Pharmacist",
+          "Industrial Drug Formulator",
+          "Regulatory Affairs Specialist",
+          "Pharmaceutical Researcher",
+          "QA Analyst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "atmajaya-ilmu-hukum",
     "kode_ilustratif": "ILU-ATMAJAYA-003",
+    "nama_prodi": "Ilmu Hukum",
+    "nama_prodi_en": "Law / Legal Studies",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "ATMAJAYA",
+    "ptn_nama": "Unika Atma Jaya",
+    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
+    "ptn_singkatan": "ATMAJAYA",
+    "ptn_kota": "Jakarta Selatan",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E3A8A",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://atmajaya.ac.id",
+    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 110,
@@ -24272,10 +24238,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
+        "en": "Mastery of national and international legal systems, litigation, corporate contracts, civil, criminal, and constitutional law."
+      },
+      "fokus": {
+        "id": [
+          "Hukum Bisnis & Korporasi",
+          "Hukum Pidana & Acara Pidana",
+          "Hukum Perdata & Kontrak",
+          "Hukum Tata Negara & HAM"
+        ],
+        "en": [
+          "Business & Corporate Law",
+          "Criminal Law & Procedure",
+          "Civil & Contract Law",
+          "Constitutional Law & Human Rights"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Corporate Legal Counsel",
+          "Advokat / Pengacara",
+          "Hakim & Jaksa",
+          "Diplomat Hukum",
+          "Konsultan Kebijakan Publik"
+        ],
+        "en": [
+          "Corporate Legal Counsel",
+          "Advocate / Lawyer",
+          "Judge & Public Prosecutor",
+          "Legal Diplomat",
+          "Public Policy Consultant"
+        ]
+      }
+    }
   },
   {
     "id": "presuniv-manajemen",
+    "kode_ilustratif": "ILU-PRESUNIV-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -24294,43 +24297,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://president.ac.id",
     "ptn_spmb_url": "https://admission.president.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
-        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
-      },
-      "fokus": {
-        "id": [
-          "Manajemen Keuangan Korporasi",
-          "Manajemen Pemasaran Strategis",
-          "Manajemen SDM & Kepemimpinan",
-          "Manajemen Operasional"
-        ],
-        "en": [
-          "Corporate Financial Management",
-          "Strategic Marketing",
-          "HR Management & Leadership",
-          "Operational Management"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ],
-        "en": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-PRESUNIV-004",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 120,
@@ -24350,28 +24316,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "atmajaya-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "ATMAJAYA",
-    "ptn_nama": "Unika Atma Jaya",
-    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
-    "ptn_singkatan": "ATMAJAYA",
-    "ptn_kota": "Jakarta Selatan",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E3A8A",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://atmajaya.ac.id",
-    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -24407,8 +24352,29 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "atmajaya-manajemen",
     "kode_ilustratif": "ILU-ATMAJAYA-004",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "ATMAJAYA",
+    "ptn_nama": "Unika Atma Jaya",
+    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
+    "ptn_singkatan": "ATMAJAYA",
+    "ptn_kota": "Jakarta Selatan",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E3A8A",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://atmajaya.ac.id",
+    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 140,
@@ -24428,28 +24394,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "petra-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "PETRA",
-    "ptn_nama": "Universitas Kristen Petra",
-    "ptn_nama_en": "Petra Christian University",
-    "ptn_singkatan": "PETRA",
-    "ptn_kota": "Surabaya",
-    "ptn_provinsi": "Jawa Timur",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E40AF",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://petra.ac.id",
-    "ptn_spmb_url": "https://admission.petra.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -24485,8 +24430,29 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "petra-manajemen",
     "kode_ilustratif": "ILU-PETRA-004",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "PETRA",
+    "ptn_nama": "Universitas Kristen Petra",
+    "ptn_nama_en": "Petra Christian University",
+    "ptn_singkatan": "PETRA",
+    "ptn_kota": "Surabaya",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E40AF",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://petra.ac.id",
+    "ptn_spmb_url": "https://admission.petra.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 130,
@@ -24506,10 +24472,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
+        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
+      },
+      "fokus": {
+        "id": [
+          "Manajemen Keuangan Korporasi",
+          "Manajemen Pemasaran Strategis",
+          "Manajemen SDM & Kepemimpinan",
+          "Manajemen Operasional"
+        ],
+        "en": [
+          "Corporate Financial Management",
+          "Strategic Marketing",
+          "HR Management & Leadership",
+          "Operational Management"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ],
+        "en": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ]
+      }
+    }
   },
   {
     "id": "umy-farmasi",
+    "kode_ilustratif": "ILU-UMY-003",
     "nama_prodi": "Farmasi",
     "nama_prodi_en": "Pharmacy",
     "jenjang": "S1",
@@ -24528,43 +24531,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://umy.ac.id",
     "ptn_spmb_url": "https://admisi.umy.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
-        "en": "The science of drug formulation, synthesis, efficacy evaluation, quality control, and clinical-community pharmacy services."
-      },
-      "fokus": {
-        "id": [
-          "Kimia Farmasi & Medisinal",
-          "Farmakologi & Toksikologi",
-          "Teknologi Formulasi Sediaan",
-          "Farmasi Klinis"
-        ],
-        "en": [
-          "Pharmaceutical & Medicinal Chemistry",
-          "Pharmacology & Toxicology",
-          "Dosage Form Formulation",
-          "Clinical Pharmacy"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Apoteker Klinis",
-          "Formulator Obat Industri",
-          "Regulatory Affairs Specialist",
-          "Peneliti Farmasi",
-          "Quality Assurance Analyst"
-        ],
-        "en": [
-          "Clinical Pharmacist",
-          "Industrial Drug Formulator",
-          "Regulatory Affairs Specialist",
-          "Pharmaceutical Researcher",
-          "QA Analyst"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UMY-003",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 90,
@@ -24584,28 +24550,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "atmajaya-farmasi",
-    "nama_prodi": "Farmasi",
-    "nama_prodi_en": "Pharmacy",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "ATMAJAYA",
-    "ptn_nama": "Unika Atma Jaya",
-    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
-    "ptn_singkatan": "ATMAJAYA",
-    "ptn_kota": "Jakarta Selatan",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E3A8A",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://atmajaya.ac.id",
-    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
@@ -24641,8 +24586,29 @@ window.PTN_KEKETATAN_DATA = [
           "QA Analyst"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "atmajaya-farmasi",
     "kode_ilustratif": "ILU-ATMAJAYA-005",
+    "nama_prodi": "Farmasi",
+    "nama_prodi_en": "Pharmacy",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "ATMAJAYA",
+    "ptn_nama": "Unika Atma Jaya",
+    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
+    "ptn_singkatan": "ATMAJAYA",
+    "ptn_kota": "Jakarta Selatan",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E3A8A",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://atmajaya.ac.id",
+    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 70,
@@ -24662,10 +24628,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Ilmu formulasi, sintesis, evaluasi efikasi, dan pengawasan mutu obat-obatan serta pelayanan farmasi klinis dan komunitas.",
+        "en": "The science of drug formulation, synthesis, efficacy evaluation, quality control, and clinical-community pharmacy services."
+      },
+      "fokus": {
+        "id": [
+          "Kimia Farmasi & Medisinal",
+          "Farmakologi & Toksikologi",
+          "Teknologi Formulasi Sediaan",
+          "Farmasi Klinis"
+        ],
+        "en": [
+          "Pharmaceutical & Medicinal Chemistry",
+          "Pharmacology & Toxicology",
+          "Dosage Form Formulation",
+          "Clinical Pharmacy"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Apoteker Klinis",
+          "Formulator Obat Industri",
+          "Regulatory Affairs Specialist",
+          "Peneliti Farmasi",
+          "Quality Assurance Analyst"
+        ],
+        "en": [
+          "Clinical Pharmacist",
+          "Industrial Drug Formulator",
+          "Regulatory Affairs Specialist",
+          "Pharmaceutical Researcher",
+          "QA Analyst"
+        ]
+      }
+    }
   },
   {
     "id": "presuniv-teknik-industri",
+    "kode_ilustratif": "ILU-PRESUNIV-005",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -24684,6 +24687,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://president.ac.id",
     "ptn_spmb_url": "https://admission.president.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 70,
+      "peminat": 1980,
+      "riwayat_peminat": {
+        "2024": 1980,
+        "2023": 1870,
+        "2022": 1770
+      },
+      "keketatan_persen": 3.54,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -24717,31 +24740,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-PRESUNIV-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 70,
-      "peminat": 1980,
-      "riwayat_peminat": {
-        "2024": 1980,
-        "2023": 1870,
-        "2022": 1770
-      },
-      "keketatan_persen": 3.54,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "usd-akuntansi",
+    "kode_ilustratif": "ILU-USD-005",
     "nama_prodi": "Akuntansi",
     "nama_prodi_en": "Accounting",
     "jenjang": "S1",
@@ -24760,6 +24763,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://usd.ac.id",
     "ptn_spmb_url": "https://pmb.usd.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 2540,
+      "riwayat_peminat": {
+        "2024": 2540,
+        "2023": 2400,
+        "2022": 2280
+      },
+      "keketatan_persen": 3.54,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
@@ -24795,31 +24818,11 @@ window.PTN_KEKETATAN_DATA = [
           "Certified Public Accountant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-USD-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 2540,
-      "riwayat_peminat": {
-        "2024": 2540,
-        "2023": 2400,
-        "2022": 2280
-      },
-      "keketatan_persen": 3.54,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "uph-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-UPH-003",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -24838,6 +24841,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uph.edu",
     "ptn_spmb_url": "https://admission.uph.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 120,
+      "peminat": 3380,
+      "riwayat_peminat": {
+        "2024": 3380,
+        "2023": 3190,
+        "2022": 3030
+      },
+      "keketatan_persen": 3.55,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -24873,31 +24896,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPH-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 120,
-      "peminat": 3380,
-      "riwayat_peminat": {
-        "2024": 3380,
-        "2023": 3190,
-        "2022": 3030
-      },
-      "keketatan_persen": 3.55,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "unpar-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNPAR-003",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -24916,6 +24919,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpar.ac.id",
     "ptn_spmb_url": "https://pmb.unpar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 3890,
+      "riwayat_peminat": {
+        "2024": 3890,
+        "2023": 3680,
+        "2022": 3490
+      },
+      "keketatan_persen": 3.6,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.7
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -24951,31 +24974,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAR-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 140,
-      "peminat": 3890,
-      "riwayat_peminat": {
-        "2024": 3890,
-        "2023": 3680,
-        "2022": 3490
-      },
-      "keketatan_persen": 3.6,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.7
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "uph-manajemen",
+    "kode_ilustratif": "ILU-UPH-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -24994,6 +24997,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uph.edu",
     "ptn_spmb_url": "https://admission.uph.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 160,
+      "peminat": 4450,
+      "riwayat_peminat": {
+        "2024": 4450,
+        "2023": 4200,
+        "2022": 3990
+      },
+      "keketatan_persen": 3.6,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -25029,31 +25052,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPH-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 160,
-      "peminat": 4450,
-      "riwayat_peminat": {
-        "2024": 4450,
-        "2023": 4200,
-        "2022": 3990
-      },
-      "keketatan_persen": 3.6,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "ums-teknik-informatika",
+    "kode_ilustratif": "ILU-UMS-004",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -25072,6 +25075,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ums.ac.id",
     "ptn_spmb_url": "https://pmb.ums.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 100,
+      "peminat": 2780,
+      "riwayat_peminat": {
+        "2024": 2780,
+        "2023": 2620,
+        "2022": 2490
+      },
+      "keketatan_persen": 3.6,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.1
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -25107,31 +25130,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UMS-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 100,
-      "peminat": 2780,
-      "riwayat_peminat": {
-        "2024": 2780,
-        "2023": 2620,
-        "2022": 2490
-      },
-      "keketatan_persen": 3.6,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.1
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "mercu-manajemen",
+    "kode_ilustratif": "ILU-MERCU-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -25150,6 +25153,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://mercubuana.ac.id",
     "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 150,
+      "peminat": 4150,
+      "riwayat_peminat": {
+        "2024": 4150,
+        "2023": 3920,
+        "2022": 3720
+      },
+      "keketatan_persen": 3.61,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -25185,31 +25208,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-MERCU-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 150,
-      "peminat": 4150,
-      "riwayat_peminat": {
-        "2024": 4150,
-        "2023": 3920,
-        "2022": 3720
-      },
-      "keketatan_persen": 3.61,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "umn-sistem-informasi",
+    "kode_ilustratif": "ILU-UMN-005",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -25228,6 +25231,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://umn.ac.id",
     "ptn_spmb_url": "https://pmb.umn.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 90,
+      "peminat": 2480,
+      "riwayat_peminat": {
+        "2024": 2480,
+        "2023": 2340,
+        "2022": 2220
+      },
+      "keketatan_persen": 3.63,
+      "rasio_persaingan": "1 : 28",
+      "rasio_angka": 28,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -25263,31 +25286,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UMN-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 90,
-      "peminat": 2480,
-      "riwayat_peminat": {
-        "2024": 2480,
-        "2023": 2340,
-        "2022": 2220
-      },
-      "keketatan_persen": 3.63,
-      "rasio_persaingan": "1 : 28",
-      "rasio_angka": 28,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "unpar-manajemen",
+    "kode_ilustratif": "ILU-UNPAR-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -25306,43 +25309,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpar.ac.id",
     "ptn_spmb_url": "https://pmb.unpar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
-        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
-      },
-      "fokus": {
-        "id": [
-          "Manajemen Keuangan Korporasi",
-          "Manajemen Pemasaran Strategis",
-          "Manajemen SDM & Kepemimpinan",
-          "Manajemen Operasional"
-        ],
-        "en": [
-          "Corporate Financial Management",
-          "Strategic Marketing",
-          "HR Management & Leadership",
-          "Operational Management"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ],
-        "en": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-UNPAR-004",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 130,
@@ -25362,28 +25328,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "untar-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNTAR",
-    "ptn_nama": "Universitas Tarumanagara",
-    "ptn_nama_en": "Tarumanagara University",
-    "ptn_singkatan": "UNTAR",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#B91C1C",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://untar.ac.id",
-    "ptn_spmb_url": "https://admisi.untar.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -25419,8 +25364,29 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "untar-manajemen",
     "kode_ilustratif": "ILU-UNTAR-004",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNTAR",
+    "ptn_nama": "Universitas Tarumanagara",
+    "ptn_nama_en": "Tarumanagara University",
+    "ptn_singkatan": "UNTAR",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#B91C1C",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://untar.ac.id",
+    "ptn_spmb_url": "https://admisi.untar.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 160,
@@ -25440,10 +25406,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
+        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
+      },
+      "fokus": {
+        "id": [
+          "Manajemen Keuangan Korporasi",
+          "Manajemen Pemasaran Strategis",
+          "Manajemen SDM & Kepemimpinan",
+          "Manajemen Operasional"
+        ],
+        "en": [
+          "Corporate Financial Management",
+          "Strategic Marketing",
+          "HR Management & Leadership",
+          "Operational Management"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ],
+        "en": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ]
+      }
+    }
   },
   {
     "id": "telkom-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-TELKOM-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -25462,6 +25465,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://telkomuniversity.ac.id",
     "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 170,
+      "peminat": 4650,
+      "riwayat_peminat": {
+        "2024": 4650,
+        "2023": 4390,
+        "2022": 4170
+      },
+      "keketatan_persen": 3.66,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -25497,31 +25520,11 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TELKOM-002",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 170,
-      "peminat": 4650,
-      "riwayat_peminat": {
-        "2024": 4650,
-        "2023": 4390,
-        "2022": 4170
-      },
-      "keketatan_persen": 3.66,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "uii-teknik-informatika",
+    "kode_ilustratif": "ILU-UII-004",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -25540,6 +25543,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uii.ac.id",
     "ptn_spmb_url": "https://pmb.uii.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 120,
+      "peminat": 3280,
+      "riwayat_peminat": {
+        "2024": 3280,
+        "2023": 3100,
+        "2022": 2940
+      },
+      "keketatan_persen": 3.66,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -25575,31 +25598,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UII-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 120,
-      "peminat": 3280,
-      "riwayat_peminat": {
-        "2024": 3280,
-        "2023": 3100,
-        "2022": 2940
-      },
-      "keketatan_persen": 3.66,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "telkom-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-TELKOM-003",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -25618,6 +25621,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://telkomuniversity.ac.id",
     "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 180,
+      "peminat": 4890,
+      "riwayat_peminat": {
+        "2024": 4890,
+        "2023": 4620,
+        "2022": 4390
+      },
+      "keketatan_persen": 3.68,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -25653,31 +25676,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TELKOM-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 180,
-      "peminat": 4890,
-      "riwayat_peminat": {
-        "2024": 4890,
-        "2023": 4620,
-        "2022": 4390
-      },
-      "keketatan_persen": 3.68,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "untar-ilmu-hukum",
+    "kode_ilustratif": "ILU-UNTAR-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -25696,6 +25699,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://untar.ac.id",
     "ptn_spmb_url": "https://admisi.untar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 150,
+      "peminat": 4080,
+      "riwayat_peminat": {
+        "2024": 4080,
+        "2023": 3850,
+        "2022": 3650
+      },
+      "keketatan_persen": 3.68,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -25731,31 +25754,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNTAR-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 150,
-      "peminat": 4080,
-      "riwayat_peminat": {
-        "2024": 4080,
-        "2023": 3850,
-        "2022": 3650
-      },
-      "keketatan_persen": 3.68,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "binus-desain-komunikasi-visual",
+    "kode_ilustratif": "ILU-BINUS-001",
     "nama_prodi": "Desain Komunikasi Visual",
     "nama_prodi_en": "Visual Communication Design (DKV)",
     "jenjang": "S1",
@@ -25774,6 +25777,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://binus.ac.id",
     "ptn_spmb_url": "https://binus.ac.id/admissions",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 200,
+      "peminat": 5380,
+      "riwayat_peminat": {
+        "2024": 5380,
+        "2023": 5090,
+        "2022": 4830
+      },
+      "keketatan_persen": 3.72,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.7
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kreasi komunikasi grafis visual, identitas jenama (branding), tipografi, ilustrasi, desain interaksi UI/UX, dan multimedia gerak.",
@@ -25809,31 +25832,11 @@ window.PTN_KEKETATAN_DATA = [
           "Professional Illustrator"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-BINUS-001",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 200,
-      "peminat": 5380,
-      "riwayat_peminat": {
-        "2024": 5380,
-        "2023": 5090,
-        "2022": 4830
-      },
-      "keketatan_persen": 3.72,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.7
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "trisakti-arsitektur",
+    "kode_ilustratif": "ILU-TRISAKTI-004",
     "nama_prodi": "Arsitektur",
     "nama_prodi_en": "Architecture",
     "jenjang": "S1",
@@ -25852,6 +25855,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://trisakti.ac.id",
     "ptn_spmb_url": "https://spmb.trisakti.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 80,
+      "peminat": 2150,
+      "riwayat_peminat": {
+        "2024": 2150,
+        "2023": 2030,
+        "2022": 1920
+      },
+      "keketatan_persen": 3.72,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perancangan ruang, estetika bangunan, keberlanjutan lingkungan hidup, teknologi material, dan integrasi lanskap perkotaan.",
@@ -25887,8 +25910,29 @@ window.PTN_KEKETATAN_DATA = [
           "Interior Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TRISAKTI-004",
+    }
+  },
+  {
+    "id": "mercu-sistem-informasi",
+    "kode_ilustratif": "ILU-MERCU-005",
+    "nama_prodi": "Sistem Informasi",
+    "nama_prodi_en": "Information Systems",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "MERCU",
+    "ptn_nama": "Universitas Mercu Buana",
+    "ptn_nama_en": "Mercu Buana University",
+    "ptn_singkatan": "MERCU",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://mercubuana.ac.id",
+    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -25908,28 +25952,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "mercu-sistem-informasi",
-    "nama_prodi": "Sistem Informasi",
-    "nama_prodi_en": "Information Systems",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "MERCU",
-    "ptn_nama": "Universitas Mercu Buana",
-    "ptn_nama_en": "Mercu Buana University",
-    "ptn_singkatan": "MERCU",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0369A1",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://mercubuana.ac.id",
-    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -25965,31 +25988,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-MERCU-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 80,
-      "peminat": 2150,
-      "riwayat_peminat": {
-        "2024": 2150,
-        "2023": 2030,
-        "2022": 1920
-      },
-      "keketatan_persen": 3.72,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "ums-ilmu-hukum",
+    "kode_ilustratif": "ILU-UMS-005",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -26008,6 +26011,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://ums.ac.id",
     "ptn_spmb_url": "https://pmb.ums.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 130,
+      "peminat": 3480,
+      "riwayat_peminat": {
+        "2024": 3480,
+        "2023": 3280,
+        "2022": 3110
+      },
+      "keketatan_persen": 3.74,
+      "rasio_persaingan": "1 : 27",
+      "rasio_angka": 27,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.1
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -26043,31 +26066,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UMS-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 130,
-      "peminat": 3480,
-      "riwayat_peminat": {
-        "2024": 3480,
-        "2023": 3280,
-        "2022": 3110
-      },
-      "keketatan_persen": 3.74,
-      "rasio_persaingan": "1 : 27",
-      "rasio_angka": 27,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.1
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "binus-ilmu-komunikasi",
+    "kode_ilustratif": "ILU-BINUS-002",
     "nama_prodi": "Ilmu Komunikasi",
     "nama_prodi_en": "Communication Studies",
     "jenjang": "S1",
@@ -26086,43 +26089,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://binus.ac.id",
     "ptn_spmb_url": "https://binus.ac.id/admissions",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
-        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
-      },
-      "fokus": {
-        "id": [
-          "Hubungan Masyarakat (PR)",
-          "Jurnalistik Multimedia",
-          "Komunikasi Pemasaran Terpadu",
-          "Produksi Media Digital"
-        ],
-        "en": [
-          "Public Relations (PR)",
-          "Multimedia Journalism",
-          "Integrated Marketing Comm",
-          "Digital Media Production"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Jurnalis Investigasi"
-        ],
-        "en": [
-          "Corporate PR Specialist",
-          "Media Strategist",
-          "Content Producer",
-          "Brand Communications Lead",
-          "Investigative Journalist"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-BINUS-002",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 180,
@@ -26142,28 +26108,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "umy-ilmu-komunikasi",
-    "nama_prodi": "Ilmu Komunikasi",
-    "nama_prodi_en": "Communication Studies",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UMY",
-    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
-    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
-    "ptn_singkatan": "UMY",
-    "ptn_kota": "Bantul",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#CA8A04",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://umy.ac.id",
-    "ptn_spmb_url": "https://admisi.umy.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
@@ -26199,8 +26144,29 @@ window.PTN_KEKETATAN_DATA = [
           "Investigative Journalist"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "umy-ilmu-komunikasi",
     "kode_ilustratif": "ILU-UMY-004",
+    "nama_prodi": "Ilmu Komunikasi",
+    "nama_prodi_en": "Communication Studies",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMY",
+    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
+    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
+    "ptn_singkatan": "UMY",
+    "ptn_kota": "Bantul",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#CA8A04",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umy.ac.id",
+    "ptn_spmb_url": "https://admisi.umy.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 120,
@@ -26220,10 +26186,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Analisis dinamika pesan, media digital, jurnalisme investigatif, public relations strategis, periklanan, dan komunikasi massa kontemporer.",
+        "en": "Analysis of message dynamics, digital media, investigative journalism, strategic PR, advertising, and contemporary mass communications."
+      },
+      "fokus": {
+        "id": [
+          "Hubungan Masyarakat (PR)",
+          "Jurnalistik Multimedia",
+          "Komunikasi Pemasaran Terpadu",
+          "Produksi Media Digital"
+        ],
+        "en": [
+          "Public Relations (PR)",
+          "Multimedia Journalism",
+          "Integrated Marketing Comm",
+          "Digital Media Production"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Jurnalis Investigasi"
+        ],
+        "en": [
+          "Corporate PR Specialist",
+          "Media Strategist",
+          "Content Producer",
+          "Brand Communications Lead",
+          "Investigative Journalist"
+        ]
+      }
+    }
   },
   {
     "id": "umy-hubungan-internasional",
+    "kode_ilustratif": "ILU-UMY-005",
     "nama_prodi": "Hubungan Internasional",
     "nama_prodi_en": "International Relations",
     "jenjang": "S1",
@@ -26242,6 +26245,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://umy.ac.id",
     "ptn_spmb_url": "https://admisi.umy.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 130,
+      "peminat": 3420,
+      "riwayat_peminat": {
+        "2024": 3420,
+        "2023": 3230,
+        "2022": 3060
+      },
+      "keketatan_persen": 3.8,
+      "rasio_persaingan": "1 : 26",
+      "rasio_angka": 26,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Kajian diplomasi global, negosiasi multilateral, keamanan regional, ekonomi politik internasional, dan resolusi konflik.",
@@ -26275,31 +26298,11 @@ window.PTN_KEKETATAN_DATA = [
           "Foreign Correspondent"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UMY-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 130,
-      "peminat": 3420,
-      "riwayat_peminat": {
-        "2024": 3420,
-        "2023": 3230,
-        "2022": 3060
-      },
-      "keketatan_persen": 3.8,
-      "rasio_persaingan": "1 : 26",
-      "rasio_angka": 26,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "binus-teknik-informatika",
+    "kode_ilustratif": "ILU-BINUS-003",
     "nama_prodi": "Teknik Informatika",
     "nama_prodi_en": "Informatics / Computer Science",
     "jenjang": "S1",
@@ -26318,6 +26321,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://binus.ac.id",
     "ptn_spmb_url": "https://binus.ac.id/admissions",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 300,
+      "peminat": 7850,
+      "riwayat_peminat": {
+        "2024": 7850,
+        "2023": 7440,
+        "2022": 7060
+      },
+      "keketatan_persen": 3.82,
+      "rasio_persaingan": "1 : 26",
+      "rasio_angka": 26,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.5
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Studi komputasi modern, algoritma, rekayasa perangkat lunak, kecerdasan buatan, dan arsitektur sistem informasi berskala besar.",
@@ -26353,31 +26376,11 @@ window.PTN_KEKETATAN_DATA = [
           "Cybersecurity Analyst"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-BINUS-003",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 300,
-      "peminat": 7850,
-      "riwayat_peminat": {
-        "2024": 7850,
-        "2023": 7440,
-        "2022": 7060
-      },
-      "keketatan_persen": 3.82,
-      "rasio_persaingan": "1 : 26",
-      "rasio_angka": 26,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.5
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "telkom-manajemen",
+    "kode_ilustratif": "ILU-TELKOM-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -26396,43 +26399,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://telkomuniversity.ac.id",
     "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
-        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
-      },
-      "fokus": {
-        "id": [
-          "Manajemen Keuangan Korporasi",
-          "Manajemen Pemasaran Strategis",
-          "Manajemen SDM & Kepemimpinan",
-          "Manajemen Operasional"
-        ],
-        "en": [
-          "Corporate Financial Management",
-          "Strategic Marketing",
-          "HR Management & Leadership",
-          "Operational Management"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ],
-        "en": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-TELKOM-004",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 200,
@@ -26452,28 +26418,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "ums-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UMS",
-    "ptn_nama": "Universitas Muhammadiyah Surakarta",
-    "ptn_nama_en": "Muhammadiyah University of Surakarta",
-    "ptn_singkatan": "UMS",
-    "ptn_kota": "Surakarta",
-    "ptn_provinsi": "Jawa Tengah",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#2563EB",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://ums.ac.id",
-    "ptn_spmb_url": "https://pmb.ums.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -26509,8 +26454,29 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "ums-manajemen",
     "kode_ilustratif": "ILU-UMS-006",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMS",
+    "ptn_nama": "Universitas Muhammadiyah Surakarta",
+    "ptn_nama_en": "Muhammadiyah University of Surakarta",
+    "ptn_singkatan": "UMS",
+    "ptn_kota": "Surakarta",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ums.ac.id",
+    "ptn_spmb_url": "https://pmb.ums.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 150,
@@ -26530,10 +26496,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
+        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
+      },
+      "fokus": {
+        "id": [
+          "Manajemen Keuangan Korporasi",
+          "Manajemen Pemasaran Strategis",
+          "Manajemen SDM & Kepemimpinan",
+          "Manajemen Operasional"
+        ],
+        "en": [
+          "Corporate Financial Management",
+          "Strategic Marketing",
+          "HR Management & Leadership",
+          "Operational Management"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ],
+        "en": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ]
+      }
+    }
   },
   {
     "id": "telkom-sistem-informasi",
+    "kode_ilustratif": "ILU-TELKOM-005",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -26552,6 +26555,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://telkomuniversity.ac.id",
     "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 160,
+      "peminat": 4120,
+      "riwayat_peminat": {
+        "2024": 4120,
+        "2023": 3890,
+        "2022": 3690
+      },
+      "keketatan_persen": 3.88,
+      "rasio_persaingan": "1 : 26",
+      "rasio_angka": 26,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -26587,8 +26610,29 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TELKOM-005",
+    }
+  },
+  {
+    "id": "trisakti-ilmu-hukum",
+    "kode_ilustratif": "ILU-TRISAKTI-005",
+    "nama_prodi": "Ilmu Hukum",
+    "nama_prodi_en": "Law / Legal Studies",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "TRISAKTI",
+    "ptn_nama": "Universitas Trisakti",
+    "ptn_nama_en": "Trisakti University",
+    "ptn_singkatan": "TRISAKTI",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://trisakti.ac.id",
+    "ptn_spmb_url": "https://spmb.trisakti.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 160,
@@ -26608,28 +26652,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "trisakti-ilmu-hukum",
-    "nama_prodi": "Ilmu Hukum",
-    "nama_prodi_en": "Law / Legal Studies",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "TRISAKTI",
-    "ptn_nama": "Universitas Trisakti",
-    "ptn_nama_en": "Trisakti University",
-    "ptn_singkatan": "TRISAKTI",
-    "ptn_kota": "Jakarta Barat",
-    "ptn_provinsi": "DKI Jakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#0284C7",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://trisakti.ac.id",
-    "ptn_spmb_url": "https://spmb.trisakti.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -26665,31 +26688,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TRISAKTI-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 160,
-      "peminat": 4120,
-      "riwayat_peminat": {
-        "2024": 4120,
-        "2023": 3890,
-        "2022": 3690
-      },
-      "keketatan_persen": 3.88,
-      "rasio_persaingan": "1 : 26",
-      "rasio_angka": 26,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "trisakti-manajemen",
+    "kode_ilustratif": "ILU-TRISAKTI-006",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -26708,43 +26711,6 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://trisakti.ac.id",
     "ptn_spmb_url": "https://spmb.trisakti.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
-    "profil": {
-      "deskripsi": {
-        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
-        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
-      },
-      "fokus": {
-        "id": [
-          "Manajemen Keuangan Korporasi",
-          "Manajemen Pemasaran Strategis",
-          "Manajemen SDM & Kepemimpinan",
-          "Manajemen Operasional"
-        ],
-        "en": [
-          "Corporate Financial Management",
-          "Strategic Marketing",
-          "HR Management & Leadership",
-          "Operational Management"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ],
-        "en": [
-          "Management Consultant",
-          "Brand Manager",
-          "Financial Analyst",
-          "Operations Manager",
-          "Business Development Lead"
-        ]
-      }
-    },
-    "kode_ilustratif": "ILU-TRISAKTI-006",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 170,
@@ -26764,28 +26730,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "umy-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UMY",
-    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
-    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
-    "ptn_singkatan": "UMY",
-    "ptn_kota": "Bantul",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#CA8A04",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://umy.ac.id",
-    "ptn_spmb_url": "https://admisi.umy.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -26821,8 +26766,29 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "umy-manajemen",
     "kode_ilustratif": "ILU-UMY-006",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMY",
+    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
+    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
+    "ptn_singkatan": "UMY",
+    "ptn_kota": "Bantul",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#CA8A04",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umy.ac.id",
+    "ptn_spmb_url": "https://admisi.umy.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 150,
@@ -26842,28 +26808,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "uii-manajemen",
-    "nama_prodi": "Manajemen",
-    "nama_prodi_en": "Management",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UII",
-    "ptn_nama": "Universitas Islam Indonesia",
-    "ptn_nama_en": "Universitas Islam Indonesia",
-    "ptn_singkatan": "UII",
-    "ptn_kota": "Sleman",
-    "ptn_provinsi": "D.I. Yogyakarta",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1D4ED8",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://uii.ac.id",
-    "ptn_spmb_url": "https://pmb.uii.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -26899,8 +26844,29 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
+    }
+  },
+  {
+    "id": "uii-manajemen",
     "kode_ilustratif": "ILU-UII-005",
+    "nama_prodi": "Manajemen",
+    "nama_prodi_en": "Management",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UII",
+    "ptn_nama": "Universitas Islam Indonesia",
+    "ptn_nama_en": "Universitas Islam Indonesia",
+    "ptn_singkatan": "UII",
+    "ptn_kota": "Sleman",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1D4ED8",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://uii.ac.id",
+    "ptn_spmb_url": "https://pmb.uii.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 160,
@@ -26920,10 +26886,47 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
+        "en": "Strategic management of business organizations, financial decision-making, digital marketing, leadership, and entrepreneurial innovation."
+      },
+      "fokus": {
+        "id": [
+          "Manajemen Keuangan Korporasi",
+          "Manajemen Pemasaran Strategis",
+          "Manajemen SDM & Kepemimpinan",
+          "Manajemen Operasional"
+        ],
+        "en": [
+          "Corporate Financial Management",
+          "Strategic Marketing",
+          "HR Management & Leadership",
+          "Operational Management"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ],
+        "en": [
+          "Management Consultant",
+          "Brand Manager",
+          "Financial Analyst",
+          "Operations Manager",
+          "Business Development Lead"
+        ]
+      }
+    }
   },
   {
     "id": "uph-sistem-informasi",
+    "kode_ilustratif": "ILU-UPH-005",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -26942,6 +26945,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uph.edu",
     "ptn_spmb_url": "https://admission.uph.edu",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 80,
+      "peminat": 1980,
+      "riwayat_peminat": {
+        "2024": 1980,
+        "2023": 1870,
+        "2022": 1770
+      },
+      "keketatan_persen": 4.04,
+      "rasio_persaingan": "1 : 25",
+      "rasio_angka": 25,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.9
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -26977,8 +27000,29 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UPH-005",
+    }
+  },
+  {
+    "id": "petra-teknik-sipil",
+    "kode_ilustratif": "ILU-PETRA-005",
+    "nama_prodi": "Teknik Sipil",
+    "nama_prodi_en": "Civil Engineering",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "PETRA",
+    "ptn_nama": "Universitas Kristen Petra",
+    "ptn_nama_en": "Petra Christian University",
+    "ptn_singkatan": "PETRA",
+    "ptn_kota": "Surabaya",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E40AF",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://petra.ac.id",
+    "ptn_spmb_url": "https://admission.petra.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "mandiri": {
       "daya_tampung": 80,
@@ -26998,28 +27042,7 @@ window.PTN_KEKETATAN_DATA = [
     },
     "jalur": [
       "mandiri_ilustratif"
-    ]
-  },
-  {
-    "id": "petra-teknik-sipil",
-    "nama_prodi": "Teknik Sipil",
-    "nama_prodi_en": "Civil Engineering",
-    "jenjang": "S1",
-    "rumpun": "Saintek",
-    "ptn_id": "PETRA",
-    "ptn_nama": "Universitas Kristen Petra",
-    "ptn_nama_en": "Petra Christian University",
-    "ptn_singkatan": "PETRA",
-    "ptn_kota": "Surabaya",
-    "ptn_provinsi": "Jawa Timur",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTS",
-    "ptn_warna": "#1E40AF",
-    "ptn_klaster": "PTS (ilustratif)",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://petra.ac.id",
-    "ptn_spmb_url": "https://admission.petra.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -27053,31 +27076,11 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-PETRA-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 80,
-      "peminat": 1980,
-      "riwayat_peminat": {
-        "2024": 1980,
-        "2023": 1870,
-        "2022": 1770
-      },
-      "keketatan_persen": 4.04,
-      "rasio_persaingan": "1 : 25",
-      "rasio_angka": 25,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.9
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "uii-ilmu-hukum",
+    "kode_ilustratif": "ILU-UII-006",
     "nama_prodi": "Ilmu Hukum",
     "nama_prodi_en": "Law / Legal Studies",
     "jenjang": "S1",
@@ -27096,6 +27099,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://uii.ac.id",
     "ptn_spmb_url": "https://pmb.uii.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 180,
+      "peminat": 4350,
+      "riwayat_peminat": {
+        "2024": 4350,
+        "2023": 4110,
+        "2022": 3900
+      },
+      "keketatan_persen": 4.14,
+      "rasio_persaingan": "1 : 24",
+      "rasio_angka": 24,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.8
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Penguasaan sistem hukum nasional dan internasional, litigasi, kontrak bisnis, hukum perdata, pidana, dan tata negara.",
@@ -27131,31 +27154,11 @@ window.PTN_KEKETATAN_DATA = [
           "Public Policy Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UII-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 180,
-      "peminat": 4350,
-      "riwayat_peminat": {
-        "2024": 4350,
-        "2023": 4110,
-        "2022": 3900
-      },
-      "keketatan_persen": 4.14,
-      "rasio_persaingan": "1 : 24",
-      "rasio_angka": 24,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.8
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "telkom-teknik-industri",
+    "kode_ilustratif": "ILU-TELKOM-006",
     "nama_prodi": "Teknik Industri",
     "nama_prodi_en": "Industrial Engineering",
     "jenjang": "S1",
@@ -27174,6 +27177,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://telkomuniversity.ac.id",
     "ptn_spmb_url": "https://smb.telkomuniversity.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 3350,
+      "riwayat_peminat": {
+        "2024": 3350,
+        "2023": 3160,
+        "2022": 3000
+      },
+      "keketatan_persen": 4.18,
+      "rasio_persaingan": "1 : 24",
+      "rasio_angka": 24,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.0
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Optimalisasi sistem terintegrasi yang melibatkan manusia, mesin, material, informasi, dan energi untuk efisiensi produksi maksimal.",
@@ -27207,31 +27230,11 @@ window.PTN_KEKETATAN_DATA = [
           "Management Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-TELKOM-006",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 140,
-      "peminat": 3350,
-      "riwayat_peminat": {
-        "2024": 3350,
-        "2023": 3160,
-        "2022": 3000
-      },
-      "keketatan_persen": 4.18,
-      "rasio_persaingan": "1 : 24",
-      "rasio_angka": 24,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.0
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "binus-manajemen",
+    "kode_ilustratif": "ILU-BINUS-004",
     "nama_prodi": "Manajemen",
     "nama_prodi_en": "Management",
     "jenjang": "S1",
@@ -27250,6 +27253,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://binus.ac.id",
     "ptn_spmb_url": "https://binus.ac.id/admissions",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 260,
+      "peminat": 6120,
+      "riwayat_peminat": {
+        "2024": 6120,
+        "2023": 5790,
+        "2022": 5490
+      },
+      "keketatan_persen": 4.25,
+      "rasio_persaingan": "1 : 24",
+      "rasio_angka": 24,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.7
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Strategi pengelolaan organisasi bisnis, pengambilan keputusan finansial, pemasaran digital, kepemimpinan tim, dan inovasi kewirausahaan.",
@@ -27285,31 +27308,11 @@ window.PTN_KEKETATAN_DATA = [
           "Business Development Lead"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-BINUS-004",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 260,
-      "peminat": 6120,
-      "riwayat_peminat": {
-        "2024": 6120,
-        "2023": 5790,
-        "2022": 5490
-      },
-      "keketatan_persen": 4.25,
-      "rasio_persaingan": "1 : 24",
-      "rasio_angka": 24,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.7
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "binus-sistem-informasi",
+    "kode_ilustratif": "ILU-BINUS-005",
     "nama_prodi": "Sistem Informasi",
     "nama_prodi_en": "Information Systems",
     "jenjang": "S1",
@@ -27328,6 +27331,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://binus.ac.id",
     "ptn_spmb_url": "https://binus.ac.id/admissions",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 220,
+      "peminat": 5120,
+      "riwayat_peminat": {
+        "2024": 5120,
+        "2023": 4850,
+        "2022": 4600
+      },
+      "keketatan_persen": 4.3,
+      "rasio_persaingan": "1 : 23",
+      "rasio_angka": 23,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 5.6
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
@@ -27363,31 +27386,11 @@ window.PTN_KEKETATAN_DATA = [
           "Enterprise Architect"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-BINUS-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 220,
-      "peminat": 5120,
-      "riwayat_peminat": {
-        "2024": 5120,
-        "2023": 4850,
-        "2022": 4600
-      },
-      "keketatan_persen": 4.3,
-      "rasio_persaingan": "1 : 23",
-      "rasio_angka": 23,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 5.6
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   },
   {
     "id": "unpar-teknik-sipil",
+    "kode_ilustratif": "ILU-UNPAR-005",
     "nama_prodi": "Teknik Sipil",
     "nama_prodi_en": "Civil Engineering",
     "jenjang": "S1",
@@ -27406,6 +27409,26 @@ window.PTN_KEKETATAN_DATA = [
     "ptn_website": "https://unpar.ac.id",
     "ptn_spmb_url": "https://pmb.unpar.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 100,
+      "peminat": 2240,
+      "riwayat_peminat": {
+        "2024": 2240,
+        "2023": 2110,
+        "2022": 2000
+      },
+      "keketatan_persen": 4.46,
+      "rasio_persaingan": "1 : 22",
+      "rasio_angka": 22,
+      "kategori": "Ketat",
+      "kategori_en": "Competitive",
+      "badge_class": "badge-ketat",
+      "tren_pertumbuhan_persen": 6.2
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
     "profil": {
       "deskripsi": {
         "id": "Perencanaan, perancangan struktur, konstruksi, dan pemeliharaan infrastruktur transportasi, jembatan, gedung, dan rekayasa air.",
@@ -27439,27 +27462,6 @@ window.PTN_KEKETATAN_DATA = [
           "Infrastructure Consultant"
         ]
       }
-    },
-    "kode_ilustratif": "ILU-UNPAR-005",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "mandiri": {
-      "daya_tampung": 100,
-      "peminat": 2240,
-      "riwayat_peminat": {
-        "2024": 2240,
-        "2023": 2110,
-        "2022": 2000
-      },
-      "keketatan_persen": 4.46,
-      "rasio_persaingan": "1 : 22",
-      "rasio_angka": 22,
-      "kategori": "Ketat",
-      "kategori_en": "Competitive",
-      "badge_class": "badge-ketat",
-      "tren_pertumbuhan_persen": 6.2
-    },
-    "jalur": [
-      "mandiri_ilustratif"
-    ]
+    }
   }
 ];

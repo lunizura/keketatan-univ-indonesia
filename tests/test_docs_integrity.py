@@ -110,6 +110,36 @@ class TestDocumentationIntegrity(unittest.TestCase):
             self.assertIn("## 3.", content, f"Missing section 3 in {filename}")
             self.assertIn("| Program Studi", content, f"Missing prodi table in {filename}")
 
+    def test_honesty_and_ratio_wording_in_docs(self):
+        """Verify glossary, guides, and university docs avoid probability or unverified official claims."""
+        with open(os.path.join(GLOSSARY_DIR, "daya_tampung.md"), "r", encoding="utf-8") as f:
+            dt = f.read()
+        self.assertNotIn("peluang kelulusan akan semakin", dt)
+        self.assertIn("bukan probabilitas", dt)
+
+        with open(os.path.join(GLOSSARY_DIR, "keketatan_metrics.md"), "r", encoding="utf-8") as f:
+            km = f.read()
+        self.assertNotIn("merepresentasikan peluang satu orang pendaftar", km)
+        self.assertNotIn("Contoh Komputasi Kasus Nyata", km)
+        self.assertIn("bukan probabilitas kelulusan individu", km)
+
+        with open(os.path.join(GLOSSARY_DIR, "snbt_utbk_scoring.md"), "r", encoding="utf-8") as f:
+            utbk = f.read()
+        self.assertIn("tidak menerbitkan ambang batas", utbk)
+
+        for pts_doc in ("binus.md", "telkom.md"):
+            with open(os.path.join(UNIV_DIR, pts_doc), "r", encoding="utf-8") as f:
+                txt = f.read()
+            self.assertNotIn("Swasta Unggul", txt)
+            self.assertIn("PTS tidak ikut SNBP/SNBT", txt)
+
+        with open(os.path.join(UNIV_DIR, "ugm.md"), "r", encoding="utf-8") as f:
+            self.assertNotIn("8.200 daya tampung", f.read())
+        with open(os.path.join(UNIV_DIR, "ub.md"), "r", encoding="utf-8") as f:
+            ub_txt = f.read()
+            self.assertNotIn("60.000 hingga 75.000", ub_txt)
+            self.assertNotIn(">15.000 kursi", ub_txt)
+
     def test_zero_emoji_compliance_in_docs(self):
         """Verify strict zero-emoji compliance across all markdown documentation files."""
         for root, _, files in os.walk(DOCS_DIR):

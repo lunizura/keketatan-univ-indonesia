@@ -40,4 +40,4 @@ Algoritma sistem seleksi nasional menyeleksi kandidat berdasarkan urutan priorit
 | **Dua Prodi Berbeda PTN** | PTN di luar provinsi sekolah | PTN di dalam provinsi sekolah | Sah (Memenuhi syarat minimal 1 PTN lokal) |
 | **Dua Prodi Satu PTN** | PTN di dalam provinsi sekolah | PTN di dalam provinsi sekolah | Sah |
 | **Satu Prodi Tunggal** | PTN di provinsi mana pun se-Indonesia | Tidak memilih prodi kedua | Sah |
-| **Pelanggaran Regulasi** | PTN di luar provinsi sekolah | PTN di luar provinsi sekolah lain | **Gugur Administrasi** |
+| **Pelanggaran Regulasi** | PTN di luar provinsi sekolah | PTN di luar provinsi sekolah (satu PTN atau beda PTN) | **Gugur Administrasi** |
