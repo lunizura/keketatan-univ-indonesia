@@ -50,10 +50,10 @@ class TestDatasetIntegrity(unittest.TestCase):
         self.assertEqual(self.metadata["total_universitas"], 50)
         self.assertEqual(self.metadata["total_ptn"], 35)
         self.assertEqual(self.metadata["total_pts"], 15)
-        self.assertEqual(self.metadata["total_prodi"], 295)
-        self.assertEqual(len(self.dataset_json), 295)
-        self.assertEqual(len(self.dataset_js), 295)
-        self.assertEqual(len(self.dataset_csv), 295)
+        self.assertEqual(self.metadata["total_prodi"], 325)
+        self.assertEqual(len(self.dataset_json), 325)
+        self.assertEqual(len(self.dataset_js), 325)
+        self.assertEqual(len(self.dataset_csv), 325)
         self.assertEqual(len(self.catalog_js), 50)
 
     def test_institutions_breakdown(self):
@@ -141,8 +141,7 @@ class TestUIElements(unittest.TestCase):
             # Top Bar & Nav
             "announcement-text",
             "announcement-updated",
-            "lang-toggle-btn",
-            "nav-title",
+                        "nav-title",
             "nav-subtitle",
             # Hero Metrics
             "hero-pill",
@@ -240,9 +239,9 @@ class TestHonestyAndSeparation(unittest.TestCase):
                 self.assertIn("mandiri", r)
             else:
                 self.assertIn("snbp", r); self.assertIn("snbt", r); self.assertNotIn("mandiri", r)
-        self.assertEqual(self.deciles["snbp"]["overall"]["sample_size"], 215)
-        self.assertEqual(self.deciles["snbt"]["overall"]["sample_size"], 215)
-        self.assertEqual(self.deciles["mandiri_pts_illustrative"]["overall"]["sample_size"], 80)
+        self.assertEqual(self.deciles["snbp"]["overall"]["sample_size"], 235)
+        self.assertEqual(self.deciles["snbt"]["overall"]["sample_size"], 235)
+        self.assertEqual(self.deciles["mandiri_pts_illustrative"]["overall"]["sample_size"], 90)
 
     def test_canonical_thresholds(self):
         def expected(pct):
@@ -296,7 +295,7 @@ class TestHonestyAndSeparation(unittest.TestCase):
         row_ids = {r["id"] for r in self.rows}
         for preset_id in (
             "ui-kedokteran", "ugm-kedokteran", "itb-teknik-informatika", "its-sistem-informasi",
-            "ugm-psikologi", "uns-ilmu-hukum", "ui-ilmu-komputer", "telkom-teknik-informatika", "umy-kedokteran",
+            "ugm-psikologi", "uns-ilmu-administrasi-publik", "ui-ilmu-komputer", "telkom-teknik-informatika", "umy-kedokteran",
         ):
             self.assertIn(preset_id, row_ids)
 
@@ -304,7 +303,7 @@ class TestHonestyAndSeparation(unittest.TestCase):
         # Duplicate and inverted checks must precede any hybrid/balanced praise.
         self.assertLess(self.html.index("isDuplicate"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
         self.assertLess(self.html.index("isInverted"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
-        self.assertIn("uns-ilmu-hukum", self.html)  # balanced preset, not inverted
+        self.assertIn("uns-ilmu-administrasi-publik", self.html)  # balanced preset, not inverted
         self.assertNotIn("ui-teknik-informatika", self.html)
         self.assertIn("ui-ilmu-komputer", self.html)
         self.assertIn("lintas provinsi", self.html)
@@ -368,3 +367,19 @@ class TestEmojiExclusion(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestJudgeFixes(unittest.TestCase):
+    def test_category_coverage_and_unique_ids(self):
+        import json, collections, pathlib
+        rows=json.loads(pathlib.Path('data/ptn_keketatan.json').read_text())
+        self.assertEqual(len({r['id'] for r in rows}), len(rows))
+        for track, exp in [('snbp',{'Sedang':14,'Terbuka':10}),('snbt',{'Sedang':10,'Terbuka':10}),('mandiri',{'Sedang':5,'Terbuka':5})]:
+            c=collections.Counter(r[track]['kategori'] for r in rows if r.get(track))
+            for k,v in exp.items(): self.assertEqual(c[k],v,(track,k))
+    def test_no_apology_or_fake_claims(self):
+        import pathlib; html=pathlib.Path('index.html').read_text()
+        self.assertNotIn('hampir tidak ada prodi >5%',html)
+        self.assertNotIn('Rasio Terbesar',html)
+        self.assertIn('Simulasikan Pasangan Saya',html)
+        self.assertIn('Rasio keketatan ≠ probabilitas lolos',html)

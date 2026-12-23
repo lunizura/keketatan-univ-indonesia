@@ -1,16 +1,16 @@
 # Prototype Indeks Keketatan Perguruan Tinggi Indonesia - Dataset Ilustratif (Bukan Resmi)
 ### Illustrative Benchmark Dataset (v1 Prototype) - NOT official SNPMB data
 
-> **Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi.** Semua angka daya tampung/peminat di repositori ini adalah contoh sintetis/benchmark untuk demonstrasi antarmuka dan simulator. Angka ini **bukan** data BPPP/SNPMB, **bukan** kompilasi portal resmi, dan tidak boleh dipakai untuk keputusan pendaftaran nyata. Verifikasi angka resmi di https://snpmb.id dan portal penerimaan kampus. SNBP/SNBT hanya untuk PTN (215 prodi ilustratif); 15 PTS (80 prodi) hanya ditampilkan terpisah sebagai contoh jalur mandiri ilustratif karena PTS tidak ikut SNBP/SNBT.
+> **Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi.** Semua angka daya tampung/peminat di repositori ini adalah contoh sintetis/benchmark untuk demonstrasi antarmuka dan simulator. Angka ini **bukan** data BPPP/SNPMB, **bukan** kompilasi portal resmi, dan tidak boleh dipakai untuk keputusan pendaftaran nyata. Verifikasi angka resmi di https://snpmb.id dan portal penerimaan kampus. SNBP/SNBT hanya untuk PTN (235 prodi ilustratif); 15 PTS (90 prodi) hanya ditampilkan terpisah sebagai contoh jalur mandiri ilustratif karena PTS tidak ikut SNBP/SNBT.
 
 [![CI](https://github.com/lunizura/keketatan-univ-indonesia/actions/workflows/ci.yml/badge.svg)](https://github.com/lunizura/keketatan-univ-indonesia/actions)
-[![Dataset](https://img.shields.io/badge/Dataset-295%20Prodi-blue.svg)](data/ptn_keketatan.json)
+[![Dataset](https://img.shields.io/badge/Dataset-325%20Prodi-blue.svg)](data/ptn_keketatan.json)
 [![Universities](https://img.shields.io/badge/Universitas-50%20(35%20PTN%20%2B%2015%20PTS)-emerald.svg)](data/metadata.json)
 [![Regions](https://img.shields.io/badge/Wilayah-5%20Region%20Nusantara-purple.svg)](data/metadata.json)
 [![Contributing](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
-[![Bilingual](https://img.shields.io/badge/Languages-ID%20%7C%20EN-gray.svg)](https://lunizura.github.io/keketatan-univ-indonesia/)
+[![Bahasa](https://img.shields.io/badge/Bahasa-Indonesia-gray.svg)](https://lunizura.github.io/keketatan-univ-indonesia/)
 [![Live Explorer](https://img.shields.io/badge/Live%20Explorer-GitHub%20Pages-38bdf8)](https://lunizura.github.io/keketatan-univ-indonesia/)
 
 **[Buka Simulasi & Indeks Keketatan (Live Demo) ->](https://lunizura.github.io/keketatan-univ-indonesia/)**
@@ -175,7 +175,7 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
    - Menampilkan 50 jurusan teratas dalam dataset ilustratif. SNBP/SNBT: PTN saja; PTS hanya pada tab Mandiri PTS (Ilustratif).
    - Filter dinamis berdasarkan:
      - Jalur seleksi (SNBT vs SNBP).
-     - Rumpun keilmuan (Saintek vs Soshum).
+     - Rumpun keilmuan (Sains & Teknologi vs Sosial & Humaniora; bukan jalur seleksi SNBT).
      - Jalur menentukan tipe: SNBP/SNBT = PTN saja, Mandiri = PTS saja.
      - Wilayah geografis (Semua, Jawa, Sumatera, Kalimantan, Sulawesi, Bali-Nusa Tenggara).
    - Lencana status visual PTN/PTS dan tag wilayah untuk setiap baris data.
@@ -197,14 +197,14 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
    - Modal detail dengan riwayat peminat ilustratif (IPB Kedokteran hanya 2024; tidak ada riwayat 2022-2023), kurikulum inti, prospek karir, serta tautan portal penerimaan institusi.
 
 5. **Dukungan Dwibahasa Penuh:**
-   - Beralih label antarmuka utama antara Bahasa Indonesia dan English (sebagian teks simulator/filter tetap Bahasa Indonesia) dengan sinkronisasi parameter URL (`?lang=en` atau `?lang=id`).
+   - Antarmuka Bahasa Indonesia penuh untuk siswa Kelas 12 (tanpa campuran EN/ID).
 
 ---
 
 ### 6. Struktur Berkas & Data Terbuka (Open Data)
 
 Dataset disediakan secara terbuka dan terstandardisasi dalam beberapa format:
-- `data/ptn_keketatan.json`: Dataset ilustratif 295 prodi (215 PTN SNBP/SNBT ilustratif + 80 PTS mandiri ilustratif, tanpa field snbp/snbt untuk PTS). Kode adalah `kode_ilustratif` unik, bukan kode prodi resmi.
+- `data/ptn_keketatan.json`: Dataset ilustratif 325 prodi (235 PTN SNBP/SNBT ilustratif + 90 PTS mandiri ilustratif, tanpa field snbp/snbt untuk PTS). Kode adalah `kode_ilustratif` unik, bukan kode prodi resmi.
 - `data/ptn_keketatan.js`: Format JavaScript runtime siap pakai untuk antarmuka web statis.
 - `data/ptn_keketatan.csv`: Format tabular CSV untuk analisis statistik, Google Sheets, dan pandas.
 - `data/selectivity_deciles.json`: Desil ilustratif SNBP/SNBT khusus PTN, plus desil mandiri PTS terpisah.
@@ -273,7 +273,7 @@ The illustrative dataset covers 50 institutions across 5 geographical zones. Acc
 - **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under independent-admission illustrative data.
 - **Choice Portfolio Simulator:** Detects duplicate choices, inverted or equally selective backups (including PTN+PTS; equal is not a safety net, balanced requires the backup to be strictly less selective), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2, and its output card is labelled as separate independent PTS admission.
 - **Directory:** Illustrative applicant history (IPB Medicine 2024 only) and links to university admission portals.
-- **Partial English Support:** Key interface strings localized between Indonesian and English with synchronized URL parameters (`?lang=en` or `?lang=id`); simulator, filters, and detail modal remain primarily Indonesian.
+- **Language:** Indonesian-only interface for Kelas 12 students; no partial EN/ID mix.
 - **Open Data Distribution:** Machine-readable datasets exported in JSON and CSV for researchers, educators, and prospective applicants.
 
 ---
@@ -295,3 +295,8 @@ The interactive platform (`index.html`) implements institutional data-journalism
 - **License:** Code and illustrative dataset under the [MIT License](LICENSE). The dataset contains no official admissions data.
 
 > **Unofficial / tidak resmi:** not affiliated with any university or SNPMB. All figures are illustrative; always verify on the official portal before applying.
+
+
+## AI disclosure & evaluation honesty
+
+AI assistance was used for code, synthetic illustrative data generation, copy editing, and demo voiceover. No real Kelas 12 user testing has been done yet. Any S1–S5 persona table is **Synthetic Edge-Case Scenarios (Not User Testing)** — simulated walkthroughs, not participants, quotes, or validation. The prototype **demonstrates** a lightweight pair-calibration check to test with real students; it does not prove effectiveness.

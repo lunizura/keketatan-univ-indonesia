@@ -20366,6 +20366,1866 @@
     }
   },
   {
+    "id": "uns-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNS-009",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNS",
+    "ptn_nama": "Universitas Sebelas Maret",
+    "ptn_nama_en": "Sebelas Maret University",
+    "ptn_singkatan": "UNS",
+    "ptn_kota": "Surakarta",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://uns.ac.id",
+    "ptn_spmb_url": "https://spmb.uns.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 55,
+      "peminat": 774,
+      "riwayat_peminat": {
+        "2024": 774,
+        "2023": 727,
+        "2022": 688
+      },
+      "keketatan_persen": 7.11,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.5
+    },
+    "snbt": {
+      "daya_tampung": 95,
+      "peminat": 1319,
+      "riwayat_peminat": {
+        "2024": 1319,
+        "2023": 1239,
+        "2022": 1173
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.5
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "uny-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNY-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNY",
+    "ptn_nama": "Universitas Negeri Yogyakarta",
+    "ptn_nama_en": "Yogyakarta State University",
+    "ptn_singkatan": "UNY",
+    "ptn_kota": "Yogyakarta",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://uny.ac.id",
+    "ptn_spmb_url": "https://pmb.uny.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 58,
+      "peminat": 816,
+      "riwayat_peminat": {
+        "2024": 816,
+        "2023": 767,
+        "2022": 726
+      },
+      "keketatan_persen": 7.11,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "snbt": {
+      "daya_tampung": 99,
+      "peminat": 1375,
+      "riwayat_peminat": {
+        "2024": 1375,
+        "2023": 1292,
+        "2022": 1223
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unnes-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNNES-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNNES",
+    "ptn_nama": "Universitas Negeri Semarang",
+    "ptn_nama_en": "Semarang State University",
+    "ptn_singkatan": "UNNES",
+    "ptn_kota": "Semarang",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#EAB308",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unnes.ac.id",
+    "ptn_spmb_url": "https://spmb.unnes.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 61,
+      "peminat": 859,
+      "riwayat_peminat": {
+        "2024": 859,
+        "2023": 807,
+        "2022": 764
+      },
+      "keketatan_persen": 7.1,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "snbt": {
+      "daya_tampung": 103,
+      "peminat": 1430,
+      "riwayat_peminat": {
+        "2024": 1430,
+        "2023": 1344,
+        "2022": 1272
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "um-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UM-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UM",
+    "ptn_nama": "Universitas Negeri Malang",
+    "ptn_nama_en": "State University of Malang",
+    "ptn_singkatan": "UM",
+    "ptn_kota": "Malang",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#1D4ED8",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://um.ac.id",
+    "ptn_spmb_url": "https://seleksi.um.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 64,
+      "peminat": 901,
+      "riwayat_peminat": {
+        "2024": 901,
+        "2023": 846,
+        "2022": 801
+      },
+      "keketatan_persen": 7.1,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.5
+    },
+    "snbt": {
+      "daya_tampung": 107,
+      "peminat": 1486,
+      "riwayat_peminat": {
+        "2024": 1486,
+        "2023": 1396,
+        "2022": 1322
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unp-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNP-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNP",
+    "ptn_nama": "Universitas Negeri Padang",
+    "ptn_nama_en": "Padang State University",
+    "ptn_singkatan": "UNP",
+    "ptn_kota": "Padang",
+    "ptn_provinsi": "Sumatera Barat",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#E11D48",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unp.ac.id",
+    "ptn_spmb_url": "https://spmb.unp.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 67,
+      "peminat": 943,
+      "riwayat_peminat": {
+        "2024": 943,
+        "2023": 886,
+        "2022": 839
+      },
+      "keketatan_persen": 7.1,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "snbt": {
+      "daya_tampung": 111,
+      "peminat": 1541,
+      "riwayat_peminat": {
+        "2024": 1541,
+        "2023": 1448,
+        "2022": 1371
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unri-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNRI-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNRI",
+    "ptn_nama": "Universitas Riau",
+    "ptn_nama_en": "Riau University",
+    "ptn_singkatan": "UNRI",
+    "ptn_kota": "Pekanbaru",
+    "ptn_provinsi": "Riau",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#0D9488",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unri.ac.id",
+    "ptn_spmb_url": "https://um.unri.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 70,
+      "peminat": 985,
+      "riwayat_peminat": {
+        "2024": 985,
+        "2023": 925,
+        "2022": 876
+      },
+      "keketatan_persen": 7.11,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.5
+    },
+    "snbt": {
+      "daya_tampung": 115,
+      "peminat": 1597,
+      "riwayat_peminat": {
+        "2024": 1597,
+        "2023": 1501,
+        "2022": 1421
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "untan-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNTAN-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNTAN",
+    "ptn_nama": "Universitas Tanjungpura",
+    "ptn_nama_en": "Tanjungpura University",
+    "ptn_singkatan": "UNTAN",
+    "ptn_kota": "Pontianak",
+    "ptn_provinsi": "Kalimantan Barat",
+    "ptn_wilayah": "Kalimantan",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#16A34A",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://untan.ac.id",
+    "ptn_spmb_url": "https://scmb.untan.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 73,
+      "peminat": 1028,
+      "riwayat_peminat": {
+        "2024": 1028,
+        "2023": 966,
+        "2022": 914
+      },
+      "keketatan_persen": 7.1,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "snbt": {
+      "daya_tampung": 119,
+      "peminat": 1652,
+      "riwayat_peminat": {
+        "2024": 1652,
+        "2023": 1552,
+        "2022": 1470
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unmul-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNMUL-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNMUL",
+    "ptn_nama": "Universitas Mulawarman",
+    "ptn_nama_en": "Mulawarman University",
+    "ptn_singkatan": "UNMUL",
+    "ptn_kota": "Samarinda",
+    "ptn_provinsi": "Kalimantan Timur",
+    "ptn_wilayah": "Kalimantan",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unmul.ac.id",
+    "ptn_spmb_url": "https://spmb.unmul.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 76,
+      "peminat": 1070,
+      "riwayat_peminat": {
+        "2024": 1070,
+        "2023": 1005,
+        "2022": 952
+      },
+      "keketatan_persen": 7.1,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.5
+    },
+    "snbt": {
+      "daya_tampung": 123,
+      "peminat": 1708,
+      "riwayat_peminat": {
+        "2024": 1708,
+        "2023": 1605,
+        "2022": 1520
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unsrat-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNSRAT-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNSRAT",
+    "ptn_nama": "Universitas Sam Ratulangi",
+    "ptn_nama_en": "Sam Ratulangi University",
+    "ptn_singkatan": "UNSRAT",
+    "ptn_kota": "Manado",
+    "ptn_provinsi": "Sulawesi Utara",
+    "ptn_wilayah": "Sulawesi",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unsrat.ac.id",
+    "ptn_spmb_url": "https://pmb.unsrat.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 79,
+      "peminat": 1112,
+      "riwayat_peminat": {
+        "2024": 1112,
+        "2023": 1045,
+        "2022": 989
+      },
+      "keketatan_persen": 7.1,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "snbt": {
+      "daya_tampung": 127,
+      "peminat": 1763,
+      "riwayat_peminat": {
+        "2024": 1763,
+        "2023": 1657,
+        "2022": 1569
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unram-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNRAM-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNRAM",
+    "ptn_nama": "Universitas Mataram",
+    "ptn_nama_en": "University of Mataram",
+    "ptn_singkatan": "UNRAM",
+    "ptn_kota": "Mataram",
+    "ptn_provinsi": "Nusa Tenggara Barat",
+    "ptn_wilayah": "Bali-Nusa Tenggara",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unram.ac.id",
+    "ptn_spmb_url": "https://pmb.unram.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 82,
+      "peminat": 1154,
+      "riwayat_peminat": {
+        "2024": 1154,
+        "2023": 1084,
+        "2022": 1027
+      },
+      "keketatan_persen": 7.11,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.5
+    },
+    "snbt": {
+      "daya_tampung": 131,
+      "peminat": 1819,
+      "riwayat_peminat": {
+        "2024": 1819,
+        "2023": 1709,
+        "2022": 1618
+      },
+      "keketatan_persen": 7.2,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "upnvjt-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UPNVJT-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UPNVJT",
+    "ptn_nama": "UPN Veteran Jawa Timur",
+    "ptn_nama_en": "UPN Veteran East Java",
+    "ptn_singkatan": "UPNVJT",
+    "ptn_kota": "Surabaya",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#166534",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://upnjatim.ac.id",
+    "ptn_spmb_url": "https://simaba.upnjatim.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 58,
+      "peminat": 420,
+      "riwayat_peminat": {
+        "2024": 420,
+        "2023": 399,
+        "2022": 378
+      },
+      "keketatan_persen": 13.81,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "snbt": {
+      "daya_tampung": 99,
+      "peminat": 702,
+      "riwayat_peminat": {
+        "2024": 702,
+        "2023": 666,
+        "2022": 631
+      },
+      "keketatan_persen": 14.1,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ulm-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-ULM-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "ULM",
+    "ptn_nama": "Universitas Lambung Mangkurat",
+    "ptn_nama_en": "Lambung Mangkurat University",
+    "ptn_singkatan": "ULM",
+    "ptn_kota": "Banjarmasin",
+    "ptn_provinsi": "Kalimantan Selatan",
+    "ptn_wilayah": "Kalimantan",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#EAB308",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ulm.ac.id",
+    "ptn_spmb_url": "https://admisi.ulm.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 67,
+      "peminat": 485,
+      "riwayat_peminat": {
+        "2024": 485,
+        "2023": 460,
+        "2022": 436
+      },
+      "keketatan_persen": 13.81,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "snbt": {
+      "daya_tampung": 111,
+      "peminat": 787,
+      "riwayat_peminat": {
+        "2024": 787,
+        "2023": 747,
+        "2022": 708
+      },
+      "keketatan_persen": 14.1,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "usu-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-USU-007",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "USU",
+    "ptn_nama": "Universitas Sumatera Utara",
+    "ptn_nama_en": "University of North Sumatra",
+    "ptn_singkatan": "USU",
+    "ptn_kota": "Medan",
+    "ptn_provinsi": "Sumatera Utara",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#16A34A",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://usu.ac.id",
+    "ptn_spmb_url": "https://penerimaan.usu.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 82,
+      "peminat": 594,
+      "riwayat_peminat": {
+        "2024": 594,
+        "2023": 564,
+        "2022": 534
+      },
+      "keketatan_persen": 13.8,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "snbt": {
+      "daya_tampung": 131,
+      "peminat": 929,
+      "riwayat_peminat": {
+        "2024": 929,
+        "2023": 882,
+        "2022": 836
+      },
+      "keketatan_persen": 14.1,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unila-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNILA-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNILA",
+    "ptn_nama": "Universitas Lampung",
+    "ptn_nama_en": "Lampung University",
+    "ptn_singkatan": "UNILA",
+    "ptn_kota": "Bandar Lampung",
+    "ptn_provinsi": "Lampung",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unila.ac.id",
+    "ptn_spmb_url": "https://simanila.unila.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 61,
+      "peminat": 442,
+      "riwayat_peminat": {
+        "2024": 442,
+        "2023": 419,
+        "2022": 397
+      },
+      "keketatan_persen": 13.8,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.5
+    },
+    "snbt": {
+      "daya_tampung": 103,
+      "peminat": 730,
+      "riwayat_peminat": {
+        "2024": 730,
+        "2023": 693,
+        "2022": 657
+      },
+      "keketatan_persen": 14.11,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unhas-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNHAS-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNHAS",
+    "ptn_nama": "Universitas Hasanuddin",
+    "ptn_nama_en": "Hasanuddin University",
+    "ptn_singkatan": "UNHAS",
+    "ptn_kota": "Makassar",
+    "ptn_provinsi": "Sulawesi Selatan",
+    "ptn_wilayah": "Sulawesi",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#DC2626",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unhas.ac.id",
+    "ptn_spmb_url": "https://regpmb.unhas.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 70,
+      "peminat": 507,
+      "riwayat_peminat": {
+        "2024": 507,
+        "2023": 481,
+        "2022": 456
+      },
+      "keketatan_persen": 13.81,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "snbt": {
+      "daya_tampung": 115,
+      "peminat": 815,
+      "riwayat_peminat": {
+        "2024": 815,
+        "2023": 774,
+        "2022": 733
+      },
+      "keketatan_persen": 14.11,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "usk-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-USK-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "USK",
+    "ptn_nama": "Universitas Syiah Kuala",
+    "ptn_nama_en": "Syiah Kuala University",
+    "ptn_singkatan": "USK",
+    "ptn_kota": "Banda Aceh",
+    "ptn_provinsi": "Aceh",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#F59E0B",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://usk.ac.id",
+    "ptn_spmb_url": "https://penerimaan.usk.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 76,
+      "peminat": 550,
+      "riwayat_peminat": {
+        "2024": 550,
+        "2023": 522,
+        "2022": 495
+      },
+      "keketatan_persen": 13.82,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "snbt": {
+      "daya_tampung": 123,
+      "peminat": 872,
+      "riwayat_peminat": {
+        "2024": 872,
+        "2023": 828,
+        "2022": 784
+      },
+      "keketatan_persen": 14.11,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unand-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNAND-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNAND",
+    "ptn_nama": "Universitas Andalas",
+    "ptn_nama_en": "Andalas University",
+    "ptn_singkatan": "UNAND",
+    "ptn_kota": "Padang",
+    "ptn_provinsi": "Sumatera Barat",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#15803D",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unand.ac.id",
+    "ptn_spmb_url": "https://pmb.unand.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 79,
+      "peminat": 572,
+      "riwayat_peminat": {
+        "2024": 572,
+        "2023": 543,
+        "2022": 514
+      },
+      "keketatan_persen": 13.81,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "snbt": {
+      "daya_tampung": 127,
+      "peminat": 900,
+      "riwayat_peminat": {
+        "2024": 900,
+        "2023": 855,
+        "2022": 810
+      },
+      "keketatan_persen": 14.11,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "untirta-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNTIRTA-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNTIRTA",
+    "ptn_nama": "Universitas Sultan Ageng Tirtayasa",
+    "ptn_nama_en": "Sultan Ageng Tirtayasa University",
+    "ptn_singkatan": "UNTIRTA",
+    "ptn_kota": "Serang",
+    "ptn_provinsi": "Banten",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#B45309",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://untirta.ac.id",
+    "ptn_spmb_url": "https://spmb.untirta.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 55,
+      "peminat": 398,
+      "riwayat_peminat": {
+        "2024": 398,
+        "2023": 378,
+        "2022": 358
+      },
+      "keketatan_persen": 13.82,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "snbt": {
+      "daya_tampung": 95,
+      "peminat": 673,
+      "riwayat_peminat": {
+        "2024": 673,
+        "2023": 639,
+        "2022": 605
+      },
+      "keketatan_persen": 14.12,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unsri-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNSRI-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNSRI",
+    "ptn_nama": "Universitas Sriwijaya",
+    "ptn_nama_en": "Sriwijaya University",
+    "ptn_singkatan": "UNSRI",
+    "ptn_kota": "Palembang / Indralaya",
+    "ptn_provinsi": "Sumatera Selatan",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#D97706",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unsri.ac.id",
+    "ptn_spmb_url": "https://usm.unsri.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 64,
+      "peminat": 463,
+      "riwayat_peminat": {
+        "2024": 463,
+        "2023": 439,
+        "2022": 416
+      },
+      "keketatan_persen": 13.82,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.5
+    },
+    "snbt": {
+      "daya_tampung": 107,
+      "peminat": 758,
+      "riwayat_peminat": {
+        "2024": 758,
+        "2023": 720,
+        "2022": 682
+      },
+      "keketatan_persen": 14.12,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unud-ilmu-administrasi-publik",
+    "kode_ilustratif": "ILU-UNUD-006",
+    "nama_prodi": "Ilmu Administrasi Publik",
+    "nama_prodi_en": "Public Administration",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNUD",
+    "ptn_nama": "Universitas Udayana",
+    "ptn_nama_en": "Udayana University",
+    "ptn_singkatan": "UNUD",
+    "ptn_kota": "Badung / Denpasar",
+    "ptn_provinsi": "Bali",
+    "ptn_wilayah": "Bali-Nusa Tenggara",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#9333EA",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unud.ac.id",
+    "ptn_spmb_url": "https://utbk.unud.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 73,
+      "peminat": 528,
+      "riwayat_peminat": {
+        "2024": 528,
+        "2023": 501,
+        "2022": 475
+      },
+      "keketatan_persen": 13.83,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "snbt": {
+      "daya_tampung": 119,
+      "peminat": 843,
+      "riwayat_peminat": {
+        "2024": 843,
+        "2023": 800,
+        "2022": 758
+      },
+      "keketatan_persen": 14.12,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
+        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+      },
+      "fokus": {
+        "id": [
+          "Analisis Kebijakan Publik",
+          "Manajemen Organisasi Sektor Publik",
+          "E-Government & Inovasi Layanan",
+          "Keuangan Publik"
+        ],
+        "en": [
+          "Public Policy Analysis",
+          "Public Sector Management",
+          "E-Government & Service Innovation",
+          "Public Finance"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Analis Kebijakan Publik",
+          "Aparatur Sipil Negara (ASN)",
+          "Konsultan Tata Kelola",
+          "Program Officer NGO/LSM"
+        ],
+        "en": [
+          "Public Policy Analyst",
+          "Civil Service Officer",
+          "Governance Consultant",
+          "NGO Program Officer"
+        ]
+      }
+    }
+  },
+  {
     "id": "uii-kedokteran",
     "kode_ilustratif": "ILU-UII-001",
     "nama_prodi": "Kedokteran",
@@ -26581,6 +28441,786 @@
           "Construction Project Manager",
           "Geotechnical Specialist",
           "Infrastructure Consultant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ums-akuntansi",
+    "kode_ilustratif": "ILU-UMS-007",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMS",
+    "ptn_nama": "Universitas Muhammadiyah Surakarta",
+    "ptn_nama_en": "Muhammadiyah University of Surakarta",
+    "ptn_singkatan": "UMS",
+    "ptn_kota": "Surakarta",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ums.ac.id",
+    "ptn_spmb_url": "https://pmb.ums.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 1486,
+      "riwayat_peminat": {
+        "2024": 1486,
+        "2023": 1396,
+        "2022": 1322
+      },
+      "keketatan_persen": 7.4,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "usd-sistem-informasi",
+    "kode_ilustratif": "ILU-USD-006",
+    "nama_prodi": "Sistem Informasi",
+    "nama_prodi_en": "Information Systems",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "USD",
+    "ptn_nama": "Universitas Sanata Dharma",
+    "ptn_nama_en": "Sanata Dharma University",
+    "ptn_singkatan": "USD",
+    "ptn_kota": "Sleman / Yogyakarta",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#047857",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://usd.ac.id",
+    "ptn_spmb_url": "https://pmb.usd.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 120,
+      "peminat": 1621,
+      "riwayat_peminat": {
+        "2024": 1621,
+        "2023": 1523,
+        "2022": 1442
+      },
+      "keketatan_persen": 7.4,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
+        "en": "Integration of information technology with business strategy, enterprise IT governance, requirements engineering, and business data analytics."
+      },
+      "fokus": {
+        "id": [
+          "Analisis & Perancangan Sistem",
+          "Enterprise Resource Planning",
+          "Manajemen Basis Data",
+          "Business Intelligence"
+        ],
+        "en": [
+          "Systems Analysis & Design",
+          "Enterprise Resource Planning",
+          "Database Management",
+          "Business Intelligence"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Product Manager",
+          "Business Analyst",
+          "IT Consultant",
+          "Database Administrator",
+          "Enterprise Architect"
+        ],
+        "en": [
+          "Product Manager",
+          "Business Analyst",
+          "IT Consultant",
+          "Database Administrator",
+          "Enterprise Architect"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mercu-akuntansi",
+    "kode_ilustratif": "ILU-MERCU-006",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "MERCU",
+    "ptn_nama": "Universitas Mercu Buana",
+    "ptn_nama_en": "Mercu Buana University",
+    "ptn_singkatan": "MERCU",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://mercubuana.ac.id",
+    "ptn_spmb_url": "https://pendaftaran.mercubuana.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 130,
+      "peminat": 1756,
+      "riwayat_peminat": {
+        "2024": 1756,
+        "2023": 1650,
+        "2022": 1562
+      },
+      "keketatan_persen": 7.4,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "untar-sistem-informasi",
+    "kode_ilustratif": "ILU-UNTAR-006",
+    "nama_prodi": "Sistem Informasi",
+    "nama_prodi_en": "Information Systems",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNTAR",
+    "ptn_nama": "Universitas Tarumanagara",
+    "ptn_nama_en": "Tarumanagara University",
+    "ptn_singkatan": "UNTAR",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#B91C1C",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://untar.ac.id",
+    "ptn_spmb_url": "https://admisi.untar.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 1891,
+      "riwayat_peminat": {
+        "2024": 1891,
+        "2023": 1777,
+        "2022": 1682
+      },
+      "keketatan_persen": 7.4,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Integrasi teknologi informasi dengan strategi bisnis, tata kelola TI perusahaan, rekayasa kebutuhan, dan analisis data bisnis.",
+        "en": "Integration of information technology with business strategy, enterprise IT governance, requirements engineering, and business data analytics."
+      },
+      "fokus": {
+        "id": [
+          "Analisis & Perancangan Sistem",
+          "Enterprise Resource Planning",
+          "Manajemen Basis Data",
+          "Business Intelligence"
+        ],
+        "en": [
+          "Systems Analysis & Design",
+          "Enterprise Resource Planning",
+          "Database Management",
+          "Business Intelligence"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Product Manager",
+          "Business Analyst",
+          "IT Consultant",
+          "Database Administrator",
+          "Enterprise Architect"
+        ],
+        "en": [
+          "Product Manager",
+          "Business Analyst",
+          "IT Consultant",
+          "Database Administrator",
+          "Enterprise Architect"
+        ]
+      }
+    }
+  },
+  {
+    "id": "petra-akuntansi",
+    "kode_ilustratif": "ILU-PETRA-006",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "PETRA",
+    "ptn_nama": "Universitas Kristen Petra",
+    "ptn_nama_en": "Petra Christian University",
+    "ptn_singkatan": "PETRA",
+    "ptn_kota": "Surabaya",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E40AF",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://petra.ac.id",
+    "ptn_spmb_url": "https://admission.petra.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 150,
+      "peminat": 2027,
+      "riwayat_peminat": {
+        "2024": 2027,
+        "2023": 1905,
+        "2022": 1804
+      },
+      "keketatan_persen": 7.4,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 6.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "uii-akuntansi",
+    "kode_ilustratif": "ILU-UII-007",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UII",
+    "ptn_nama": "Universitas Islam Indonesia",
+    "ptn_nama_en": "Universitas Islam Indonesia",
+    "ptn_singkatan": "UII",
+    "ptn_kota": "Sleman",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1D4ED8",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://uii.ac.id",
+    "ptn_spmb_url": "https://pmb.uii.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 110,
+      "peminat": 758,
+      "riwayat_peminat": {
+        "2024": 758,
+        "2023": 720,
+        "2022": 682
+      },
+      "keketatan_persen": 14.51,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "umy-akuntansi",
+    "kode_ilustratif": "ILU-UMY-007",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UMY",
+    "ptn_nama": "Universitas Muhammadiyah Yogyakarta",
+    "ptn_nama_en": "Muhammadiyah University of Yogyakarta",
+    "ptn_singkatan": "UMY",
+    "ptn_kota": "Bantul",
+    "ptn_provinsi": "D.I. Yogyakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#CA8A04",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://umy.ac.id",
+    "ptn_spmb_url": "https://admisi.umy.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 120,
+      "peminat": 827,
+      "riwayat_peminat": {
+        "2024": 827,
+        "2023": 785,
+        "2022": 744
+      },
+      "keketatan_persen": 14.51,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.4
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "atmajaya-akuntansi",
+    "kode_ilustratif": "ILU-ATMAJAYA-006",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "ATMAJAYA",
+    "ptn_nama": "Unika Atma Jaya",
+    "ptn_nama_en": "Atma Jaya Catholic University of Indonesia",
+    "ptn_singkatan": "ATMAJAYA",
+    "ptn_kota": "Jakarta Selatan",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#1E3A8A",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://atmajaya.ac.id",
+    "ptn_spmb_url": "https://pmb.atmajaya.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 130,
+      "peminat": 896,
+      "riwayat_peminat": {
+        "2024": 896,
+        "2023": 851,
+        "2022": 806
+      },
+      "keketatan_persen": 14.51,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "trisakti-akuntansi",
+    "kode_ilustratif": "ILU-TRISAKTI-007",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "TRISAKTI",
+    "ptn_nama": "Universitas Trisakti",
+    "ptn_nama_en": "Trisakti University",
+    "ptn_singkatan": "TRISAKTI",
+    "ptn_kota": "Jakarta Barat",
+    "ptn_provinsi": "DKI Jakarta",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://trisakti.ac.id",
+    "ptn_spmb_url": "https://spmb.trisakti.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 140,
+      "peminat": 965,
+      "riwayat_peminat": {
+        "2024": 965,
+        "2023": 916,
+        "2022": 868
+      },
+      "keketatan_persen": 14.51,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unpar-akuntansi",
+    "kode_ilustratif": "ILU-UNPAR-006",
+    "nama_prodi": "Akuntansi",
+    "nama_prodi_en": "Accounting",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNPAR",
+    "ptn_nama": "Universitas Katolik Parahyangan",
+    "ptn_nama_en": "Parahyangan Catholic University",
+    "ptn_singkatan": "UNPAR",
+    "ptn_kota": "Bandung",
+    "ptn_provinsi": "Jawa Barat",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTS",
+    "ptn_warna": "#0369A1",
+    "ptn_klaster": "PTS (ilustratif)",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unpar.ac.id",
+    "ptn_spmb_url": "https://pmb.unpar.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "mandiri": {
+      "daya_tampung": 150,
+      "peminat": 1034,
+      "riwayat_peminat": {
+        "2024": 1034,
+        "2023": 982,
+        "2022": 930
+      },
+      "keketatan_persen": 14.51,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 5.3
+    },
+    "jalur": [
+      "mandiri_ilustratif"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Pelaporan keuangan berstandar IFRS/PSAK, audit independen, akuntansi manajemen, perpajakan strategis, dan sistem informasi akuntansi.",
+        "en": "Financial reporting adhering to IFRS standards, independent audit, management accounting, strategic tax, and accounting information systems."
+      },
+      "fokus": {
+        "id": [
+          "Akuntansi Keuangan & IFRS",
+          "Auditing & Asurans",
+          "Perpajakan Korporasi",
+          "Akuntansi Manajemen & Biaya"
+        ],
+        "en": [
+          "Financial Accounting & IFRS",
+          "Auditing & Assurance",
+          "Corporate Taxation",
+          "Management & Cost Accounting"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Auditor Big Four",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Akuntan Publik (CPA)"
+        ],
+        "en": [
+          "Big Four Auditor",
+          "Financial Controller",
+          "Tax Specialist",
+          "Internal Auditor",
+          "Certified Public Accountant"
         ]
       }
     }

@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prototype Keketatan Universitas Indonesia - Dataset Ilustratif (Bukan Resmi)</title>
-  <meta name="description" content="Prototype simulator strategi pilihan SNBP/SNBT dengan Illustrative Benchmark Dataset (v1 Prototype): data ilustratif, bukan resmi, bukan data SNPMB. Verifikasi angka resmi di snpmb.id.">
+  <meta name="description" content="Prototype simulator strategi pilihan SNBP/SNBT dengan Dataset Ilustratif (Prototype v1): data ilustratif, bukan resmi, bukan data SNPMB. Verifikasi angka resmi di snpmb.id.">
   <meta name="keywords" content="keketatan ptn, keketatan pts, top 50 universitas indonesia, snbp, snbt, spmb, daya tampung ptn, peminat snbt, kalkulator snbt, ui, itb, ugm, binus, telkom university">
   <meta name="author" content="izu">
 
@@ -192,13 +192,7 @@
         <span id="announcement-text" class="font-medium tracking-wide">Dataset Ilustratif (v1 Prototype) - data ilustratif, BUKAN resmi &bull; 35 PTN (SNBP/SNBT) &bull; 15 PTS (mandiri, terpisah)</span>
       </div>
       <div class="flex items-center space-x-4">
-        <span class="text-slate-400 font-mono-num hidden md:inline" id="announcement-updated">Relabel kejujuran data: 15 Desember 2026</span>
-        <button id="lang-toggle-btn" type="button" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition shadow-inner font-mono text-xs focus:outline-none focus:ring-2 focus:ring-sky-400" title="Ganti Bahasa / Switch Language" aria-label="Ganti bahasa antarmuka (ID/EN)">
-          <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
-          <span id="lang-label-id" class="font-bold text-sky-400">ID</span>
-          <span class="text-slate-600">/</span>
-          <span id="lang-label-en" class="font-normal text-slate-400">EN</span>
-        </button>
+        <span class="text-slate-400 font-mono-num hidden md:inline" id="announcement-updated">Pembaruan data ilustratif: 23 Desember 2026</span>
       </div>
     </div>
   </header>
@@ -246,14 +240,18 @@
       <div class="max-w-3xl mb-8">
         <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/10 text-sky-300 border border-sky-400/20 mb-3.5 backdrop-blur-sm">
           <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
-          <span id="hero-pill">Illustrative Benchmark Dataset (v1 Prototype)</span>
+          <span id="hero-pill">Dataset Ilustratif (Prototype v1)</span>
         </div>
         <h2 id="hero-title" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Simulator Pilihan SNBP/SNBT (Prototype, Data Ilustratif)
         </h2>
         <p id="hero-desc" class="mt-3.5 text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
-          Semua angka di situs ini adalah data ilustratif untuk demonstrasi antarmuka dan simulator - BUKAN data resmi SNPMB dan tidak boleh dipakai untuk keputusan pendaftaran nyata. SNBP/SNBT hanya untuk PTN; PTS ditampilkan terpisah sebagai contoh jalur mandiri. Angka resmi: snpmb.id.
+          Pilih Pilihan 1 &amp; Pilihan 2 — cek apakah pasanganmu punya jaring pengaman, bukan cuma dua kampus impian yang sama-sama sangat ketat. Semua angka di situs ini data ilustratif, BUKAN data resmi SNPMB. Rasio keketatan ≠ probabilitas lolos. SNBP/SNBT hanya untuk PTN; PTS terpisah sebagai jalur mandiri. Angka resmi: snpmb.id.
         </p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <button type="button" onclick="switchTab('simulator');document.getElementById('section-simulator').scrollIntoView({behavior:'smooth'})" class="px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-extrabold text-sm shadow-lg transition">Simulasikan Pasangan Saya</button>
+          <a href="#section-leaderboard" onclick="switchTab('leaderboard')" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm transition">Lihat Peringkat Ilustratif</a>
+        </div>
       </div>
 
       <!-- Observatory Key Metric Tiles -->
@@ -271,17 +269,17 @@
         <div class="p-4 sm:p-5 rounded-2xl bg-slate-800/60 backdrop-blur-md border border-slate-700/60 shadow-lg">
           <p id="stat-prodi-lbl" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Program Studi</p>
           <div class="mt-2 flex items-baseline space-x-2.5">
-            <span class="text-3xl sm:text-4xl font-extrabold text-sky-400 font-mono-num" id="stat-prodi-val">295</span>
-            <span class="text-xs text-slate-300">Jurusan Favorit</span>
+            <span class="text-3xl sm:text-4xl font-extrabold text-sky-400 font-mono-num" id="stat-prodi-val">325</span>
+            <span class="text-xs text-slate-300">program ilustratif</span>
           </div>
-          <div class="mt-2 text-[11px] text-slate-400">215 prodi PTN + 80 prodi PTS ilustratif</div>
+          <div class="mt-2 text-[11px] text-slate-400">235 prodi PTN + 90 prodi PTS ilustratif</div>
         </div>
 
         <div class="p-4 sm:p-5 rounded-2xl bg-slate-800/60 backdrop-blur-md border border-slate-700/60 shadow-lg">
           <p id="stat-extreme-lbl" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Cakupan Wilayah</p>
           <div class="mt-2 flex items-baseline space-x-2.5">
             <span class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono-num" id="stat-extreme-val">5</span>
-            <span class="text-xs text-emerald-300 font-medium" id="stat-extreme-sub">Zona Nusantara</span>
+            <span class="text-xs text-emerald-300 font-medium" id="stat-extreme-sub">wilayah</span>
           </div>
           <div class="mt-2 text-[11px] text-slate-400">Jawa, Sumatera, Kalimantan, Sulawesi, Bali-NT</div>
         </div>
@@ -399,8 +397,8 @@
 
           <select id="lb-rumpun-select" aria-label="Filter rumpun ilmu pada peringkat" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
             <option value="ALL">Semua Rumpun</option>
-            <option value="Saintek">Saintek (IPA)</option>
-            <option value="Soshum">Soshum (IPS)</option>
+            <option value="Saintek">Sains & Teknologi</option>
+            <option value="Soshum">Sosial & Humaniora</option>
           </select>
         </div>
       </div>
@@ -474,6 +472,7 @@
       <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-5">
         <div>
           <h3 id="sim-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">Simulator Portofolio Pilihan 1 &amp; Pilihan 2</h3>
+          <p class="mt-3 p-3 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 text-xs sm:text-sm font-semibold">Rasio keketatan ≠ probabilitas lolos. Persentase lebih kecil = lebih ketat; persentase lebih besar = lebih longgar. Ini data ilustratif, bukan peluang diterima.</p>
           <p id="sim-subtitle" class="text-xs sm:text-sm text-slate-600 mt-1">Data ilustratif bukan resmi. Pasangan Pilihan 1 + Pilihan 2 SNBP/SNBT hanya berisi PTN. PTS adalah pendaftaran mandiri terpisah di luar pasangan seleksi nasional, bukan Pilihan 2 SNBP/SNBT. Catatan SNBT: aturan jumlah pilihan dapat berubah per tahun (pernah hingga 4 pilihan) - cek ketentuan resmi tahun berjalan; simulator ini memodelkan 2 pilihan utama.</p>
         </div>
 
@@ -487,7 +486,7 @@
             Informatika &amp; SI (ITB + ITS) &bull; Ambisius
           </button>
           <button type="button" onclick="applySimPreset('balanced')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition shadow-xs">
-            Psikologi + Hukum (UGM + UNS) &bull; Seimbang
+            Psikologi UGM + Administrasi Publik UNS (Sedang) &bull; Seimbang
           </button>
           <button type="button" onclick="applySimPreset('hybrid_it')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-purple-50 text-purple-700 border border-purple-200 hover:bg-purple-100 transition shadow-xs">
             Ilmu Komputer UI (SNBT) + Informatika TELKOM (mandiri PTS, terpisah)
@@ -532,6 +531,7 @@
               <label id="sim-lbl-p2-prodi" for="sim-p2-prodi" class="block text-xs font-bold text-slate-700 mb-1.5">Program Studi:</label>
               <select id="sim-p2-prodi" onchange="runSimulation()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 shadow-sm focus:ring-2 focus:ring-sky-500"></select>
             </div>
+            <p class="p-3 rounded-xl bg-purple-50 border border-purple-200 text-purple-950 text-xs leading-relaxed"><strong>PTS bukan Pilihan 2 SNBP/SNBT.</strong> Kalau kamu memilih PTS di sini, itu pendaftaran mandiri terpisah — kamu tetap butuh Pilihan 2 PTN untuk pasangan SNBP/SNBT.</p>
             <div id="sim-p2-preview" class="p-3.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-600 shadow-xs">
               <!-- Dynamically populated summary -->
             </div>
@@ -615,8 +615,8 @@
             <label id="dir-lbl-rumpun" for="dir-rumpun-select" class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">Rumpun Ilmu:</label>
             <select id="dir-rumpun-select" onchange="renderDirectory()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-medium bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 shadow-xs">
               <option value="ALL">Semua Rumpun</option>
-              <option value="Saintek">Saintek (IPA)</option>
-              <option value="Soshum">Soshum (IPS)</option>
+              <option value="Saintek">Sains & Teknologi</option>
+              <option value="Soshum">Sosial & Humaniora</option>
             </select>
           </div>
 
@@ -676,7 +676,7 @@
             <h4 class="text-base font-bold text-white tracking-wide">Unduh Dataset Ilustratif (Prototype, Bukan Resmi)</h4>
           </div>
           <p class="text-xs text-slate-300 mt-1.5 leading-relaxed max-w-2xl">
-            Dataset ilustratif (v1 Prototype), bukan data resmi: 215 prodi PTN dengan field SNBP/SNBT ilustratif dan 80 prodi PTS dengan field mandiri ilustratif terpisah. Jangan dipakai untuk keputusan pendaftaran; verifikasi di snpmb.id.
+            Dataset ilustratif (v1 Prototype), bukan data resmi: 235 prodi PTN dengan field SNBP/SNBT ilustratif dan 90 prodi PTS dengan field mandiri ilustratif terpisah. Jangan dipakai untuk keputusan pendaftaran; verifikasi di snpmb.id.
           </p>
         </div>
         <div class="flex items-center space-x-2.5 shrink-0">
@@ -807,7 +807,7 @@
   <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-600 mt-auto">
     <div class="max-w-7xl mx-auto px-4 space-y-2">
-      <p id="footer-source"><strong>Illustrative Benchmark Dataset (v1 Prototype)</strong> - data ilustratif, bukan resmi, bukan data BPPP/SNPMB. Verifikasi angka resmi di <a class="underline font-medium" href="https://snpmb.id" target="_blank" rel="noopener noreferrer">snpmb.id</a>.</p>
+      <p id="footer-source"><strong>Dataset Ilustratif (Prototype v1)</strong> - data ilustratif, bukan resmi, bukan data BPPP/SNPMB. Verifikasi angka resmi di <a class="underline font-medium" href="https://snpmb.id" target="_blank" rel="noopener noreferrer">snpmb.id</a>.</p>
       <p class="text-slate-600"><span id="footer-license">Kode berlisensi MIT. Dataset ilustratif ini adalah materi prototype orisinal dan tidak memuat data penerimaan resmi.</span></p>
       <p class="text-slate-600">Situs tidak resmi / unofficial - bukan afiliasi universitas atau SNPMB. Jangan gunakan angka ilustratif ini untuk keputusan pendaftaran nyata.</p>
     </div>
@@ -886,12 +886,12 @@
     const I18N = {
       id: {
         announcement_text: "Dataset Ilustratif (v1 Prototype) - data ilustratif, BUKAN resmi • 35 PTN (SNBP/SNBT) • 15 PTS (mandiri, terpisah)",
-        announcement_updated: "Relabel kejujuran data: 15 Desember 2026",
+        announcement_updated: "Pembaruan data ilustratif: 23 Desember 2026",
         nav_title: "Prototype Indeks Keketatan Kampus Indonesia",
         nav_subtitle: "Simulator strategi dengan data ilustratif bukan resmi - verifikasi di snpmb.id",
-        hero_pill: "Illustrative Benchmark Dataset (v1 Prototype)",
+        hero_pill: "Dataset Ilustratif (Prototype v1)",
         hero_title: "Simulator Pilihan SNBP/SNBT (Prototype, Data Ilustratif)",
-        hero_desc: "Semua angka adalah data ilustratif untuk demonstrasi - BUKAN data resmi SNPMB dan tidak boleh dipakai untuk keputusan pendaftaran nyata. SNBP/SNBT hanya untuk PTN; PTS terpisah sebagai contoh mandiri. Angka resmi: snpmb.id.",
+        hero_desc: "Pilih Pilihan 1 & Pilihan 2 — cek apakah pasanganmu punya jaring pengaman, bukan cuma dua kampus impian yang sama-sama sangat ketat. Semua angka data ilustratif, BUKAN resmi SNPMB. Rasio keketatan ≠ probabilitas lolos. SNBP/SNBT hanya PTN; PTS terpisah mandiri. Angka resmi: snpmb.id.",
         stat_ptn_lbl: "Cakupan Kampus",
         stat_prodi_lbl: "Total Program Studi",
         stat_extreme_lbl: "Cakupan Wilayah",
@@ -917,11 +917,11 @@
         risk_terbuka: "Terbuka"
       },
       en: {
-        announcement_text: "Illustrative Benchmark Dataset (v1 Prototype) - illustrative data, NOT official • 35 PTN (SNBP/SNBT) • 15 PTS (independent, separate)",
+        announcement_text: "Dataset Ilustratif (Prototype v1) - illustrative data, NOT official • 35 PTN (SNBP/SNBT) • 15 PTS (independent, separate)",
         announcement_updated: "Honesty relabel: December 15, 2026",
         nav_title: "Indonesian University Selectivity Prototype",
         nav_subtitle: "Strategy simulator with illustrative, non-official data - verify at snpmb.id",
-        hero_pill: "Illustrative Benchmark Dataset (v1 Prototype)",
+        hero_pill: "Dataset Ilustratif (Prototype v1)",
         hero_title: "SNBP/SNBT Choice Simulator (Prototype, Illustrative Data)",
         hero_desc: "All figures are illustrative demonstration data - NOT official SNPMB data and not for real application decisions. SNBP/SNBT are PTN-only; PTS appears separately as independent-admission examples. Official figures: snpmb.id.",
         stat_ptn_lbl: "Top Universities",
@@ -951,7 +951,7 @@
     };
 
     // State
-    let currentLang = localStorage.getItem('ptn_sel_lang') || 'id';
+    let currentLang = 'id'; // Bahasa Indonesia only: clean single-language UI for Kelas 12 users
     let currentTab = 'leaderboard';
     let ptnData = window.PTN_KEKETATAN_DATA || [];
     let ptnCatalog = window.PTN_CATALOG || {};
@@ -984,8 +984,8 @@
       localStorage.setItem('ptn_sel_lang', lang);
       const t = I18N[lang];
 
-      document.getElementById('lang-label-id').className = lang === 'id' ? "font-bold text-sky-400" : "font-normal text-slate-400";
-      document.getElementById('lang-label-en').className = lang === 'en' ? "font-bold text-sky-400" : "font-normal text-slate-400";
+      
+      
 
       document.getElementById('announcement-text').textContent = t.announcement_text;
       document.getElementById('announcement-updated').textContent = t.announcement_updated;
@@ -1021,12 +1021,6 @@
       if (currentTab === 'simulator') runSimulation();
       if (currentTab === 'directory') renderDirectory();
     }
-
-    document.getElementById('lang-toggle-btn').addEventListener('click', () => {
-      const nextLang = currentLang === 'id' ? 'en' : 'id';
-      applyLanguage(nextLang);
-      syncUrl();
-    });
 
     function switchTab(tab) {
       if (!['leaderboard', 'compare', 'simulator', 'directory'].includes(tab)) tab = 'leaderboard';
@@ -1103,8 +1097,8 @@
       
       tbody.innerHTML = top50.map((item, idx) => {
         const m = trackData(item, lbTrack);
-        const prodiTitle = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
-        const katTitle = currentLang === 'en' ? m.kategori_en : m.kategori;
+        const prodiTitle = item.nama_prodi;
+        const katTitle = m.kategori;
 
         let rankBadge = `${idx + 1}`;
         if (idx === 0) rankBadge = `<span class="inline-flex items-center justify-center w-7 h-7 rounded-xl rank-medal-1 font-extrabold text-xs">1</span>`;
@@ -1141,7 +1135,7 @@
             </td>
             <td class="p-3.5">
               <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">
-                ${escapeHtml(item.rumpun)}
+                ${item.rumpun === 'Saintek' ? 'Sains & Teknologi' : 'Sosial & Humaniora'}
               </span>
             </td>
             <td class="p-3.5 text-right font-mono-num font-semibold text-slate-700">${escapeHtml(m.daya_tampung)}</td>
@@ -1219,13 +1213,13 @@
             <div>
               <div class="flex items-center space-x-2">
                 <h4 class="text-xl font-extrabold text-slate-900 tracking-tight">${escapeHtml(selectedName)}</h4>
-                <span class="px-2.5 py-0.5 rounded text-xs font-semibold ${matched[0]?.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(matched[0]?.rumpun)}</span>
+                <span class="px-2.5 py-0.5 rounded text-xs font-semibold ${matched[0]?.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${matched[0]?.rumpun === 'Saintek' ? 'Sains & Teknologi' : 'Sosial & Humaniora'}</span>
               </div>
               <p class="text-xs text-slate-500 mt-1">Tersedia di ${escapeHtml(matched.length)} perguruan tinggi pada jalur ini (data ilustratif) &bull; ${compTrack === 'mandiri' ? 'Mandiri PTS (Ilustratif, terpisah dari SNBP/SNBT)' : 'Jalur ' + compTrack.toUpperCase() + ' (PTN saja)'}</p>
             </div>
             <div class="flex items-center space-x-2 flex-wrap gap-y-1.5 text-xs">
               <span class="px-3 py-1 rounded-lg font-bold badge-sangat-ketat">Paling Ketat: ${escapeHtml(matched[0].ptn_singkatan)} (${escapeHtml(trackData(matched[0], compTrack).keketatan_persen)}%)</span>
-              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Rasio Terbesar (ilustratif): ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(trackData(matched[matched.length - 1], compTrack).keketatan_persen)}%)</span>
+              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Paling Longgar (ilustratif): ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(trackData(matched[matched.length - 1], compTrack).keketatan_persen)}%)</span>
             </div>
           </div>
 
@@ -1234,7 +1228,7 @@
               const m = trackData(item, compTrack);
               const ptn = ptnCatalog[item.ptn_id];
               const pctWidth = Math.max(12, Math.round((m.peminat / maxPeminat) * 100));
-              const kat = currentLang === 'en' ? m.kategori_en : m.kategori;
+              const kat = m.kategori;
 
               return `
                 <div tabindex="0" role="button" data-prodi-id="${escapeHtml(item.id)}" class="p-4 sm:p-5 rounded-2xl border border-slate-200 hover:border-sky-400 hover:shadow-md transition cursor-pointer bg-slate-50/40 group">
@@ -1313,7 +1307,7 @@
       const selProdi = document.getElementById(`sim-p${choiceNum}-prodi`);
 
       selProdi.innerHTML = prodiList.map(p => {
-        return `<option value="${escapeHtml(p.id)}">${escapeHtml(p.nama_prodi)} (${escapeHtml(p.rumpun)})</option>`;
+        return `<option value="${escapeHtml(p.id)}">${escapeHtml(p.nama_prodi)} (${p.rumpun === 'Saintek' ? 'Sains & Teknologi' : 'Sosial & Humaniora'})</option>`;
       }).join('');
 
       runSimulation();
@@ -1343,7 +1337,7 @@
 
         document.getElementById('sim-p2-ptn').value = 'UNS';
         updateSimProdiOptions(2);
-        document.getElementById('sim-p2-prodi').value = 'uns-ilmu-hukum';
+        document.getElementById('sim-p2-prodi').value = 'uns-ilmu-administrasi-publik';
       } else if (preset === 'hybrid_it') {
         document.getElementById('sim-p1-ptn').value = 'UI';
         updateSimProdiOptions(1);
@@ -1405,7 +1399,7 @@
       let statusBorderColor = "border-emerald-500";
       let statusBgBadge = "bg-emerald-100 text-emerald-800";
       let statusTitle = "Urutan Tidak Terbalik (Berdasarkan Data Ilustratif)";
-      let statusDesc = "Kombinasi pilihan Anda memiliki struktur portofolio yang baik. Pilihan 1 menargetkan prodi prioritas, sementara cadangan lebih longgar secara ketat dalam rasio ilustratif ini (bukan probabilitas lolos).";
+      let statusDesc = "Kombinasi pilihan Anda memiliki struktur portofolio yang baik. Pilihan 1 menargetkan prodi prioritas, sementara Pilihan 2 lebih longgar daripada Pilihan 1 dalam rasio ilustratif ini (bukan probabilitas lolos).";
       let recommendations = [];
 
       const isHybrid = (p1.ptn_tipe === 'PTN' && p2.ptn_tipe === 'PTS');
@@ -1442,8 +1436,8 @@
           ? `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) sama ketatnya dengan Pilihan 1 (${m1.keketatan_persen}%) dalam dataset ilustratif ini, jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.')
           : `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) lebih ketat daripada Pilihan 1 (${m1.keketatan_persen}%), jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.');
         recommendations.push(isEqualSelectivity
-          ? "Pilih cadangan yang keketatan ilustratifnya lebih longgar secara ketat (persentase lebih besar, bukan sama) daripada Pilihan 1; menukar urutan saja tidak cukup bila persentasenya sama."
-          : "Tukar urutan atau pilih cadangan yang keketatan ilustratifnya lebih longgar secara ketat (persentase lebih besar, bukan sama) daripada Pilihan 1.");
+          ? "Pilih cadangan yang keketatan ilustratifnya lebih longgar (persentase lebih besar, bukan sama) daripada Pilihan 1; menukar urutan saja tidak cukup bila persentasenya sama."
+          : "Tukar urutan atau pilih cadangan yang keketatan ilustratifnya lebih longgar (persentase lebih besar, bukan sama) daripada Pilihan 1.");
         if (isHybrid) recommendations.push("PTS tetap pendaftaran mandiri terpisah di luar pasangan SNBP/SNBT, apa pun urutannya.");
       }
       // Case 2: Hybrid PTN + separate PTS independent admission
@@ -1452,8 +1446,8 @@
         statusBgBadge = "bg-purple-100 text-purple-800";
         statusTitle = "PTN (SNBP/SNBT) + PTS Mandiri Terpisah";
         statusDesc = `Pilihan 1 di ${p1.ptn_singkatan} (PTN) adalah bagian dari pasangan ${simTrack.toUpperCase()}. ${p2.ptn_singkatan} (PTS) BUKAN Pilihan 2 ${simTrack.toUpperCase()}: PTS tidak ikut SNBP/SNBT, jadi ini pendaftaran mandiri terpisah dengan jadwal dan biaya sendiri (angka ilustratif).`;
-        recommendations.push("Jika memakai cadangan PTS, daftar lewat jalur mandiri " + p2.ptn_singkatan + " secara terpisah; tidak ada garansi kepastian studi.");
-        recommendations.push("Fokus belajar intensif UTBK untuk memaksimalkan skor bagi Pilihan 1 di " + p1.ptn_singkatan + " (rasio ilustratif ini bukan probabilitas lolos).");
+        recommendations.push("Jika memakai cadangan PTS, daftar lewat jalur mandiri " + p2.ptn_singkatan + " secara terpisah; jalur mandiri tidak menjamin diterima.");
+        recommendations.push("Fokus persiapan jalur " + simTrack.toUpperCase() + " untuk Pilihan 1 di " + p1.ptn_singkatan + " (rasio ilustratif ini bukan probabilitas lolos).");
         recommendations.push("Pantau jadwal pengumuman agar pembayaran uang muka / daftar ulang di PTS dapat diselaraskan dengan hasil seleksi.");
       }
       // Case 3: Extreme Risk (Both < 2.5%)
@@ -1461,18 +1455,29 @@
         statusBorderColor = "border-rose-500";
         statusBgBadge = "bg-rose-100 text-rose-800";
         statusTitle = "Risiko Ekstrem: Kedua Pilihan Sangat Ketat (High Risk Portfolio)";
-        statusDesc = "Kedua jurusan yang Anda pilih berada pada zona persaingan puncak nasional (< 2.5% atau rasio di atas 1:40). Jika nilai tidak mencapai persentil teratas, ada risiko tinggi gugur di kedua pilihan.";
+        statusDesc = "Kedua jurusan yang Anda pilih berada pada zona persaingan puncak nasional (< 2.5% atau rasio di atas 1:40). Keduanya sangat ketat dalam data ilustratif ini, jadi pasangan ini tidak punya jaring pengaman. Ingat: rasio keketatan ≠ probabilitas lolos.";
         recommendations.push("Pertahankan Pilihan 1 untuk memperjuangkan prodi impian Anda.");
-        recommendations.push("Pertimbangkan Pilihan 2 PTN yang relatif lebih longgar dalam dataset ilustratif ini (misalnya mendekati 4-5%; hampir tidak ada prodi >5% di dataset prototype ini, jadi jangan mengejar ambang >5% di sini - cek data resmi untuk pilihan nyata).");
+        recommendations.push("Coba Pilihan 2 PTN kategori Sedang (>5–10%) atau Terbuka (>10%) dalam dataset ilustratif ini sebagai jaring pengaman, lalu cek data resmi untuk pilihan nyata.");
       }
       // Case 4: Balanced
       else {
         statusBorderColor = "border-emerald-500";
         statusBgBadge = "bg-emerald-100 text-emerald-800";
-        statusTitle = "Urutan Tidak Terbalik (Berdasarkan Data Ilustratif)";
-        statusDesc = "Urutan tidak terbalik dalam dataset ilustratif ini: cadangan lebih longgar secara ketat daripada Pilihan 1 (persentase lebih besar). Ini rasio ilustratif, bukan probabilitas lolos.";
-        recommendations.push("Fokus maksimalkan persiapan skor UTBK atau bobot portofolio prestasi Anda.");
-        recommendations.push("Pastikan linieritas mata pelajaran pendukung tetap terpenuhi untuk kedua jurusan.");
+        if (m2.keketatan_persen > 5) {
+          statusTitle = "Seimbang: Pilihan 2 Jadi Jaring Pengaman (Data Ilustratif)";
+          statusDesc = "Pilihan 2 lebih longgar daripada Pilihan 1 dan masuk kategori Sedang/Terbuka (>5%) dalam dataset ilustratif ini. Rasio keketatan ≠ probabilitas lolos.";
+        } else {
+          statusBorderColor = "border-amber-500";
+          statusBgBadge = "bg-amber-100 text-amber-800";
+          statusTitle = "Urutan Tidak Terbalik, Tapi Cadangan Masih Ketat";
+          statusDesc = "Pilihan 2 lebih longgar daripada Pilihan 1, tetapi masih kategori Ketat (≤5%), jadi belum jadi jaring pengaman Sedang/Terbuka. Rasio keketatan ≠ probabilitas lolos.";
+        }
+        if (m1.keketatan_persen > 10) recommendations.push("Pilihan 1 sendiri sudah kategori Terbuka (>10%) dalam data ilustratif ini; pertimbangkan apakah target impianmu bisa lebih ambisius.");
+        if (simTrack === 'snbp') {
+          recommendations.push("Untuk SNBP, pastikan linieritas mata pelajaran pendukung dan aturan provinsi pilihan terpenuhi; cek ketentuan resmi di snpmb.id.");
+        } else {
+          recommendations.push("Untuk SNBT, fokus persiapan UTBK; SNBT dapat mengizinkan hingga 4 pilihan bila menggabungkan program akademik dan vokasi, sedangkan simulator ini menilai 2 pilihan utama.");
+        }
       }
 
       recommendations.push(...extraNotes);
@@ -1589,8 +1594,8 @@
       const grid = document.getElementById('dir-grid-container');
       grid.innerHTML = filtered.map(item => {
         const m = primaryData(item);
-        const prodiName = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
-        const kat = currentLang === 'en' ? m.kategori_en : m.kategori;
+        const prodiName = item.nama_prodi;
+        const kat = m.kategori;
 
         return `
           <div tabindex="0" role="button" data-prodi-id="${escapeHtml(item.id)}" class="bg-white rounded-2xl border border-slate-200 hover:border-sky-400 hover:shadow-lg transition p-5 flex flex-col justify-between group cursor-pointer">
@@ -1616,7 +1621,7 @@
               <p class="text-xs text-slate-500 mt-1">${escapeHtml(item.ptn_nama)} &bull; ${escapeHtml(item.ptn_kota)}</p>
 
               <div class="mt-3.5 flex items-center space-x-1.5 flex-wrap gap-y-1">
-                <span class="px-2.5 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(item.rumpun)}</span>
+                <span class="px-2.5 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${item.rumpun === 'Saintek' ? 'Sains & Teknologi' : 'Sosial & Humaniora'}</span>
                 <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-slate-100 text-slate-600 border border-slate-200">Akreditasi: belum diverifikasi</span>
               </div>
             </div>
@@ -1637,7 +1642,7 @@
       const tbody = document.getElementById('dir-table-body');
       tbody.innerHTML = filtered.map((item, idx) => {
         const m = primaryData(item);
-        const prodiName = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
+        const prodiName = item.nama_prodi;
 
         return `
           <tr tabindex="0" data-prodi-id="${escapeHtml(item.id)}" class="hover:bg-sky-50/60 cursor-pointer transition group border-b border-slate-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-sky-500">
@@ -1650,7 +1655,7 @@
               </div>
               <div class="text-[10px] text-slate-500 mt-0.5">${escapeHtml(item.ptn_wilayah)}</div>
             </td>
-            <td class="p-3"><span class="px-2 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${escapeHtml(item.rumpun)}</span></td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded text-[10px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}">${item.rumpun === 'Saintek' ? 'Sains & Teknologi' : 'Sosial & Humaniora'}</span></td>
             <td class="p-3 text-right font-mono-num font-medium">${escapeHtml(m.daya_tampung)}</td>
             <td class="p-3 text-right font-mono-num font-bold">${escapeHtml(m.peminat.toLocaleString())}</td>
             <td class="p-3 text-center font-mono-num font-extrabold text-slate-900">${escapeHtml(m.keketatan_persen)}%</td>
@@ -1672,7 +1677,7 @@
       if (!activeModalProdi) lastFocusedElement = document.activeElement;
       activeModalProdi = item;
 
-      const prodiName = currentLang === 'en' ? item.nama_prodi_en : item.nama_prodi;
+      const prodiName = item.nama_prodi;
       document.getElementById('modal-prodi-name').textContent = prodiName;
       document.getElementById('modal-ptn-full').textContent = `${item.ptn_nama} (${item.ptn_kota}, ${item.ptn_provinsi})`;
       
@@ -1818,7 +1823,7 @@
         const params = new URLSearchParams();
         if (currentTab !== 'leaderboard') params.set('tab', currentTab);
         if (activeModalProdi) params.set('prodi', activeModalProdi.id);
-        if (currentLang !== 'id') params.set('lang', currentLang);
+        
         const newUrl = window.location.pathname + (params.toString() ? '?' + params.toString() : '');
         window.history.replaceState({}, '', newUrl);
       } catch (e) {}
@@ -1827,7 +1832,7 @@
     function handleUrlParams() {
       try {
         const params = new URLSearchParams(window.location.search);
-        if (params.has('lang')) applyLanguage(params.get('lang'));
+        applyLanguage('id');
         if (params.has('tab')) switchTab(params.get('tab'));
         if (params.has('prodi')) openProdiModal(params.get('prodi'));
       } catch (e) {}

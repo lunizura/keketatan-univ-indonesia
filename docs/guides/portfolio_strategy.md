@@ -19,7 +19,7 @@ Dalam seleksi SNBP dan SNBT, setiap peserta berhak memilih hingga 2 program stud
 - **Tujuan:** Menjadi jaring pengaman utama secara relatif: rasio ilustratifnya lebih longgar secara ketat daripada Pilihan 1 (persentase lebih besar, bukan sama). Rasio ini bukan probabilitas lolos, dan dataset di sini bukan data historis resmi.
 
 ### Tingkat 3: Pilihan Pengaman (Safety Choice)
-- **Karakteristik:** Program studi vokasi terapan (D4) atau universitas regional dengan persentase keketatan Sedang/Terbuka ($> 5,00\%$; dataset ilustratif prototype ini hampir tidak memuat prodi >5%, jadi ambang ini untuk data resmi nyata).
+- **Karakteristik:** Program studi vokasi terapan (D4) atau universitas regional dengan persentase keketatan Sedang/Terbuka ($> 5,00\%$; contoh Sedang/Terbuka tersedia dalam dataset ilustratif ini).
 - **Alokasi:** Ditempatkan pada Pilihan 3 atau 4 (jika memanfaatkan opsi multi-jenjang).
 
 ---
