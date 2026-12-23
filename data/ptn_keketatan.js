@@ -46,7 +46,9 @@ window.KEKETATAN_METADATA = {
     "UNHAS",
     "UNSRAT",
     "UNUD",
-    "UNRAM",
+    "UNRAM"
+  ],
+  "pts_list": [
     "TELKOM",
     "BINUS",
     "UII",

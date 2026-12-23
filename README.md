@@ -45,7 +45,7 @@ $$\text{Keketatan} = \left( \frac{\text{Daya Tampung}}{\text{Jumlah Peminat Tera
 *Semakin rendah persentasenya, semakin ketat persaingan dalam rasio ilustratif ini. Persentase ini adalah rasio ilustratif (daya tampung dibagi peminat), bukan probabilitas lolos: hasil nyata bergantung pada nilai/skor peserta, kuota, dan ketentuan resmi tahun berjalan.*
 
 Klasifikasi Tingkat Keketatan (skala kanonis proyek ini, bukan skala resmi SNPMB):
-- **Sangat Ketat:** $< 2.50\%$ (Persaingan puncak nasional, rasio di atas $1 : 40$).
+- **Sangat Ketat:** $< 2.50\%$ (Sangat ketat dalam dataset ilustratif, lebih dari 40 peminat per kursi, rasio $1 : 40$).
 - **Ketat:** $2.50\% - 5.00\%$ (Persaingan tinggi, rasio sekitar $1 : 20$ hingga $1 : 40$).
 - **Sedang:** $> 5.00\% - 10.00\%$ (Persaingan moderat, rasio sekitar $1 : 10$ hingga $1 : 20$).
 - **Terbuka:** $> 10.00\%$ (Rasio ilustratif relatif lebih longgar, rasio di bawah $1 : 10$; bukan probabilitas lolos).
@@ -106,11 +106,11 @@ Profil institusional dengan tabel keketatan **ilustratif** (bukan resmi; nilai t
 
 #### D. Perangkat Analisis Data Desil (`scripts/` & `data/`)
 - [Skrip Ekspor Desil Keketatan Nasional](scripts/export_selectivity_deciles.py): Perangkat kalkulasi distribusi desil D1-D9 untuk jalur SNBP dan SNBT secara menyeluruh dan per-rumpun.
-- [Dataset Distribusi Desil](data/selectivity_deciles.json): Keluaran statistik siap pakai yang merinci ambang batas kuartil dan desil nasional.
+- [Dataset Distribusi Desil](data/selectivity_deciles.json): Keluaran statistik siap pakai yang merinci ambang batas kuartil dan desil dataset ilustratif.
 
 ---
 
-### 4. Cakupan 50 Perguruan Tinggi Top Indonesia (35 PTN & 15 PTS)
+### 4. Cakupan 50 Perguruan Tinggi Indonesia (35 PTN & 15 PTS)
 
 Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diverifikasi** dalam dataset ini (kolom akreditasi ditandai belum diverifikasi; periksa BAN-PT/LAM), jadi tidak ada klaim semua institusi/prodi berakreditasi Unggul:
 
@@ -193,10 +193,10 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
    - Dilengkapi preset siap pakai, termasuk contoh PTN + PTS mandiri terpisah dan preset Seimbang yang tidak terbalik.
 
 4. **Direktori Jelajah & Modal Detail:**
-   - Filter komprehensif berdasarkan rumpun, wilayah geografis, tipe institusi, kampus spesifik, dan rentang keketatan.
+   - Filter komprehensif berdasarkan rumpun, wilayah geografis, tipe institusi, kampus spesifik, .
    - Modal detail dengan riwayat peminat ilustratif (IPB Kedokteran hanya 2024; tidak ada riwayat 2022-2023), kurikulum inti, prospek karir, serta tautan portal penerimaan institusi.
 
-5. **Dukungan Dwibahasa Penuh:**
+5. **Antarmuka Bahasa Indonesia:**
    - Antarmuka Bahasa Indonesia penuh untuk siswa Kelas 12 (tanpa campuran EN/ID).
 
 ---

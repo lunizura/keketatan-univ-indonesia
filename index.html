@@ -203,7 +203,7 @@
       <div class="flex items-center justify-between h-20">
         <div class="flex items-center space-x-3.5">
           <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-slate-950 via-sky-900 to-sky-700 flex flex-col items-center justify-center text-white shadow-md font-extrabold tracking-tighter leading-none border border-sky-600/30">
-            <span class="text-[11px] text-sky-300 font-semibold tracking-wider">TOP</span>
+            <span class="text-[11px] text-sky-300 font-semibold tracking-wider">35+15</span>
             <span class="text-base text-white font-extrabold">50</span>
           </div>
           <div>
@@ -224,7 +224,7 @@
         <div class="flex items-center space-x-3">
           <a href="https://github.com/lunizura/keketatan-univ-indonesia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 px-3.5 py-1.5 text-xs font-semibold text-slate-700 bg-slate-50 hover:bg-slate-100 rounded-lg transition border border-slate-300/80 shadow-sm">
             <svg class="w-4 h-4 text-slate-800" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            <span class="font-medium">GitHub Repository</span>
+            <span class="font-medium">Repositori GitHub</span>
           </a>
         </div>
       </div>
@@ -327,7 +327,7 @@
         
         <button id="tab-btn-leaderboard" type="button" role="tab" aria-selected="true" aria-controls="section-leaderboard" onclick="switchTab('leaderboard')" class="py-2.5 px-3.5 sm:px-4 rounded-lg tab-active transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
           <svg class="w-4 h-4 text-sky-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
-          <span id="tab-lbl-leaderboard">Peringkat Terketat Nasional</span>
+          <span id="tab-lbl-leaderboard">Peringkat Keketatan (Ilustratif)</span>
         </button>
 
         <button id="tab-btn-compare" type="button" role="tab" aria-selected="false" aria-controls="section-compare" onclick="switchTab('compare')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
@@ -531,7 +531,7 @@
               <label id="sim-lbl-p2-prodi" for="sim-p2-prodi" class="block text-xs font-bold text-slate-700 mb-1.5">Program Studi:</label>
               <select id="sim-p2-prodi" onchange="runSimulation()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-medium text-slate-900 shadow-sm focus:ring-2 focus:ring-sky-500"></select>
             </div>
-            <p class="p-3 rounded-xl bg-purple-50 border border-purple-200 text-purple-950 text-xs leading-relaxed"><strong>PTS bukan Pilihan 2 SNBP/SNBT.</strong> Kalau kamu memilih PTS di sini, itu pendaftaran mandiri terpisah — kamu tetap butuh Pilihan 2 PTN untuk pasangan SNBP/SNBT.</p>
+            <p id="sim-pts-warning" class="hidden p-3 rounded-xl bg-purple-50 border border-purple-200 text-purple-950 text-xs leading-relaxed"><strong>PTS bukan Pilihan 2 SNBP/SNBT.</strong> Kalau kamu memilih PTS di sini, itu pendaftaran mandiri terpisah — kamu tetap butuh Pilihan 2 PTN untuk pasangan SNBP/SNBT.</p>
             <div id="sim-p2-preview" class="p-3.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-600 shadow-xs">
               <!-- Dynamically populated summary -->
             </div>
@@ -809,7 +809,7 @@
     <div class="max-w-7xl mx-auto px-4 space-y-2">
       <p id="footer-source"><strong>Dataset Ilustratif (Prototype v1)</strong> - data ilustratif, bukan resmi, bukan data BPPP/SNPMB. Verifikasi angka resmi di <a class="underline font-medium" href="https://snpmb.id" target="_blank" rel="noopener noreferrer">snpmb.id</a>.</p>
       <p class="text-slate-600"><span id="footer-license">Kode berlisensi MIT. Dataset ilustratif ini adalah materi prototype orisinal dan tidak memuat data penerimaan resmi.</span></p>
-      <p class="text-slate-600">Situs tidak resmi / unofficial - bukan afiliasi universitas atau SNPMB. Jangan gunakan angka ilustratif ini untuk keputusan pendaftaran nyata.</p>
+      <p class="text-slate-600">Situs tidak resmi - bukan afiliasi universitas atau SNPMB. Jangan gunakan angka ilustratif ini untuk keputusan pendaftaran nyata.</p>
     </div>
   </footer>
 
@@ -896,7 +896,7 @@
         stat_prodi_lbl: "Total Program Studi",
         stat_extreme_lbl: "Cakupan Wilayah",
         stat_track_lbl: "Jalur Seleksi",
-        tab_leaderboard: "Peringkat Terketat Nasional",
+        tab_leaderboard: "Peringkat Keketatan (Ilustratif)",
         tab_compare: "Komparasi Antar-Kampus",
         tab_simulator: "Kalkulator Strategi Pilihan",
         tab_directory: "Direktori Semua Jurusan",
@@ -1219,7 +1219,7 @@
             </div>
             <div class="flex items-center space-x-2 flex-wrap gap-y-1.5 text-xs">
               <span class="px-3 py-1 rounded-lg font-bold badge-sangat-ketat">Paling Ketat: ${escapeHtml(matched[0].ptn_singkatan)} (${escapeHtml(trackData(matched[0], compTrack).keketatan_persen)}%)</span>
-              <span class="px-3 py-1 rounded-lg font-bold badge-sedang">Paling Longgar (ilustratif): ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(trackData(matched[matched.length - 1], compTrack).keketatan_persen)}%)</span>
+              <span class="px-3 py-1 rounded-lg font-bold ${escapeHtml(trackData(matched[matched.length - 1], compTrack).badge_class)}">Paling Longgar (ilustratif): ${escapeHtml(matched[matched.length - 1].ptn_singkatan)} (${escapeHtml(trackData(matched[matched.length - 1], compTrack).keketatan_persen)}%)</span>
             </div>
           </div>
 
@@ -1403,6 +1403,7 @@
       let recommendations = [];
 
       const isHybrid = (p1.ptn_tipe === 'PTN' && p2.ptn_tipe === 'PTS');
+      document.getElementById('sim-pts-warning').classList.toggle('hidden', !isHybrid);
       const isDuplicate = p1.id === p2.id;
       const isInverted = m2.keketatan_persen < m1.keketatan_persen;
       const isEqualSelectivity = m2.keketatan_persen === m1.keketatan_persen;
@@ -1431,7 +1432,7 @@
         statusBgBadge = "bg-amber-100 text-amber-800";
         statusTitle = isEqualSelectivity
           ? "Peringatan: Keketatan Cadangan Sama dengan Pilihan 1 (Bukan Jaring Pengaman)"
-          : "Peringatan: Urutan Keketatan Terbalik (Inverted Selectivity)";
+          : "Peringatan: Urutan Keketatan Terbalik";
         statusDesc = isEqualSelectivity
           ? `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) sama ketatnya dengan Pilihan 1 (${m1.keketatan_persen}%) dalam dataset ilustratif ini, jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.')
           : `Cadangan (${p2.nama_prodi} di ${p2.ptn_singkatan}, ${m2.keketatan_persen}%) lebih ketat daripada Pilihan 1 (${m1.keketatan_persen}%), jadi ia bukan jaring pengaman` + (isHybrid ? ' - termasuk pada kombinasi PTN + PTS mandiri ini.' : '.');
@@ -1448,14 +1449,15 @@
         statusDesc = `Pilihan 1 di ${p1.ptn_singkatan} (PTN) adalah bagian dari pasangan ${simTrack.toUpperCase()}. ${p2.ptn_singkatan} (PTS) BUKAN Pilihan 2 ${simTrack.toUpperCase()}: PTS tidak ikut SNBP/SNBT, jadi ini pendaftaran mandiri terpisah dengan jadwal dan biaya sendiri (angka ilustratif).`;
         recommendations.push("Jika memakai cadangan PTS, daftar lewat jalur mandiri " + p2.ptn_singkatan + " secara terpisah; jalur mandiri tidak menjamin diterima.");
         recommendations.push("Fokus persiapan jalur " + simTrack.toUpperCase() + " untuk Pilihan 1 di " + p1.ptn_singkatan + " (rasio ilustratif ini bukan probabilitas lolos).");
+        if (m1.keketatan_persen < 2.5 && m2.keketatan_persen < 2.5) recommendations.push("Keduanya juga Sangat Ketat (<2,5%) dalam data ilustratif ini, jadi cadangan PTS ini pun bukan jaring pengaman yang longgar.");
         recommendations.push("Pantau jadwal pengumuman agar pembayaran uang muka / daftar ulang di PTS dapat diselaraskan dengan hasil seleksi.");
       }
       // Case 3: Extreme Risk (Both < 2.5%)
       else if (m1.keketatan_persen < 2.5 && m2.keketatan_persen < 2.5) {
         statusBorderColor = "border-rose-500";
         statusBgBadge = "bg-rose-100 text-rose-800";
-        statusTitle = "Risiko Ekstrem: Kedua Pilihan Sangat Ketat (High Risk Portfolio)";
-        statusDesc = "Kedua jurusan yang Anda pilih berada pada zona persaingan puncak nasional (< 2.5% atau rasio di atas 1:40). Keduanya sangat ketat dalam data ilustratif ini, jadi pasangan ini tidak punya jaring pengaman. Ingat: rasio keketatan ≠ probabilitas lolos.";
+        statusTitle = "Risiko Ekstrem: Kedua Pilihan Sangat Ketat";
+        statusDesc = "Kedua jurusan yang Anda pilih sama-sama di bawah 2,5 kursi per 100 peminat (lebih dari 40 peminat per kursi). Keduanya sangat ketat dalam data ilustratif ini, jadi pasangan ini tidak punya jaring pengaman. Ingat: rasio keketatan ≠ probabilitas lolos.";
         recommendations.push("Pertahankan Pilihan 1 untuk memperjuangkan prodi impian Anda.");
         recommendations.push("Coba Pilihan 2 PTN kategori Sedang (>5–10%) atau Terbuka (>10%) dalam dataset ilustratif ini sebagai jaring pengaman, lalu cek data resmi untuk pilihan nyata.");
       }
@@ -1463,14 +1465,14 @@
       else {
         statusBorderColor = "border-emerald-500";
         statusBgBadge = "bg-emerald-100 text-emerald-800";
-        if (m2.keketatan_persen > 5) {
+        if (m2.keketatan_persen > 5 && (m2.keketatan_persen - m1.keketatan_persen) >= 1) {
           statusTitle = "Seimbang: Pilihan 2 Jadi Jaring Pengaman (Data Ilustratif)";
           statusDesc = "Pilihan 2 lebih longgar daripada Pilihan 1 dan masuk kategori Sedang/Terbuka (>5%) dalam dataset ilustratif ini. Rasio keketatan ≠ probabilitas lolos.";
         } else {
           statusBorderColor = "border-amber-500";
           statusBgBadge = "bg-amber-100 text-amber-800";
           statusTitle = "Urutan Tidak Terbalik, Tapi Cadangan Masih Ketat";
-          statusDesc = "Pilihan 2 lebih longgar daripada Pilihan 1, tetapi masih kategori Ketat (≤5%), jadi belum jadi jaring pengaman Sedang/Terbuka. Rasio keketatan ≠ probabilitas lolos.";
+          statusDesc = "Pilihan 2 lebih longgar daripada Pilihan 1, tetapi selisihnya kecil atau masih kategori Ketat (≤5%), jadi belum jadi jaring pengaman yang jelas. Rasio keketatan ≠ probabilitas lolos.";
         }
         if (m1.keketatan_persen > 10) recommendations.push("Pilihan 1 sendiri sudah kategori Terbuka (>10%) dalam data ilustratif ini; pertimbangkan apakah target impianmu bisa lebih ambisius.");
         if (simTrack === 'snbp') {
@@ -1700,7 +1702,7 @@
       document.getElementById('modal-kode').textContent = item.kode_ilustratif ? `Kode ilustratif ${item.kode_ilustratif}` : '';
       
       const rumpunBadge = document.getElementById('modal-rumpun');
-      rumpunBadge.textContent = item.rumpun;
+      rumpunBadge.textContent = item.rumpun === 'Saintek' ? 'Sains & Teknologi' : 'Sosial & Humaniora';
       rumpunBadge.className = `px-2 py-0.5 rounded text-[11px] font-semibold ${item.rumpun === 'Saintek' ? 'badge-saintek' : 'badge-soshum'}`;
 
       const isPts = item.ptn_tipe === 'PTS';
