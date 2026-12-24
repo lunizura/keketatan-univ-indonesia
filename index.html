@@ -6,9 +6,9 @@
        'unsafe-inline' is required by the inline app script/handlers and 'unsafe-eval' by the Tailwind Play JIT compiler; connect/object/base are locked to self/none. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prototype Keketatan Universitas Indonesia - Dataset Ilustratif (Bukan Resmi)</title>
+  <title>Prototype Keketatan Perguruan Tinggi Indonesia - Dataset Ilustratif (Bukan Resmi)</title>
   <meta name="description" content="Prototype simulator strategi pilihan SNBP/SNBT dengan Dataset Ilustratif (Prototype v1): data ilustratif, bukan resmi, bukan data SNPMB. Verifikasi angka resmi di snpmb.id.">
-  <meta name="keywords" content="keketatan ptn, keketatan pts, top 50 universitas indonesia, snbp, snbt, spmb, daya tampung ptn, peminat snbt, kalkulator snbt, ui, itb, ugm, binus, telkom university">
+  <meta name="keywords" content="keketatan ptn, keketatan pts, 50 perguruan tinggi indonesia, snbp, snbt, spmb, daya tampung ptn, peminat snbt, kalkulator snbt, ui, itb, ugm, binus, telkom university">
   <meta name="author" content="izu">
 
   <!-- Canonical & Social Meta Tags -->
@@ -325,7 +325,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5">
       <nav class="flex items-center space-x-1.5 sm:space-x-2 overflow-x-auto text-xs sm:text-sm font-semibold p-1 bg-slate-200/80 rounded-xl" role="tablist" aria-label="Menu Modul Utama">
         
-        <button id="tab-btn-leaderboard" type="button" role="tab" aria-selected="true" aria-controls="section-leaderboard" onclick="switchTab('leaderboard')" class="py-2.5 px-3.5 sm:px-4 rounded-lg tab-active transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+        <button id="tab-btn-leaderboard" type="button" role="tab" aria-selected="false" aria-controls="section-leaderboard" onclick="switchTab('leaderboard')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
           <svg class="w-4 h-4 text-sky-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
           <span id="tab-lbl-leaderboard">Peringkat Keketatan (Ilustratif)</span>
         </button>
@@ -335,7 +335,7 @@
           <span id="tab-lbl-compare">Komparasi Antar-Kampus</span>
         </button>
 
-        <button id="tab-btn-simulator" type="button" role="tab" aria-selected="false" aria-controls="section-simulator" onclick="switchTab('simulator')" class="py-2.5 px-3.5 sm:px-4 rounded-lg text-slate-600 hover:text-slate-950 hover:bg-white/60 transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+        <button id="tab-btn-simulator" type="button" role="tab" aria-selected="true" aria-controls="section-simulator" onclick="switchTab('simulator')" class="py-2.5 px-3.5 sm:px-4 rounded-lg tab-active transition whitespace-nowrap flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
           <svg class="w-4 h-4 text-slate-500" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
           <span id="tab-lbl-simulator">Kalkulator Strategi Pilihan</span>
         </button>
@@ -361,7 +361,7 @@
     <!-- ========================================== -->
     <!-- TAB 1: LEADERBOARD NASIONAL TERKETAT       -->
     <!-- ========================================== -->
-    <div id="section-leaderboard" role="tabpanel" aria-labelledby="tab-btn-leaderboard" class="space-y-6">
+    <div id="section-leaderboard" role="tabpanel" aria-labelledby="tab-btn-leaderboard" class="hidden space-y-6">
       
       <!-- Leaderboard Header & Interactive Filters -->
       <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200/90 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
@@ -467,7 +467,7 @@
     <!-- ========================================== -->
     <!-- TAB 3: SIMULATOR STRATEGI PILIHAN          -->
     <!-- ========================================== -->
-    <div id="section-simulator" role="tabpanel" aria-labelledby="tab-btn-simulator" class="hidden space-y-6">
+    <div id="section-simulator" role="tabpanel" aria-labelledby="tab-btn-simulator" class="space-y-6">
       
       <div class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-5">
         <div>
@@ -558,6 +558,17 @@
       <div id="simulation-output-card" aria-live="polite" class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-4">
         <!-- Dynamically injected evaluation result -->
       </div>
+
+      <section aria-labelledby="eval-plan-title" class="bg-white p-6 sm:p-7 rounded-2xl border border-slate-200/90 shadow-sm space-y-3">
+        <h4 id="eval-plan-title" class="text-lg font-extrabold text-slate-900">Rencana Evaluasi (Belum Ada User Testing)</h4>
+        <p class="text-sm text-slate-600 leading-relaxed"><strong>Belum ada pengujian dengan siswa nyata.</strong> Skenario S1–S5 adalah synthetic edge-case scenarios, bukan user testing dan bukan bukti dampak.</p>
+        <ol class="list-decimal pl-5 text-sm text-slate-600 space-y-1.5 leading-relaxed">
+          <li>Think-aloud 3–5 siswa Kelas 12 / peserta UTBK terbaru, 5 menit, tanpa instruksi.</li>
+          <li>Cek pemahaman: arti persentase keketatan, rasio ≠ probabilitas lolos, dan PTS bukan Pilihan 2 SNBP/SNBT.</li>
+          <li>Catat titik bingung apa adanya, termasuk hasil negatif, lalu perbaiki copy/alur sebelum klaim efektivitas apa pun.</li>
+          <li>Ganti dataset ilustratif dengan data resmi terverifikasi dari snpmb.id sebelum dipakai untuk keputusan nyata.</li>
+        </ol>
+      </section>
     </div>
 
     <!-- ========================================== -->
@@ -808,6 +819,7 @@
   <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-600 mt-auto">
     <div class="max-w-7xl mx-auto px-4 space-y-2">
       <p id="footer-source"><strong>Dataset Ilustratif (Prototype v1)</strong> - data ilustratif, bukan resmi, bukan data BPPP/SNPMB. Verifikasi angka resmi di <a class="underline font-medium" href="https://snpmb.id" target="_blank" rel="noopener noreferrer">snpmb.id</a>.</p>
+      <p>Dibuat dengan bantuan AI (kode, data ilustratif, dan voiceover demo sintetis). AI-assisted prototype • Synthetic voiceover.</p>
       <p class="text-slate-600"><span id="footer-license">Kode berlisensi MIT. Dataset ilustratif ini adalah materi prototype orisinal dan tidak memuat data penerimaan resmi.</span></p>
       <p class="text-slate-600">Situs tidak resmi - bukan afiliasi universitas atau SNPMB. Jangan gunakan angka ilustratif ini untuk keputusan pendaftaran nyata.</p>
     </div>
@@ -952,7 +964,7 @@
 
     // State
     let currentLang = 'id'; // Bahasa Indonesia only: clean single-language UI for Kelas 12 users
-    let currentTab = 'leaderboard';
+    let currentTab = 'simulator';
     let ptnData = window.PTN_KEKETATAN_DATA || [];
     let ptnCatalog = window.PTN_CATALOG || {};
     let activeModalProdi = null;
@@ -1023,7 +1035,7 @@
     }
 
     function switchTab(tab) {
-      if (!['leaderboard', 'compare', 'simulator', 'directory'].includes(tab)) tab = 'leaderboard';
+      if (!['leaderboard', 'compare', 'simulator', 'directory'].includes(tab)) tab = 'simulator';
       currentTab = tab;
       const tabs = ['leaderboard', 'compare', 'simulator', 'directory'];
       tabs.forEach(t => {
@@ -1292,12 +1304,13 @@
       selP1.innerHTML = ptnKeys.filter(k => ptnCatalog[k].tipe !== 'PTS').map(opt).join('');
       selP2.innerHTML = ptnKeys.map(opt).join('');
 
-      // Default selections: P1 UI, P2 UGM
-      selP1.value = 'UI';
-      selP2.value = 'UGM';
-
+      // Default selections: balanced preset (UGM Psikologi -> UNS Adm. Publik Sedang)
+      selP1.value = 'UGM';
+      selP2.value = 'UNS';
       updateSimProdiOptions(1);
       updateSimProdiOptions(2);
+      document.getElementById('sim-p1-prodi').value = 'ugm-psikologi';
+      document.getElementById('sim-p2-prodi').value = 'uns-ilmu-administrasi-publik';
       runSimulation();
     }
 
@@ -1314,6 +1327,7 @@
     }
 
     function applySimPreset(preset) {
+      setSimTrack('snbt');
       if (preset === 'extreme') {
         document.getElementById('sim-p1-ptn').value = 'UI';
         updateSimProdiOptions(1);
@@ -1439,17 +1453,19 @@
         recommendations.push(isEqualSelectivity
           ? "Pilih cadangan yang keketatan ilustratifnya lebih longgar (persentase lebih besar, bukan sama) daripada Pilihan 1; menukar urutan saja tidak cukup bila persentasenya sama."
           : "Tukar urutan atau pilih cadangan yang keketatan ilustratifnya lebih longgar (persentase lebih besar, bukan sama) daripada Pilihan 1.");
-        if (isHybrid) recommendations.push("PTS tetap pendaftaran mandiri terpisah di luar pasangan SNBP/SNBT, apa pun urutannya.");
+        if (isHybrid) recommendations.push("PTS tetap pendaftaran mandiri terpisah di luar pasangan SNBP/SNBT, apa pun urutannya. Kamu tetap harus memilih Pilihan 2 PTN untuk pasangan SNBP/SNBT; PTS ini hanya cadangan mandiri tambahan.");
+        if (m1.keketatan_persen < 2.5 && m2.keketatan_persen < 2.5) recommendations.push("Keduanya juga Sangat Ketat (<2,5%) dalam data ilustratif ini, jadi pasangan ini risiko ekstrem tanpa jaring pengaman. Coba Pilihan 2 PTN kategori Sedang (>5–10%) atau Terbuka (>10%).");
       }
       // Case 2: Hybrid PTN + separate PTS independent admission
       else if (isHybrid) {
         statusBorderColor = "border-purple-500";
         statusBgBadge = "bg-purple-100 text-purple-800";
         statusTitle = "PTN (SNBP/SNBT) + PTS Mandiri Terpisah";
-        statusDesc = `Pilihan 1 di ${p1.ptn_singkatan} (PTN) adalah bagian dari pasangan ${simTrack.toUpperCase()}. ${p2.ptn_singkatan} (PTS) BUKAN Pilihan 2 ${simTrack.toUpperCase()}: PTS tidak ikut SNBP/SNBT, jadi ini pendaftaran mandiri terpisah dengan jadwal dan biaya sendiri (angka ilustratif).`;
+        statusDesc = `Pilihan 1 di ${p1.ptn_singkatan} (PTN) adalah bagian dari pasangan ${simTrack.toUpperCase()}. ${p2.ptn_singkatan} (PTS) BUKAN Pilihan 2 SNBP atau SNBT: PTS tidak ikut SNBP/SNBT, jadi ini pendaftaran mandiri terpisah dengan jadwal dan biaya sendiri (angka ilustratif).`;
         recommendations.push("Jika memakai cadangan PTS, daftar lewat jalur mandiri " + p2.ptn_singkatan + " secara terpisah; jalur mandiri tidak menjamin diterima.");
         recommendations.push("Fokus persiapan jalur " + simTrack.toUpperCase() + " untuk Pilihan 1 di " + p1.ptn_singkatan + " (rasio ilustratif ini bukan probabilitas lolos).");
         if (m1.keketatan_persen < 2.5 && m2.keketatan_persen < 2.5) recommendations.push("Keduanya juga Sangat Ketat (<2,5%) dalam data ilustratif ini, jadi cadangan PTS ini pun bukan jaring pengaman yang longgar.");
+        recommendations.push("Kamu tetap harus memilih Pilihan 2 PTN untuk pasangan SNBP/SNBT; PTS ini hanya cadangan mandiri tambahan.");
         recommendations.push("Pantau jadwal pengumuman agar pembayaran uang muka / daftar ulang di PTS dapat diselaraskan dengan hasil seleksi.");
       }
       // Case 3: Extreme Risk (Both < 2.5%)
@@ -1474,15 +1490,16 @@
           statusTitle = "Urutan Tidak Terbalik, Tapi Cadangan Masih Ketat";
           statusDesc = "Pilihan 2 lebih longgar daripada Pilihan 1, tetapi selisihnya kecil atau masih kategori Ketat (≤5%), jadi belum jadi jaring pengaman yang jelas. Rasio keketatan ≠ probabilitas lolos.";
         }
+        recommendations.push("Pastikan kamu benar-benar bersedia kuliah di Pilihan 2 jika diterima di sana, lalu verifikasi kuota dan peminat resmi di snpmb.id sebelum finalisasi.");
         if (m1.keketatan_persen > 10) recommendations.push("Pilihan 1 sendiri sudah kategori Terbuka (>10%) dalam data ilustratif ini; pertimbangkan apakah target impianmu bisa lebih ambisius.");
         if (simTrack === 'snbp') {
           recommendations.push("Untuk SNBP, pastikan linieritas mata pelajaran pendukung dan aturan provinsi pilihan terpenuhi; cek ketentuan resmi di snpmb.id.");
         } else {
-          recommendations.push("Untuk SNBT, fokus persiapan UTBK; SNBT dapat mengizinkan hingga 4 pilihan bila menggabungkan program akademik dan vokasi, sedangkan simulator ini menilai 2 pilihan utama.");
+          recommendations.push("Untuk SNBT, fokus persiapan UTBK dan susun urutan pilihan sesuai aturan resmi tahun berjalan.");
         }
       }
 
-      recommendations.push(...extraNotes);
+      if (!(m2.keketatan_persen > m1.keketatan_persen && !isHybrid && !(m1.keketatan_persen < 2.5 && m2.keketatan_persen < 2.5))) recommendations.push(...extraNotes);
       // Render output card
       card.innerHTML = `
         <div class="border-l-4 ${statusBorderColor} pl-4 sm:pl-5 py-1 space-y-2.5">
@@ -1823,7 +1840,7 @@
     function syncUrl() {
       try {
         const params = new URLSearchParams();
-        if (currentTab !== 'leaderboard') params.set('tab', currentTab);
+        if (currentTab !== 'simulator') params.set('tab', currentTab);
         if (activeModalProdi) params.set('prodi', activeModalProdi.id);
         
         const newUrl = window.location.pathname + (params.toString() ? '?' + params.toString() : '');

@@ -1,5 +1,5 @@
 {
-  "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Universitas Indonesia",
+  "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Perguruan Tinggi Indonesia",
   "dataset_label_id": "Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi",
   "dataset_label_en": "Illustrative Benchmark Dataset (v1 Prototype) - illustrative data, not official",
   "description": "PROTOTYPE ONLY: synthetic/illustrative benchmark figures for demonstrating the interface and simulator. NOT official SNPMB/BPPP data, NOT compiled from official releases, and must not be used for real application decisions. Verify all figures on the official SNPMB portal (snpmb.id) and university admissions pages.",

@@ -1,5 +1,5 @@
 window.KEKETATAN_METADATA = {
-  "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Universitas Indonesia",
+  "title": "Illustrative Benchmark Dataset (v1 Prototype) - Keketatan Perguruan Tinggi Indonesia",
   "dataset_label_id": "Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi",
   "dataset_label_en": "Illustrative Benchmark Dataset (v1 Prototype) - illustrative data, not official",
   "description": "PROTOTYPE ONLY: synthetic/illustrative benchmark figures for demonstrating the interface and simulator. NOT official SNPMB/BPPP data, NOT compiled from official releases, and must not be used for real application decisions. Verify all figures on the official SNPMB portal (snpmb.id) and university admissions pages.",
@@ -21247,6 +21247,378 @@ window.PTN_KEKETATAN_DATA = [
     }
   },
   {
+    "id": "um-sastra-indonesia",
+    "kode_ilustratif": "ILU-UM-006",
+    "nama_prodi": "Sastra Indonesia",
+    "nama_prodi_en": "Sastra Indonesia",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UM",
+    "ptn_nama": "Universitas Negeri Malang",
+    "ptn_nama_en": "State University of Malang",
+    "ptn_singkatan": "UM",
+    "ptn_kota": "Malang",
+    "ptn_provinsi": "Jawa Timur",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#1D4ED8",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://um.ac.id",
+    "ptn_spmb_url": "https://seleksi.um.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 64,
+      "peminat": 955,
+      "riwayat_peminat": {
+        "2024": 955,
+        "2023": 846,
+        "2022": 801
+      },
+      "keketatan_persen": 6.7,
+      "rasio_persaingan": "1 : 15",
+      "rasio_angka": 15,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 12.9
+    },
+    "snbt": {
+      "daya_tampung": 107,
+      "peminat": 1575,
+      "riwayat_peminat": {
+        "2024": 1575,
+        "2023": 1396,
+        "2022": 1322
+      },
+      "keketatan_persen": 6.79,
+      "rasio_persaingan": "1 : 15",
+      "rasio_angka": 15,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 12.8
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Sastra Indonesia di Universitas Negeri Malang yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Sastra Indonesia program at State University of Malang covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unsrat-ilmu-perpustakaan",
+    "kode_ilustratif": "ILU-UNSRAT-006",
+    "nama_prodi": "Ilmu Perpustakaan",
+    "nama_prodi_en": "Ilmu Perpustakaan",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNSRAT",
+    "ptn_nama": "Universitas Sam Ratulangi",
+    "ptn_nama_en": "Sam Ratulangi University",
+    "ptn_singkatan": "UNSRAT",
+    "ptn_kota": "Manado",
+    "ptn_provinsi": "Sulawesi Utara",
+    "ptn_wilayah": "Sulawesi",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unsrat.ac.id",
+    "ptn_spmb_url": "https://pmb.unsrat.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 79,
+      "peminat": 1179,
+      "riwayat_peminat": {
+        "2024": 1179,
+        "2023": 1045,
+        "2022": 989
+      },
+      "keketatan_persen": 6.7,
+      "rasio_persaingan": "1 : 15",
+      "rasio_angka": 15,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 12.8
+    },
+    "snbt": {
+      "daya_tampung": 127,
+      "peminat": 1869,
+      "riwayat_peminat": {
+        "2024": 1869,
+        "2023": 1657,
+        "2022": 1569
+      },
+      "keketatan_persen": 6.8,
+      "rasio_persaingan": "1 : 15",
+      "rasio_angka": 15,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 12.8
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Ilmu Perpustakaan di Universitas Sam Ratulangi yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Ilmu Perpustakaan program at Sam Ratulangi University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unnes-pendidikan-matematika",
+    "kode_ilustratif": "ILU-UNNES-006",
+    "nama_prodi": "Pendidikan Matematika",
+    "nama_prodi_en": "Pendidikan Matematika",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNNES",
+    "ptn_nama": "Universitas Negeri Semarang",
+    "ptn_nama_en": "Semarang State University",
+    "ptn_singkatan": "UNNES",
+    "ptn_kota": "Semarang",
+    "ptn_provinsi": "Jawa Tengah",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#EAB308",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unnes.ac.id",
+    "ptn_spmb_url": "https://spmb.unnes.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 61,
+      "peminat": 885,
+      "riwayat_peminat": {
+        "2024": 885,
+        "2023": 807,
+        "2022": 764
+      },
+      "keketatan_persen": 6.89,
+      "rasio_persaingan": "1 : 15",
+      "rasio_angka": 15,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 9.7
+    },
+    "snbt": {
+      "daya_tampung": 103,
+      "peminat": 1473,
+      "riwayat_peminat": {
+        "2024": 1473,
+        "2023": 1344,
+        "2022": 1272
+      },
+      "keketatan_persen": 6.99,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 9.6
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Pendidikan Matematika di Universitas Negeri Semarang yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Matematika program at Semarang State University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unmul-teknologi-pangan",
+    "kode_ilustratif": "ILU-UNMUL-006",
+    "nama_prodi": "Teknologi Pangan",
+    "nama_prodi_en": "Teknologi Pangan",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNMUL",
+    "ptn_nama": "Universitas Mulawarman",
+    "ptn_nama_en": "Mulawarman University",
+    "ptn_singkatan": "UNMUL",
+    "ptn_kota": "Samarinda",
+    "ptn_provinsi": "Kalimantan Timur",
+    "ptn_wilayah": "Kalimantan",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#0284C7",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unmul.ac.id",
+    "ptn_spmb_url": "https://spmb.unmul.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 76,
+      "peminat": 1102,
+      "riwayat_peminat": {
+        "2024": 1102,
+        "2023": 1005,
+        "2022": 952
+      },
+      "keketatan_persen": 6.9,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 9.7
+    },
+    "snbt": {
+      "daya_tampung": 123,
+      "peminat": 1759,
+      "riwayat_peminat": {
+        "2024": 1759,
+        "2023": 1605,
+        "2022": 1520
+      },
+      "keketatan_persen": 6.99,
+      "rasio_persaingan": "1 : 14",
+      "rasio_angka": 14,
+      "kategori": "Sedang",
+      "kategori_en": "Moderate",
+      "badge_class": "badge-sedang",
+      "tren_pertumbuhan_persen": 9.6
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Teknologi Pangan di Universitas Mulawarman yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Teknologi Pangan program at Mulawarman University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
     "id": "uns-ilmu-administrasi-publik",
     "kode_ilustratif": "ILU-UNS-009",
     "nama_prodi": "Ilmu Administrasi Publik",
@@ -21340,10 +21712,10 @@ window.PTN_KEKETATAN_DATA = [
     }
   },
   {
-    "id": "uny-ilmu-administrasi-publik",
+    "id": "uny-pendidikan-bahasa-inggris",
     "kode_ilustratif": "ILU-UNY-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "nama_prodi": "Pendidikan Bahasa Inggris",
+    "nama_prodi_en": "Pendidikan Bahasa Inggris",
     "jenjang": "S1",
     "rumpun": "Soshum",
     "ptn_id": "UNY",
@@ -21399,418 +21771,46 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Pendidikan Bahasa Inggris di Universitas Negeri Yogyakarta yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Bahasa Inggris program at Yogyakarta State University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }
   },
   {
-    "id": "unnes-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNNES-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNNES",
-    "ptn_nama": "Universitas Negeri Semarang",
-    "ptn_nama_en": "Semarang State University",
-    "ptn_singkatan": "UNNES",
-    "ptn_kota": "Semarang",
-    "ptn_provinsi": "Jawa Tengah",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#EAB308",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unnes.ac.id",
-    "ptn_spmb_url": "https://spmb.unnes.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 61,
-      "peminat": 859,
-      "riwayat_peminat": {
-        "2024": 859,
-        "2023": 807,
-        "2022": 764
-      },
-      "keketatan_persen": 7.1,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
-    },
-    "snbt": {
-      "daya_tampung": 103,
-      "peminat": 1430,
-      "riwayat_peminat": {
-        "2024": 1430,
-        "2023": 1344,
-        "2022": 1272
-      },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "um-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UM-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UM",
-    "ptn_nama": "Universitas Negeri Malang",
-    "ptn_nama_en": "State University of Malang",
-    "ptn_singkatan": "UM",
-    "ptn_kota": "Malang",
-    "ptn_provinsi": "Jawa Timur",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#1D4ED8",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://um.ac.id",
-    "ptn_spmb_url": "https://seleksi.um.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 64,
-      "peminat": 901,
-      "riwayat_peminat": {
-        "2024": 901,
-        "2023": 846,
-        "2022": 801
-      },
-      "keketatan_persen": 7.1,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.5
-    },
-    "snbt": {
-      "daya_tampung": 107,
-      "peminat": 1486,
-      "riwayat_peminat": {
-        "2024": 1486,
-        "2023": 1396,
-        "2022": 1322
-      },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unp-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNP-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNP",
-    "ptn_nama": "Universitas Negeri Padang",
-    "ptn_nama_en": "Padang State University",
-    "ptn_singkatan": "UNP",
-    "ptn_kota": "Padang",
-    "ptn_provinsi": "Sumatera Barat",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#E11D48",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unp.ac.id",
-    "ptn_spmb_url": "https://spmb.unp.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 67,
-      "peminat": 943,
-      "riwayat_peminat": {
-        "2024": 943,
-        "2023": 886,
-        "2022": 839
-      },
-      "keketatan_persen": 7.1,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
-    },
-    "snbt": {
-      "daya_tampung": 111,
-      "peminat": 1541,
-      "riwayat_peminat": {
-        "2024": 1541,
-        "2023": 1448,
-        "2022": 1371
-      },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unri-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNRI-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNRI",
-    "ptn_nama": "Universitas Riau",
-    "ptn_nama_en": "Riau University",
-    "ptn_singkatan": "UNRI",
-    "ptn_kota": "Pekanbaru",
-    "ptn_provinsi": "Riau",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#0D9488",
-    "ptn_klaster": "PTN-BLU",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unri.ac.id",
-    "ptn_spmb_url": "https://um.unri.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 70,
-      "peminat": 985,
-      "riwayat_peminat": {
-        "2024": 985,
-        "2023": 925,
-        "2022": 876
-      },
-      "keketatan_persen": 7.11,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.5
-    },
-    "snbt": {
-      "daya_tampung": 115,
-      "peminat": 1597,
-      "riwayat_peminat": {
-        "2024": 1597,
-        "2023": 1501,
-        "2022": 1421
-      },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
-      "kategori": "Sedang",
-      "kategori_en": "Moderate",
-      "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "untan-ilmu-administrasi-publik",
+    "id": "untan-ilmu-kelautan",
     "kode_ilustratif": "ILU-UNTAN-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "nama_prodi": "Ilmu Kelautan",
+    "nama_prodi_en": "Ilmu Kelautan",
     "jenjang": "S1",
-    "rumpun": "Soshum",
+    "rumpun": "Saintek",
     "ptn_id": "UNTAN",
     "ptn_nama": "Universitas Tanjungpura",
     "ptn_nama_en": "Tanjungpura University",
@@ -21864,92 +21864,92 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Ilmu Kelautan di Universitas Tanjungpura yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Ilmu Kelautan program at Tanjungpura University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }
   },
   {
-    "id": "unmul-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNMUL-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "id": "unri-agribisnis",
+    "kode_ilustratif": "ILU-UNRI-006",
+    "nama_prodi": "Agribisnis",
+    "nama_prodi_en": "Agribisnis",
     "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNMUL",
-    "ptn_nama": "Universitas Mulawarman",
-    "ptn_nama_en": "Mulawarman University",
-    "ptn_singkatan": "UNMUL",
-    "ptn_kota": "Samarinda",
-    "ptn_provinsi": "Kalimantan Timur",
-    "ptn_wilayah": "Kalimantan",
+    "rumpun": "Saintek",
+    "ptn_id": "UNRI",
+    "ptn_nama": "Universitas Riau",
+    "ptn_nama_en": "Riau University",
+    "ptn_singkatan": "UNRI",
+    "ptn_kota": "Pekanbaru",
+    "ptn_provinsi": "Riau",
+    "ptn_wilayah": "Sumatera",
     "ptn_tipe": "PTN",
-    "ptn_warna": "#0284C7",
+    "ptn_warna": "#0D9488",
     "ptn_klaster": "PTN-BLU",
     "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unmul.ac.id",
-    "ptn_spmb_url": "https://spmb.unmul.ac.id",
+    "ptn_website": "https://unri.ac.id",
+    "ptn_spmb_url": "https://um.unri.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
-      "daya_tampung": 76,
-      "peminat": 1070,
+      "daya_tampung": 70,
+      "peminat": 955,
       "riwayat_peminat": {
-        "2024": 1070,
-        "2023": 1005,
-        "2022": 952
+        "2024": 955,
+        "2023": 925,
+        "2022": 876
       },
-      "keketatan_persen": 7.1,
+      "keketatan_persen": 7.33,
       "rasio_persaingan": "1 : 14",
       "rasio_angka": 14,
       "kategori": "Sedang",
       "kategori_en": "Moderate",
       "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.5
+      "tren_pertumbuhan_persen": 3.2
     },
     "snbt": {
-      "daya_tampung": 123,
-      "peminat": 1708,
+      "daya_tampung": 115,
+      "peminat": 1549,
       "riwayat_peminat": {
-        "2024": 1708,
-        "2023": 1605,
-        "2022": 1520
+        "2024": 1549,
+        "2023": 1501,
+        "2022": 1421
       },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
+      "keketatan_persen": 7.42,
+      "rasio_persaingan": "1 : 13",
+      "rasio_angka": 13,
       "kategori": "Sedang",
       "kategori_en": "Moderate",
       "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
+      "tren_pertumbuhan_persen": 3.2
     },
     "jalur": [
       "snbp",
@@ -21957,92 +21957,92 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Agribisnis di Universitas Riau yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Agribisnis program at Riau University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }
   },
   {
-    "id": "unsrat-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNSRAT-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "id": "unp-pendidikan-fisika",
+    "kode_ilustratif": "ILU-UNP-006",
+    "nama_prodi": "Pendidikan Fisika",
+    "nama_prodi_en": "Pendidikan Fisika",
     "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNSRAT",
-    "ptn_nama": "Universitas Sam Ratulangi",
-    "ptn_nama_en": "Sam Ratulangi University",
-    "ptn_singkatan": "UNSRAT",
-    "ptn_kota": "Manado",
-    "ptn_provinsi": "Sulawesi Utara",
-    "ptn_wilayah": "Sulawesi",
+    "rumpun": "Saintek",
+    "ptn_id": "UNP",
+    "ptn_nama": "Universitas Negeri Padang",
+    "ptn_nama_en": "Padang State University",
+    "ptn_singkatan": "UNP",
+    "ptn_kota": "Padang",
+    "ptn_provinsi": "Sumatera Barat",
+    "ptn_wilayah": "Sumatera",
     "ptn_tipe": "PTN",
-    "ptn_warna": "#2563EB",
-    "ptn_klaster": "PTN-BLU",
+    "ptn_warna": "#E11D48",
+    "ptn_klaster": "PTN-BH",
     "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unsrat.ac.id",
-    "ptn_spmb_url": "https://pmb.unsrat.ac.id",
+    "ptn_website": "https://unp.ac.id",
+    "ptn_spmb_url": "https://spmb.unp.ac.id",
     "akreditasi_prodi": "belum diverifikasi",
     "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
-      "daya_tampung": 79,
-      "peminat": 1112,
+      "daya_tampung": 67,
+      "peminat": 886,
       "riwayat_peminat": {
-        "2024": 1112,
-        "2023": 1045,
-        "2022": 989
+        "2024": 886,
+        "2023": 886,
+        "2022": 839
       },
-      "keketatan_persen": 7.1,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
+      "keketatan_persen": 7.56,
+      "rasio_persaingan": "1 : 13",
+      "rasio_angka": 13,
       "kategori": "Sedang",
       "kategori_en": "Moderate",
       "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
+      "tren_pertumbuhan_persen": 0.0
     },
     "snbt": {
-      "daya_tampung": 127,
-      "peminat": 1763,
+      "daya_tampung": 111,
+      "peminat": 1449,
       "riwayat_peminat": {
-        "2024": 1763,
-        "2023": 1657,
-        "2022": 1569
+        "2024": 1449,
+        "2023": 1448,
+        "2022": 1371
       },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
+      "keketatan_persen": 7.66,
+      "rasio_persaingan": "1 : 13",
+      "rasio_angka": 13,
       "kategori": "Sedang",
       "kategori_en": "Moderate",
       "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
+      "tren_pertumbuhan_persen": 0.1
     },
     "jalur": [
       "snbp",
@@ -22050,46 +22050,46 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Pendidikan Fisika di Universitas Negeri Padang yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Fisika program at Padang State University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }
   },
   {
-    "id": "unram-ilmu-administrasi-publik",
+    "id": "unram-peternakan",
     "kode_ilustratif": "ILU-UNRAM-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "nama_prodi": "Peternakan",
+    "nama_prodi_en": "Peternakan",
     "jenjang": "S1",
-    "rumpun": "Soshum",
+    "rumpun": "Saintek",
     "ptn_id": "UNRAM",
     "ptn_nama": "Universitas Mataram",
     "ptn_nama_en": "University of Mataram",
@@ -22107,35 +22107,35 @@ window.PTN_KEKETATAN_DATA = [
     "data_status": "illustrative_benchmark_v1_prototype",
     "snbp": {
       "daya_tampung": 82,
-      "peminat": 1154,
+      "peminat": 1085,
       "riwayat_peminat": {
-        "2024": 1154,
+        "2024": 1085,
         "2023": 1084,
         "2022": 1027
       },
-      "keketatan_persen": 7.11,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
+      "keketatan_persen": 7.56,
+      "rasio_persaingan": "1 : 13",
+      "rasio_angka": 13,
       "kategori": "Sedang",
       "kategori_en": "Moderate",
       "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.5
+      "tren_pertumbuhan_persen": 0.1
     },
     "snbt": {
       "daya_tampung": 131,
-      "peminat": 1819,
+      "peminat": 1710,
       "riwayat_peminat": {
-        "2024": 1819,
+        "2024": 1710,
         "2023": 1709,
         "2022": 1618
       },
-      "keketatan_persen": 7.2,
-      "rasio_persaingan": "1 : 14",
-      "rasio_angka": 14,
+      "keketatan_persen": 7.66,
+      "rasio_persaingan": "1 : 13",
+      "rasio_angka": 13,
       "kategori": "Sedang",
       "kategori_en": "Moderate",
       "badge_class": "badge-sedang",
-      "tren_pertumbuhan_persen": 6.4
+      "tren_pertumbuhan_persen": 0.1
     },
     "jalur": [
       "snbp",
@@ -22143,44 +22143,416 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Peternakan di Universitas Mataram yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Peternakan program at University of Mataram covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }
   },
   {
-    "id": "upnvjt-ilmu-administrasi-publik",
+    "id": "unand-ilmu-peternakan",
+    "kode_ilustratif": "ILU-UNAND-006",
+    "nama_prodi": "Ilmu Peternakan",
+    "nama_prodi_en": "Ilmu Peternakan",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNAND",
+    "ptn_nama": "Universitas Andalas",
+    "ptn_nama_en": "Andalas University",
+    "ptn_singkatan": "UNAND",
+    "ptn_kota": "Padang",
+    "ptn_provinsi": "Sumatera Barat",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#15803D",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unand.ac.id",
+    "ptn_spmb_url": "https://pmb.unand.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 79,
+      "peminat": 606,
+      "riwayat_peminat": {
+        "2024": 606,
+        "2023": 543,
+        "2022": 514
+      },
+      "keketatan_persen": 13.04,
+      "rasio_persaingan": "1 : 8",
+      "rasio_angka": 8,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 11.6
+    },
+    "snbt": {
+      "daya_tampung": 127,
+      "peminat": 954,
+      "riwayat_peminat": {
+        "2024": 954,
+        "2023": 855,
+        "2022": 810
+      },
+      "keketatan_persen": 13.31,
+      "rasio_persaingan": "1 : 8",
+      "rasio_angka": 8,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 11.6
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Ilmu Peternakan di Universitas Andalas yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Ilmu Peternakan program at Andalas University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unsri-ilmu-tanah",
+    "kode_ilustratif": "ILU-UNSRI-006",
+    "nama_prodi": "Ilmu Tanah",
+    "nama_prodi_en": "Ilmu Tanah",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNSRI",
+    "ptn_nama": "Universitas Sriwijaya",
+    "ptn_nama_en": "Sriwijaya University",
+    "ptn_singkatan": "UNSRI",
+    "ptn_kota": "Palembang / Indralaya",
+    "ptn_provinsi": "Sumatera Selatan",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#D97706",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unsri.ac.id",
+    "ptn_spmb_url": "https://usm.unsri.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 64,
+      "peminat": 491,
+      "riwayat_peminat": {
+        "2024": 491,
+        "2023": 439,
+        "2022": 416
+      },
+      "keketatan_persen": 13.03,
+      "rasio_persaingan": "1 : 8",
+      "rasio_angka": 8,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 11.8
+    },
+    "snbt": {
+      "daya_tampung": 107,
+      "peminat": 803,
+      "riwayat_peminat": {
+        "2024": 803,
+        "2023": 720,
+        "2022": 682
+      },
+      "keketatan_persen": 13.33,
+      "rasio_persaingan": "1 : 8",
+      "rasio_angka": 8,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 11.5
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Ilmu Tanah di Universitas Sriwijaya yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Ilmu Tanah program at Sriwijaya University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unila-pendidikan-biologi",
+    "kode_ilustratif": "ILU-UNILA-006",
+    "nama_prodi": "Pendidikan Biologi",
+    "nama_prodi_en": "Pendidikan Biologi",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "UNILA",
+    "ptn_nama": "Universitas Lampung",
+    "ptn_nama_en": "Lampung University",
+    "ptn_singkatan": "UNILA",
+    "ptn_kota": "Bandar Lampung",
+    "ptn_provinsi": "Lampung",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#2563EB",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unila.ac.id",
+    "ptn_spmb_url": "https://simanila.unila.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 61,
+      "peminat": 455,
+      "riwayat_peminat": {
+        "2024": 455,
+        "2023": 419,
+        "2022": 397
+      },
+      "keketatan_persen": 13.41,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 8.6
+    },
+    "snbt": {
+      "daya_tampung": 103,
+      "peminat": 752,
+      "riwayat_peminat": {
+        "2024": 752,
+        "2023": 693,
+        "2022": 657
+      },
+      "keketatan_persen": 13.7,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 8.5
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Pendidikan Biologi di Universitas Lampung yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Biologi program at Lampung University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "usk-pendidikan-sejarah",
+    "kode_ilustratif": "ILU-USK-006",
+    "nama_prodi": "Pendidikan Sejarah",
+    "nama_prodi_en": "Pendidikan Sejarah",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "USK",
+    "ptn_nama": "Universitas Syiah Kuala",
+    "ptn_nama_en": "Syiah Kuala University",
+    "ptn_singkatan": "USK",
+    "ptn_kota": "Banda Aceh",
+    "ptn_provinsi": "Aceh",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#F59E0B",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://usk.ac.id",
+    "ptn_spmb_url": "https://penerimaan.usk.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 76,
+      "peminat": 566,
+      "riwayat_peminat": {
+        "2024": 566,
+        "2023": 522,
+        "2022": 495
+      },
+      "keketatan_persen": 13.43,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 8.4
+    },
+    "snbt": {
+      "daya_tampung": 123,
+      "peminat": 898,
+      "riwayat_peminat": {
+        "2024": 898,
+        "2023": 828,
+        "2022": 784
+      },
+      "keketatan_persen": 13.7,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 8.5
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Pendidikan Sejarah di Universitas Syiah Kuala yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Sejarah program at Syiah Kuala University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "upnvjt-administrasi-bisnis",
     "kode_ilustratif": "ILU-UPNVJT-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "nama_prodi": "Administrasi Bisnis",
+    "nama_prodi_en": "Administrasi Bisnis",
     "jenjang": "S1",
     "rumpun": "Soshum",
     "ptn_id": "UPNVJT",
@@ -22236,790 +22608,46 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Administrasi Bisnis di UPN Veteran Jawa Timur yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Administrasi Bisnis program at UPN Veteran East Java covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }
   },
   {
-    "id": "ulm-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-ULM-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "ULM",
-    "ptn_nama": "Universitas Lambung Mangkurat",
-    "ptn_nama_en": "Lambung Mangkurat University",
-    "ptn_singkatan": "ULM",
-    "ptn_kota": "Banjarmasin",
-    "ptn_provinsi": "Kalimantan Selatan",
-    "ptn_wilayah": "Kalimantan",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#EAB308",
-    "ptn_klaster": "PTN-BLU",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://ulm.ac.id",
-    "ptn_spmb_url": "https://admisi.ulm.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 67,
-      "peminat": 485,
-      "riwayat_peminat": {
-        "2024": 485,
-        "2023": 460,
-        "2022": 436
-      },
-      "keketatan_persen": 13.81,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.4
-    },
-    "snbt": {
-      "daya_tampung": 111,
-      "peminat": 787,
-      "riwayat_peminat": {
-        "2024": 787,
-        "2023": 747,
-        "2022": 708
-      },
-      "keketatan_persen": 14.1,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.4
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "usu-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-USU-007",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "USU",
-    "ptn_nama": "Universitas Sumatera Utara",
-    "ptn_nama_en": "University of North Sumatra",
-    "ptn_singkatan": "USU",
-    "ptn_kota": "Medan",
-    "ptn_provinsi": "Sumatera Utara",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#16A34A",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://usu.ac.id",
-    "ptn_spmb_url": "https://penerimaan.usu.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 82,
-      "peminat": 594,
-      "riwayat_peminat": {
-        "2024": 594,
-        "2023": 564,
-        "2022": 534
-      },
-      "keketatan_persen": 13.8,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "snbt": {
-      "daya_tampung": 131,
-      "peminat": 929,
-      "riwayat_peminat": {
-        "2024": 929,
-        "2023": 882,
-        "2022": 836
-      },
-      "keketatan_persen": 14.1,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unila-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNILA-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNILA",
-    "ptn_nama": "Universitas Lampung",
-    "ptn_nama_en": "Lampung University",
-    "ptn_singkatan": "UNILA",
-    "ptn_kota": "Bandar Lampung",
-    "ptn_provinsi": "Lampung",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#2563EB",
-    "ptn_klaster": "PTN-BLU",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unila.ac.id",
-    "ptn_spmb_url": "https://simanila.unila.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 61,
-      "peminat": 442,
-      "riwayat_peminat": {
-        "2024": 442,
-        "2023": 419,
-        "2022": 397
-      },
-      "keketatan_persen": 13.8,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.5
-    },
-    "snbt": {
-      "daya_tampung": 103,
-      "peminat": 730,
-      "riwayat_peminat": {
-        "2024": 730,
-        "2023": 693,
-        "2022": 657
-      },
-      "keketatan_persen": 14.11,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unhas-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNHAS-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNHAS",
-    "ptn_nama": "Universitas Hasanuddin",
-    "ptn_nama_en": "Hasanuddin University",
-    "ptn_singkatan": "UNHAS",
-    "ptn_kota": "Makassar",
-    "ptn_provinsi": "Sulawesi Selatan",
-    "ptn_wilayah": "Sulawesi",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#DC2626",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unhas.ac.id",
-    "ptn_spmb_url": "https://regpmb.unhas.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 70,
-      "peminat": 507,
-      "riwayat_peminat": {
-        "2024": 507,
-        "2023": 481,
-        "2022": 456
-      },
-      "keketatan_persen": 13.81,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.4
-    },
-    "snbt": {
-      "daya_tampung": 115,
-      "peminat": 815,
-      "riwayat_peminat": {
-        "2024": 815,
-        "2023": 774,
-        "2022": 733
-      },
-      "keketatan_persen": 14.11,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "usk-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-USK-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "USK",
-    "ptn_nama": "Universitas Syiah Kuala",
-    "ptn_nama_en": "Syiah Kuala University",
-    "ptn_singkatan": "USK",
-    "ptn_kota": "Banda Aceh",
-    "ptn_provinsi": "Aceh",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#F59E0B",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://usk.ac.id",
-    "ptn_spmb_url": "https://penerimaan.usk.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 76,
-      "peminat": 550,
-      "riwayat_peminat": {
-        "2024": 550,
-        "2023": 522,
-        "2022": 495
-      },
-      "keketatan_persen": 13.82,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.4
-    },
-    "snbt": {
-      "daya_tampung": 123,
-      "peminat": 872,
-      "riwayat_peminat": {
-        "2024": 872,
-        "2023": 828,
-        "2022": 784
-      },
-      "keketatan_persen": 14.11,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unand-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNAND-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNAND",
-    "ptn_nama": "Universitas Andalas",
-    "ptn_nama_en": "Andalas University",
-    "ptn_singkatan": "UNAND",
-    "ptn_kota": "Padang",
-    "ptn_provinsi": "Sumatera Barat",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#15803D",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unand.ac.id",
-    "ptn_spmb_url": "https://pmb.unand.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 79,
-      "peminat": 572,
-      "riwayat_peminat": {
-        "2024": 572,
-        "2023": 543,
-        "2022": 514
-      },
-      "keketatan_persen": 13.81,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "snbt": {
-      "daya_tampung": 127,
-      "peminat": 900,
-      "riwayat_peminat": {
-        "2024": 900,
-        "2023": 855,
-        "2022": 810
-      },
-      "keketatan_persen": 14.11,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "untirta-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNTIRTA-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNTIRTA",
-    "ptn_nama": "Universitas Sultan Ageng Tirtayasa",
-    "ptn_nama_en": "Sultan Ageng Tirtayasa University",
-    "ptn_singkatan": "UNTIRTA",
-    "ptn_kota": "Serang",
-    "ptn_provinsi": "Banten",
-    "ptn_wilayah": "Jawa",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#B45309",
-    "ptn_klaster": "PTN-BLU",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://untirta.ac.id",
-    "ptn_spmb_url": "https://spmb.untirta.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 55,
-      "peminat": 398,
-      "riwayat_peminat": {
-        "2024": 398,
-        "2023": 378,
-        "2022": 358
-      },
-      "keketatan_persen": 13.82,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "snbt": {
-      "daya_tampung": 95,
-      "peminat": 673,
-      "riwayat_peminat": {
-        "2024": 673,
-        "2023": 639,
-        "2022": 605
-      },
-      "keketatan_persen": 14.12,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unsri-ilmu-administrasi-publik",
-    "kode_ilustratif": "ILU-UNSRI-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
-    "jenjang": "S1",
-    "rumpun": "Soshum",
-    "ptn_id": "UNSRI",
-    "ptn_nama": "Universitas Sriwijaya",
-    "ptn_nama_en": "Sriwijaya University",
-    "ptn_singkatan": "UNSRI",
-    "ptn_kota": "Palembang / Indralaya",
-    "ptn_provinsi": "Sumatera Selatan",
-    "ptn_wilayah": "Sumatera",
-    "ptn_tipe": "PTN",
-    "ptn_warna": "#D97706",
-    "ptn_klaster": "PTN-BH",
-    "ptn_akreditasi": "belum diverifikasi",
-    "ptn_website": "https://unsri.ac.id",
-    "ptn_spmb_url": "https://usm.unsri.ac.id",
-    "akreditasi_prodi": "belum diverifikasi",
-    "data_status": "illustrative_benchmark_v1_prototype",
-    "snbp": {
-      "daya_tampung": 64,
-      "peminat": 463,
-      "riwayat_peminat": {
-        "2024": 463,
-        "2023": 439,
-        "2022": 416
-      },
-      "keketatan_persen": 13.82,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.5
-    },
-    "snbt": {
-      "daya_tampung": 107,
-      "peminat": 758,
-      "riwayat_peminat": {
-        "2024": 758,
-        "2023": 720,
-        "2022": 682
-      },
-      "keketatan_persen": 14.12,
-      "rasio_persaingan": "1 : 7",
-      "rasio_angka": 7,
-      "kategori": "Terbuka",
-      "kategori_en": "Open",
-      "badge_class": "badge-terbuka",
-      "tren_pertumbuhan_persen": 5.3
-    },
-    "jalur": [
-      "snbp",
-      "snbt"
-    ],
-    "profil": {
-      "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
-      },
-      "fokus": {
-        "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
-        ],
-        "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
-        ]
-      },
-      "karir": {
-        "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
-        ],
-        "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
-        ]
-      }
-    }
-  },
-  {
-    "id": "unud-ilmu-administrasi-publik",
+    "id": "unud-agroekoteknologi",
     "kode_ilustratif": "ILU-UNUD-006",
-    "nama_prodi": "Ilmu Administrasi Publik",
-    "nama_prodi_en": "Public Administration",
+    "nama_prodi": "Agroekoteknologi",
+    "nama_prodi_en": "Agroekoteknologi",
     "jenjang": "S1",
-    "rumpun": "Soshum",
+    "rumpun": "Saintek",
     "ptn_id": "UNUD",
     "ptn_nama": "Universitas Udayana",
     "ptn_nama_en": "Udayana University",
@@ -23073,35 +22701,407 @@ window.PTN_KEKETATAN_DATA = [
     ],
     "profil": {
       "deskripsi": {
-        "id": "Studi perumusan kebijakan publik, reformasi birokrasi, tata kelola pemerintahan yang baik, dan manajemen pelayanan publik.",
-        "en": "Study of public policy formulation, bureaucratic reform, good governance, and public service management."
+        "id": "Program studi Agroekoteknologi di Universitas Udayana yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Agroekoteknologi program at Udayana University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
       },
       "fokus": {
         "id": [
-          "Analisis Kebijakan Publik",
-          "Manajemen Organisasi Sektor Publik",
-          "E-Government & Inovasi Layanan",
-          "Keuangan Publik"
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
         ],
         "en": [
-          "Public Policy Analysis",
-          "Public Sector Management",
-          "E-Government & Service Innovation",
-          "Public Finance"
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
         ]
       },
       "karir": {
         "id": [
-          "Analis Kebijakan Publik",
-          "Aparatur Sipil Negara (ASN)",
-          "Konsultan Tata Kelola",
-          "Program Officer NGO/LSM"
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
         ],
         "en": [
-          "Public Policy Analyst",
-          "Civil Service Officer",
-          "Governance Consultant",
-          "NGO Program Officer"
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "unhas-sastra-inggris",
+    "kode_ilustratif": "ILU-UNHAS-006",
+    "nama_prodi": "Sastra Inggris",
+    "nama_prodi_en": "Sastra Inggris",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNHAS",
+    "ptn_nama": "Universitas Hasanuddin",
+    "ptn_nama_en": "Hasanuddin University",
+    "ptn_singkatan": "UNHAS",
+    "ptn_kota": "Makassar",
+    "ptn_provinsi": "Sulawesi Selatan",
+    "ptn_wilayah": "Sulawesi",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#DC2626",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://unhas.ac.id",
+    "ptn_spmb_url": "https://regpmb.unhas.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 70,
+      "peminat": 492,
+      "riwayat_peminat": {
+        "2024": 492,
+        "2023": 481,
+        "2022": 456
+      },
+      "keketatan_persen": 14.23,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 2.3
+    },
+    "snbt": {
+      "daya_tampung": 115,
+      "peminat": 791,
+      "riwayat_peminat": {
+        "2024": 791,
+        "2023": 774,
+        "2022": 733
+      },
+      "keketatan_persen": 14.54,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 2.2
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Sastra Inggris di Universitas Hasanuddin yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Sastra Inggris program at Hasanuddin University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "untirta-pendidikan-geografi",
+    "kode_ilustratif": "ILU-UNTIRTA-006",
+    "nama_prodi": "Pendidikan Geografi",
+    "nama_prodi_en": "Pendidikan Geografi",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "UNTIRTA",
+    "ptn_nama": "Universitas Sultan Ageng Tirtayasa",
+    "ptn_nama_en": "Sultan Ageng Tirtayasa University",
+    "ptn_singkatan": "UNTIRTA",
+    "ptn_kota": "Serang",
+    "ptn_provinsi": "Banten",
+    "ptn_wilayah": "Jawa",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#B45309",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://untirta.ac.id",
+    "ptn_spmb_url": "https://spmb.untirta.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 55,
+      "peminat": 386,
+      "riwayat_peminat": {
+        "2024": 386,
+        "2023": 378,
+        "2022": 358
+      },
+      "keketatan_persen": 14.25,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 2.1
+    },
+    "snbt": {
+      "daya_tampung": 95,
+      "peminat": 653,
+      "riwayat_peminat": {
+        "2024": 653,
+        "2023": 639,
+        "2022": 605
+      },
+      "keketatan_persen": 14.55,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": 2.2
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Pendidikan Geografi di Universitas Sultan Ageng Tirtayasa yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Geografi program at Sultan Ageng Tirtayasa University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ulm-pendidikan-kimia",
+    "kode_ilustratif": "ILU-ULM-006",
+    "nama_prodi": "Pendidikan Kimia",
+    "nama_prodi_en": "Pendidikan Kimia",
+    "jenjang": "S1",
+    "rumpun": "Saintek",
+    "ptn_id": "ULM",
+    "ptn_nama": "Universitas Lambung Mangkurat",
+    "ptn_nama_en": "Lambung Mangkurat University",
+    "ptn_singkatan": "ULM",
+    "ptn_kota": "Banjarmasin",
+    "ptn_provinsi": "Kalimantan Selatan",
+    "ptn_wilayah": "Kalimantan",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#EAB308",
+    "ptn_klaster": "PTN-BLU",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://ulm.ac.id",
+    "ptn_spmb_url": "https://admisi.ulm.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 67,
+      "peminat": 456,
+      "riwayat_peminat": {
+        "2024": 456,
+        "2023": 460,
+        "2022": 436
+      },
+      "keketatan_persen": 14.69,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": -0.9
+    },
+    "snbt": {
+      "daya_tampung": 111,
+      "peminat": 740,
+      "riwayat_peminat": {
+        "2024": 740,
+        "2023": 747,
+        "2022": 708
+      },
+      "keketatan_persen": 15.0,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": -0.9
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Pendidikan Kimia di Universitas Lambung Mangkurat yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Kimia program at Lambung Mangkurat University covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
+        ]
+      }
+    }
+  },
+  {
+    "id": "usu-pendidikan-bahasa-indonesia",
+    "kode_ilustratif": "ILU-USU-007",
+    "nama_prodi": "Pendidikan Bahasa Indonesia",
+    "nama_prodi_en": "Pendidikan Bahasa Indonesia",
+    "jenjang": "S1",
+    "rumpun": "Soshum",
+    "ptn_id": "USU",
+    "ptn_nama": "Universitas Sumatera Utara",
+    "ptn_nama_en": "University of North Sumatra",
+    "ptn_singkatan": "USU",
+    "ptn_kota": "Medan",
+    "ptn_provinsi": "Sumatera Utara",
+    "ptn_wilayah": "Sumatera",
+    "ptn_tipe": "PTN",
+    "ptn_warna": "#16A34A",
+    "ptn_klaster": "PTN-BH",
+    "ptn_akreditasi": "belum diverifikasi",
+    "ptn_website": "https://usu.ac.id",
+    "ptn_spmb_url": "https://penerimaan.usu.ac.id",
+    "akreditasi_prodi": "belum diverifikasi",
+    "data_status": "illustrative_benchmark_v1_prototype",
+    "snbp": {
+      "daya_tampung": 82,
+      "peminat": 558,
+      "riwayat_peminat": {
+        "2024": 558,
+        "2023": 564,
+        "2022": 534
+      },
+      "keketatan_persen": 14.7,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": -1.1
+    },
+    "snbt": {
+      "daya_tampung": 131,
+      "peminat": 873,
+      "riwayat_peminat": {
+        "2024": 873,
+        "2023": 882,
+        "2022": 836
+      },
+      "keketatan_persen": 15.01,
+      "rasio_persaingan": "1 : 7",
+      "rasio_angka": 7,
+      "kategori": "Terbuka",
+      "kategori_en": "Open",
+      "badge_class": "badge-terbuka",
+      "tren_pertumbuhan_persen": -1.0
+    },
+    "jalur": [
+      "snbp",
+      "snbt"
+    ],
+    "profil": {
+      "deskripsi": {
+        "id": "Program studi Pendidikan Bahasa Indonesia di Universitas Sumatera Utara yang mempelajari fondasi keilmuan, metode analisis, serta penerapan praktis di bidangnya (status akreditasi belum diverifikasi di dataset ini).",
+        "en": "The Pendidikan Bahasa Indonesia program at University of North Sumatra covering core disciplinary foundations, analytical methods, and applied practice (accreditation status not verified in this dataset)."
+      },
+      "fokus": {
+        "id": [
+          "Fondasi Keilmuan",
+          "Penerapan Praktik",
+          "Riset & Analisis",
+          "Etika Profesi"
+        ],
+        "en": [
+          "Core Foundations",
+          "Applied Practice",
+          "Research & Analytics",
+          "Professional Ethics"
+        ]
+      },
+      "karir": {
+        "id": [
+          "Praktisi Profesional",
+          "Akademisi / Peneliti",
+          "Konsultan Spesialis",
+          "Wirausahawan"
+        ],
+        "en": [
+          "Professional Practitioner",
+          "Academic / Researcher",
+          "Specialist Consultant",
+          "Entrepreneur"
         ]
       }
     }

@@ -383,3 +383,19 @@ class TestJudgeFixes(unittest.TestCase):
         self.assertNotIn('Rasio Terbesar',html)
         self.assertIn('Simulasikan Pasangan Saya',html)
         self.assertIn('Rasio keketatan ≠ probabilitas lolos',html)
+
+class TestReauditFixes(unittest.TestCase):
+    def test_default_simulator_balanced_and_disclosure(self):
+        import pathlib; html=pathlib.Path('index.html').read_text()
+        self.assertIn("let currentTab = 'simulator'",html)
+        self.assertIn('ugm-psikologi',html); self.assertIn('uns-ilmu-administrasi-publik',html)
+        self.assertIn('Dibuat dengan bantuan AI',html)
+        self.assertIn('Rencana Evaluasi (Belum Ada User Testing)',html)
+        self.assertIn('BUKAN Pilihan 2 SNBP atau SNBT',html)
+        self.assertIn('Perguruan Tinggi Indonesia',html)
+    def test_loose_pool_diverse(self):
+        import json,pathlib,collections
+        rows=json.loads(pathlib.Path('data/ptn_keketatan.json').read_text())
+        loose=[r for r in rows if r.get('snbt') and r['snbt']['keketatan_persen']>5]
+        self.assertGreaterEqual(len({r['nama_prodi'] for r in loose}),15)
+        self.assertEqual({r['rumpun'] for r in loose},{'Saintek','Soshum'})
