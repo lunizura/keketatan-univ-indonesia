@@ -301,8 +301,8 @@ class TestHonestyAndSeparation(unittest.TestCase):
 
     def test_simulator_logic_guards(self):
         # Duplicate and inverted checks must precede any hybrid/balanced praise.
-        self.assertLess(self.html.index("isDuplicate"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
-        self.assertLess(self.html.index("isInverted"), self.html.index("PTN (SNBP/SNBT) + PTS Mandiri Terpisah"))
+        self.assertLess(self.html.index("isDuplicate"), self.html.index("PTN (SNBP/SNBT) + PTS (Pendaftaran Terpisah)"))
+        self.assertLess(self.html.index("isInverted"), self.html.index("PTN (SNBP/SNBT) + PTS (Pendaftaran Terpisah)"))
         self.assertIn("uns-ilmu-administrasi-publik", self.html)  # balanced preset, not inverted
         self.assertNotIn("ui-teknik-informatika", self.html)
         self.assertIn("ui-ilmu-komputer", self.html)
@@ -311,8 +311,12 @@ class TestHonestyAndSeparation(unittest.TestCase):
         self.assertIn("m2.keketatan_persen <= m1.keketatan_persen", self.html)
         self.assertIn("isEqualSelectivity", self.html)
         self.assertIn("isNotLooser", self.html)
-        # PTS output card is labelled separate independent admission, not Pilihan 2.
-        self.assertIn("Mandiri PTS terpisah (", self.html)
+        # PTS output card is labelled separate private admission, not Pilihan 2,
+        # and never conflated with official PTN Seleksi Mandiri.
+        self.assertIn("PTS (Pendaftaran Terpisah)", self.html)
+        self.assertNotIn("Mandiri PTS", self.html)
+        self.assertNotIn("mandiri PTS", self.html)
+        self.assertIn("Seleksi Mandiri resmi adalah jalur PTN", self.html)
         self.assertIn("bukan Pilihan 2 SNBP/SNBT", self.html)
         # Probability language softened to illustrative ratio, not admission probability.
         self.assertNotIn("semakin kecil probabilitas lolos", self.readme)
@@ -343,6 +347,85 @@ class TestHonestyAndSeparation(unittest.TestCase):
             'lastFocusedElement',
         ):
             self.assertIn(marker, self.html, f"Missing accessibility marker: {marker}")
+        # 2026-12-25 ConstructEd fix swarm: honest verdict wording.
+        self.assertIn("Lebih Seimbang: Cadangan Lebih Longgar, Bukan Jaminan", self.html)
+        self.assertNotIn("Jadi Jaring Pengaman", self.html)
+        self.assertIn("selisihnya minimal 1 poin persentase", self.html)
+        self.assertIn("bukan aman dan bukan jaminan lolos", self.html)
+        # One choice is allowed on both tracks; no forced Pilihan 2 PTN.
+        self.assertNotIn("tetap butuh", self.html)
+        self.assertNotIn("harus memilih Pilihan 2", self.html)
+        self.assertIn("Pilihan 2 PTN tidak wajib", self.html)
+        # SNBP lockout + firm 2027 province rule, never suppressed in the
+        # balanced case (extraNotes are pushed unconditionally).
+        self.assertIn("lulus SNBP 2025, 2026, atau 2027 tidak dapat mendaftar UTBK-SNBT 2027", self.html)
+        self.assertIn("Seleksi Mandiri PTN 2027 di PTN mana pun", self.html)
+        self.assertIn("SNBP lintas provinsi (aturan 2027)", self.html)
+        self.assertIn("recommendations.push(...extraNotes);", self.html)
+        self.assertNotIn("if (!(m2.keketatan_persen > m1.keketatan_persen", self.html)
+        # SNBT 2027 max-4 composition limits; simulator models 2 main choices.
+        self.assertIn("Catatan SNBT 2027: maksimal 4 program studi PTN", self.html)
+        self.assertIn("minimal 1 D3", self.html)
+        self.assertIn("simulator ini memodelkan 2 pilihan utama", self.html)
+        # Supporting subjects: at most 2, set by the PTN; no linearity claim.
+        self.assertNotIn("linieritas", self.html)
+        self.assertIn("mata pelajaran pendukung maksimal 2 dan ditetapkan oleh PTN", self.html)
+        # Jargon expansions + Terbuka gloss on site.
+        for gloss in (
+            "Seleksi Nasional Berdasarkan Prestasi",
+            "Seleksi Nasional Berdasarkan Tes",
+            "perguruan tinggi negeri",
+            "perguruan tinggi swasta",
+            "bukan Universitas Terbuka",
+        ):
+            self.assertIn(gloss, self.html)
+        # Measurable evaluation plan, still no real user testing.
+        self.assertIn("12 siswa Kelas 12 / gap-year", self.html)
+        self.assertIn("minimal 10 dari 12 siswa", self.html)
+        self.assertIn("belum ada user testing", self.html)
+        self.assertIn("12 Kelas 12 / gap-year students", self.readme)
+        self.assertIn("at least 10 of 12 students", self.readme)
+        # Unsupported-claim softening.
+        self.assertNotIn("50 top universities", self.readme)
+        self.assertNotIn("historical applicant trajectories", self.readme)
+        self.assertNotIn("bridges that gap", self.readme)
+        self.assertNotIn("Balanced competition", self.readme)
+
+
+class TestMissBothEstimate(unittest.TestCase):
+    """Rough miss-both estimate (1-p1)(1-p2) shown on every pair verdict."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(INDEX_HTML, encoding="utf-8") as f:
+            cls.html = f.read()
+
+    @staticmethod
+    def miss_both(p1_percent, p2_percent):
+        # Mirror of estimateMissBothPercent() in index.html.
+        return (1 - p1_percent / 100) * (1 - p2_percent / 100) * 100
+
+    def test_miss_both_formula_and_caveats_present(self):
+        self.assertIn("function estimateMissBothPercent(p1Percent, p2Percent)", self.html)
+        self.assertIn("(1 - p1Percent / 100) * (1 - p2Percent / 100) * 100", self.html)
+        self.assertIn("Estimasi kasar tidak lolos keduanya", self.html)
+        self.assertIn("asumsi kedua hasil independen", self.html)
+        self.assertIn("bukan peluang pribadi kamu: rasio keketatan ≠ probabilitas lolos", self.html)
+        # Indonesian percent formatting (comma decimal separator).
+        self.assertIn("replace('.', ',')", self.html)
+        # Duplicate slots must not be treated as two independent chances.
+        self.assertIn("bukan dua peluang terpisah", self.html)
+
+    def test_miss_both_numeric_examples(self):
+        # Default Lebih Seimbang preset (SNBT illustrative): 2.15% + 7.20%.
+        self.assertAlmostEqual(self.miss_both(2.15, 7.20), 90.8048, places=4)
+        self.assertEqual(f"{self.miss_both(2.15, 7.20):.1f}".replace(".", ","), "90,8")
+        # Extreme pair, both Sangat Ketat: 1.00% + 2.00% -> 97.02% miss both.
+        self.assertAlmostEqual(self.miss_both(1.00, 2.00), 97.02, places=4)
+        # Looser backup lowers the estimate but never to a guarantee:
+        # 2.00% + 20.00% -> 78.40% miss both.
+        self.assertAlmostEqual(self.miss_both(2.00, 20.00), 78.40, places=4)
+        self.assertGreater(self.miss_both(2.00, 20.00), 0)
 
 
 class TestEmojiExclusion(unittest.TestCase):

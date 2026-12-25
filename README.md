@@ -1,7 +1,7 @@
 # Prototype Indeks Keketatan Perguruan Tinggi Indonesia - Dataset Ilustratif (Bukan Resmi)
 ### Illustrative Benchmark Dataset (v1 Prototype) - NOT official SNPMB data
 
-> **Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi.** Semua angka daya tampung/peminat di repositori ini adalah contoh sintetis/benchmark untuk demonstrasi antarmuka dan simulator. Angka ini **bukan** data BPPP/SNPMB, **bukan** kompilasi portal resmi, dan tidak boleh dipakai untuk keputusan pendaftaran nyata. Verifikasi angka resmi di https://snpmb.id dan portal penerimaan kampus. SNBP/SNBT hanya untuk PTN (235 prodi ilustratif); 15 PTS (90 prodi) hanya ditampilkan terpisah sebagai contoh jalur mandiri ilustratif karena PTS tidak ikut SNBP/SNBT.
+> **Dataset Ilustratif (v1 Prototype) - data ilustratif, bukan resmi.** Semua angka daya tampung/peminat di repositori ini adalah contoh sintetis/benchmark untuk demonstrasi antarmuka dan simulator. Angka ini **bukan** data BPPP/SNPMB, **bukan** kompilasi portal resmi, dan tidak boleh dipakai untuk keputusan pendaftaran nyata. Verifikasi angka resmi di https://snpmb.id dan portal penerimaan kampus. SNBP/SNBT hanya untuk PTN (235 prodi ilustratif); 15 PTS (90 prodi) hanya ditampilkan terpisah sebagai contoh pendaftaran PTS terpisah (ilustratif) karena PTS tidak ikut SNBP/SNBT dan bukan Pilihan 2. Seleksi Mandiri resmi adalah jalur PTN yang diselenggarakan masing-masing PTN dan dapat menggunakan nilai UTBK.
 
 [![CI](https://github.com/lunizura/keketatan-univ-indonesia/actions/workflows/ci.yml/badge.svg)](https://github.com/lunizura/keketatan-univ-indonesia/actions)
 [![Dataset](https://img.shields.io/badge/Dataset-325%20Prodi-blue.svg)](data/ptn_keketatan.json)
@@ -26,13 +26,13 @@
 ## Bahasa Indonesia
 
 ### 1. Latar Belakang & Tujuan
-Setiap tahun, ratusan ribu calon mahasiswa baru menghadapi dilema dalam menentukan pilihan program studi pada seleksi nasional penerimaan mahasiswa baru (SNBP dan SNBT) serta seleksi perguruan tinggi swasta terkemuka. Ketimpangan informasi mengenai rasio persaingan nyata (*selectivity ratio*) kerap mengakibatkan pemilihan kombinasi jurusan yang terlalu berisiko (*high-risk portfolio*), ketiadaan jaring pengaman (*safety net*), atau urutan pilihan yang tidak realistis.
+Setiap tahun, ratusan ribu calon mahasiswa baru menghadapi dilema dalam menentukan pilihan program studi pada seleksi nasional penerimaan mahasiswa baru (SNBP dan SNBT) serta pendaftaran perguruan tinggi swasta yang terpisah. Ketimpangan informasi mengenai rasio persaingan (*selectivity ratio*) dapat membuat kombinasi jurusan terlalu berisiko (*high-risk portfolio*), tanpa cadangan yang lebih longgar, atau urutannya tidak realistis. Cadangan yang lebih longgar berarti lebih rendah risikonya, bukan aman dan bukan jaminan lolos.
 
 Prototype ini mendemonstrasikan cara calon mahasiswa dapat (dengan data resmi dari snpmb.id, bukan angka ilustratif di sini):
 - Membandingkan kuota kursi dengan jumlah peminat (di situs ini: angka ilustratif).
 - Mengidentifikasi jurusan dengan tingkat persaingan paling ketat dalam dataset ilustratif.
-- Membandingkan program studi sejenis lintas kampus: PTN pada SNBP/SNBT, PTS hanya pada bagian mandiri ilustratif terpisah (misal Ilmu Komputer UI/UGM/IPB vs Teknik Informatika ITB/ITS).
-- Mensimulasikan kombinasi Pilihan 1 dan Pilihan 2 PTN; PTS hanya sebagai pendaftaran mandiri terpisah di luar pasangan SNBP/SNBT.
+- Membandingkan program studi sejenis lintas kampus: PTN pada SNBP/SNBT, PTS hanya pada bagian PTS (pendaftaran terpisah, ilustratif) (misal Ilmu Komputer UI/UGM/IPB vs Teknik Informatika ITB/ITS).
+- Mensimulasikan kombinasi Pilihan 1 dan Pilihan 2 PTN (memilih 1 prodi saja boleh: SNBP maksimal 2 prodi, SNBT 2027 maksimal 4 prodi PTN dengan batas komposisi akademik/vokasi); PTS hanya sebagai pendaftaran terpisah di luar pasangan SNBP/SNBT.
 
 ---
 
@@ -48,7 +48,7 @@ Klasifikasi Tingkat Keketatan (skala kanonis proyek ini, bukan skala resmi SNPMB
 - **Sangat Ketat:** $< 2.50\%$ (Sangat ketat dalam dataset ilustratif, lebih dari 40 peminat per kursi, rasio $1 : 40$).
 - **Ketat:** $2.50\% - 5.00\%$ (Persaingan tinggi, rasio sekitar $1 : 20$ hingga $1 : 40$).
 - **Sedang:** $> 5.00\% - 10.00\%$ (Persaingan moderat, rasio sekitar $1 : 10$ hingga $1 : 20$).
-- **Terbuka:** $> 10.00\%$ (Rasio ilustratif relatif lebih longgar, rasio di bawah $1 : 10$; bukan probabilitas lolos).
+- **Terbuka:** $> 10.00\%$ (Paling longgar di skala ilustratif ini, bukan Universitas Terbuka; rasio di bawah $1 : 10$; bukan probabilitas lolos dan bukan jaminan).
 
 #### B. Rasio Persaingan (Competition Ratio)
 $$\text{Rasio} = 1 : \text{round}\left( \frac{\text{Jumlah Peminat}}{\text{Daya Tampung}} \right)$$
@@ -58,20 +58,20 @@ $$\text{Rasio} = 1 : \text{round}\left( \frac{\text{Jumlah Peminat}}{\text{Daya 
 
 ### 3. Struktur Dokumentasi & Direktori Referensi (Docs Inventory)
 
-Platform ini dilengkapi dengan basis dokumentasi komprehensif yang mencakup glosarium metrik, panduan analitis strategis, profil selektivitas universitas unggulan, serta skrip analitika distribusi:
+Platform ini dilengkapi dengan basis dokumentasi komprehensif yang mencakup glosarium metrik, panduan analitis strategis, profil selektivitas 26 institusi (ilustratif), serta skrip analitika distribusi:
 
 #### A. Glosarium & Standar Metrik Teknis (`docs/glossary/`)
 - [Formula & Metrik Keketatan](docs/glossary/keketatan_metrics.md): Definisi matematika rasio persaingan, rumus normalisasi persentase, dan klasifikasi ambang batas kompetisi.
 - [Mekanisme & Kuota Jalur SNBP](docs/glossary/snbp_mechanisms.md): Tata kelola kuota akreditasi sekolah (40%/25%/5%), sistem pemeringkatan elibilitas siswa, dan faktor sertifikat prestasi.
 - [Standar Skor UTBK & Desil SNBT](docs/glossary/snbt_utbk_scoring.md): Struktur subtes Tes Potensi Skolastik (TPS), Literasi Bahasa, Penalaran Matematika, dan rentang desil skor.
-- [Daya Tampung & Pergeseran Kapasitas](docs/glossary/daya_tampung.md): Analisis pergeseran alokasi kursi minimum SNBP (20%), SNBT (40%), dan Mandiri (maksimal 30-50%).
+- [Daya Tampung & Pergeseran Kapasitas](docs/glossary/daya_tampung.md): Analisis pergeseran alokasi kursi minimum SNBP (20%), SNBT (40% PTN BLU/Satker, 30% PTN-BH), dan Seleksi Mandiri PTN (sisa alokasi, maksimal 30-50%).
 - [Konversi Akreditasi BAN-PT & LAM](docs/glossary/akreditasi.md): Panduan kesetaraan status Akreditasi Unggul, Baik Sekali, Baik terhadap standar mutu nasional.
 
 #### B. Panduan Analitis Strategis (`docs/guides/`)
-- [Optimasi Portofolio Risiko SNBP & SNBT](docs/guides/portfolio_strategy.md): Panduan mitigasi risiko pemilihan 2 program studi, aturan urutan prioritas non-inversi, dan formasi jaring pengaman.
+- [Optimasi Portofolio Risiko SNBP & SNBT](docs/guides/portfolio_strategy.md): Panduan mitigasi risiko pemilihan program studi, aturan urutan prioritas, dan cadangan yang lebih longgar (bukan jaminan).
 - [Analisis Disparitas Selektivitas Regional](docs/guides/regional_analysis.md): Kajian analitis komparatif tingkat keketatan antara klaster Pulau Jawa vs luar Pulau Jawa.
 
-#### C. Profil Selektivitas 26 Institusi Unggulan (`docs/universities/`)
+#### C. Profil Selektivitas 26 Institusi (`docs/universities/`, ilustratif)
 Profil institusional dengan tabel keketatan **ilustratif** (bukan resmi; nilai tabel dapat berbeda dari dataset dan tidak boleh dikutip sebagai data resmi):
 - **Jawa:**
   - [Universitas Indonesia (UI)](docs/universities/ui.md)
@@ -151,46 +151,47 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
 | 33 | UNSRAT | Universitas Sam Ratulangi | PTN | Sulawesi | Manado | belum diverifikasi | PTN-BLU |
 | 34 | UNUD | Universitas Udayana | PTN | Bali-Nusa Tenggara | Badung / Denpasar | belum diverifikasi | PTN-BLU |
 | 35 | UNRAM | Universitas Mataram | PTN | Bali-Nusa Tenggara | Mataram | belum diverifikasi | PTN-BLU |
-| 36 | TELKOM | Telkom University | PTS | Jawa | Bandung | belum diverifikasi | PTS (mandiri ilustratif) |
-| 37 | BINUS | Bina Nusantara University | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
-| 38 | UII | Universitas Islam Indonesia | PTS | Jawa | Sleman | belum diverifikasi | PTS (mandiri ilustratif) |
-| 39 | UMY | Universitas Muhammadiyah Yogyakarta | PTS | Jawa | Bantul | belum diverifikasi | PTS (mandiri ilustratif) |
-| 40 | UNPAR | Universitas Katolik Parahyangan | PTS | Jawa | Bandung | belum diverifikasi | PTS (mandiri ilustratif) |
-| 41 | ATMAJAYA | Unika Atma Jaya | PTS | Jawa | Jakarta Selatan | belum diverifikasi | PTS (mandiri ilustratif) |
-| 42 | UPH | Universitas Pelita Harapan | PTS | Jawa | Tangerang | belum diverifikasi | PTS (mandiri ilustratif) |
-| 43 | TRISAKTI | Universitas Trisakti | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
-| 44 | UNTAR | Universitas Tarumanagara | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
-| 45 | UMN | Universitas Multimedia Nusantara | PTS | Jawa | Tangerang | belum diverifikasi | PTS (mandiri ilustratif) |
-| 46 | PETRA | Universitas Kristen Petra | PTS | Jawa | Surabaya | belum diverifikasi | PTS (mandiri ilustratif) |
-| 47 | UMS | Universitas Muhammadiyah Surakarta | PTS | Jawa | Surakarta | belum diverifikasi | PTS (mandiri ilustratif) |
-| 48 | PRESUNIV | President University | PTS | Jawa | Cikarang | belum diverifikasi | PTS (mandiri ilustratif) |
-| 49 | USD | Universitas Sanata Dharma | PTS | Jawa | Sleman / Yogyakarta | belum diverifikasi | PTS (mandiri ilustratif) |
-| 50 | MERCU | Universitas Mercu Buana | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (mandiri ilustratif) |
+| 36 | TELKOM | Telkom University | PTS | Jawa | Bandung | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 37 | BINUS | Bina Nusantara University | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 38 | UII | Universitas Islam Indonesia | PTS | Jawa | Sleman | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 39 | UMY | Universitas Muhammadiyah Yogyakarta | PTS | Jawa | Bantul | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 40 | UNPAR | Universitas Katolik Parahyangan | PTS | Jawa | Bandung | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 41 | ATMAJAYA | Unika Atma Jaya | PTS | Jawa | Jakarta Selatan | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 42 | UPH | Universitas Pelita Harapan | PTS | Jawa | Tangerang | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 43 | TRISAKTI | Universitas Trisakti | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 44 | UNTAR | Universitas Tarumanagara | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 45 | UMN | Universitas Multimedia Nusantara | PTS | Jawa | Tangerang | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 46 | PETRA | Universitas Kristen Petra | PTS | Jawa | Surabaya | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 47 | UMS | Universitas Muhammadiyah Surakarta | PTS | Jawa | Surakarta | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 48 | PRESUNIV | President University | PTS | Jawa | Cikarang | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 49 | USD | Universitas Sanata Dharma | PTS | Jawa | Sleman / Yogyakarta | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
+| 50 | MERCU | Universitas Mercu Buana | PTS | Jawa | Jakarta Barat | belum diverifikasi | PTS (pendaftaran terpisah, ilustratif) |
 
 ---
 
 ### 5. Fitur Utama Platform
 
 1. **Peringkat Terketat Nasional (National Leaderboard):**
-   - Menampilkan 50 jurusan teratas dalam dataset ilustratif. SNBP/SNBT: PTN saja; PTS hanya pada tab Mandiri PTS (Ilustratif).
+   - Menampilkan 50 jurusan teratas dalam dataset ilustratif. SNBP/SNBT: PTN saja; PTS hanya pada tab PTS (Pendaftaran Terpisah, Ilustratif).
    - Filter dinamis berdasarkan:
      - Jalur seleksi (SNBT vs SNBP).
      - Rumpun keilmuan (Sains & Teknologi vs Sosial & Humaniora; bukan jalur seleksi SNBT).
-     - Jalur menentukan tipe: SNBP/SNBT = PTN saja, Mandiri = PTS saja.
+     - Jalur menentukan tipe: SNBP/SNBT = PTN saja; tab PTS (pendaftaran terpisah) = PTS saja. Seleksi Mandiri resmi adalah jalur PTN per kampus, bukan tab PTS ini.
      - Wilayah geografis (Semua, Jawa, Sumatera, Kalimantan, Sulawesi, Bali-Nusa Tenggara).
    - Lencana status visual PTN/PTS dan tag wilayah untuk setiap baris data.
 
 2. **Komparasi Antar-Kampus (Head-to-Head Comparison):**
-   - Membandingkan angka ilustratif program studi sejenis; SNBP/SNBT hanya PTN, PTS hanya mandiri ilustratif.
+   - Membandingkan angka ilustratif program studi sejenis; SNBP/SNBT hanya PTN, PTS hanya pada pendaftaran terpisah ilustratif.
    - Visualisasi kartu ringkasan komparasi lengkap dengan indikator kampus terketat versus kampus paling rasional/terbuka.
 
 3. **Kalkulator & Simulator Strategi Portofolio (Choice Portfolio Simulator):**
-   - Menguji kombinasi Pilihan 1 dan Pilihan 2 PTN; PTS hanya sebagai mandiri terpisah.
+   - Menguji kombinasi Pilihan 1 dan Pilihan 2 PTN; PTS hanya sebagai pendaftaran terpisah. Setiap hasil menampilkan estimasi kasar tidak lolos keduanya, $(1-p_1)(1-p_2)$ dari persentase ilustratif dengan asumsi independen, disertai peringatan rasio keketatan bukan probabilitas lolos.
    - Deteksi otomatis profil risiko:
      - *Risiko Ekstrem:* Kedua pilihan berkeketatan $< 2.5\%$.
-     - *Urutan Terbalik / Sama Ketat:* Cadangan justru lebih ketat daripada Pilihan 1, atau sama ketatnya (persentase sama). Keduanya bukan jaring pengaman; seimbang mensyaratkan cadangan lebih longgar secara ketat (persentase lebih besar, bukan sama).
-     - *PTN + PTS mandiri terpisah:* PTS bukan Pilihan 2 SNBP/SNBT; urutan terbalik tetap diperingatkan, dan pilihan ganda tidak pernah disebut ideal.
-   - Dilengkapi preset siap pakai, termasuk contoh PTN + PTS mandiri terpisah dan preset Seimbang yang tidak terbalik.
+     - *Urutan Terbalik / Sama Ketat:* Cadangan justru lebih ketat daripada Pilihan 1, atau sama ketatnya (persentase sama). Keduanya bukan jaring pengaman.
+     - *Lebih Seimbang:* Cadangan lebih longgar secara ketat, kategori Sedang/Terbuka ($>5\%$), dan selisihnya minimal 1 poin persentase. Artinya cadangan lebih longgar dan lebih rendah risikonya, bukan aman dan bukan jaminan lolos.
+     - *PTN + PTS (pendaftaran terpisah):* PTS bukan Pilihan 2 SNBP/SNBT dan Pilihan 2 PTN tidak wajib (SNBP boleh 1-2 prodi; SNBT 2027 boleh 1-4 prodi PTN sesuai komposisi); urutan terbalik tetap diperingatkan, dan pilihan ganda tidak pernah disebut ideal. Peringatan SNBP: lulus SNBP 2025/2026/2027 menutup UTBK-SNBT 2027 dan Seleksi Mandiri PTN 2027.
+   - Dilengkapi preset siap pakai, termasuk contoh PTN + PTS pendaftaran terpisah dan preset Lebih Seimbang yang tidak terbalik.
 
 4. **Direktori Jelajah & Modal Detail:**
    - Filter komprehensif berdasarkan rumpun, wilayah geografis, tipe institusi, kampus spesifik, .
@@ -204,10 +205,10 @@ Dataset ilustratif mencakup 50 institusi di 5 wilayah. Akreditasi **tidak diveri
 ### 6. Struktur Berkas & Data Terbuka (Open Data)
 
 Dataset disediakan secara terbuka dan terstandardisasi dalam beberapa format:
-- `data/ptn_keketatan.json`: Dataset ilustratif 325 prodi (235 PTN SNBP/SNBT ilustratif + 90 PTS mandiri ilustratif, tanpa field snbp/snbt untuk PTS). Kode adalah `kode_ilustratif` unik, bukan kode prodi resmi.
+- `data/ptn_keketatan.json`: Dataset ilustratif 325 prodi (235 PTN SNBP/SNBT ilustratif + 90 PTS pendaftaran terpisah ilustratif, tanpa field snbp/snbt untuk PTS; field data PTS tetap bernama `mandiri`). Kode adalah `kode_ilustratif` unik, bukan kode prodi resmi.
 - `data/ptn_keketatan.js`: Format JavaScript runtime siap pakai untuk antarmuka web statis.
 - `data/ptn_keketatan.csv`: Format tabular CSV untuk analisis statistik, Google Sheets, dan pandas.
-- `data/selectivity_deciles.json`: Desil ilustratif SNBP/SNBT khusus PTN, plus desil mandiri PTS terpisah.
+- `data/selectivity_deciles.json`: Desil ilustratif SNBP/SNBT khusus PTN, plus desil PTS pendaftaran terpisah.
 - `data/metadata.json`: Metadata pembaruan, total entri institusi dan program studi, serta lisensi.
 - `scripts/build_ptn_dataset.py`: Skrip regenerasi dataset ilustratif (bukan pengunduh data resmi).
 - `scripts/export_selectivity_deciles.py`: Skrip kalkulasi distribusi desil dan ringkasan eksekutif.
@@ -230,9 +231,9 @@ Antarmuka web (`index.html`) mengadopsi standar visual jurnalisme data institusi
 ### 1. Overview & Educational Context
 > **Illustrative Benchmark Dataset (v1 Prototype): all figures are synthetic demonstration data, not official SNPMB data.**
 
-Every academic cycle, hundreds of thousands of prospective students across Indonesia navigate admissions for top public universities (PTN) via national tracks (SNBP achievement track and SNBT computer-based entrance examination) as well as premier private institutions (PTS) via their respective entrance mechanisms.
+Prospective students in Indonesia choose programmes at public universities (PTN, perguruan tinggi negeri) via the national tracks SNBP (Seleksi Nasional Berdasarkan Prestasi, the achievement/rapor track) and SNBT (Seleksi Nasional Berdasarkan Tes, the UTBK test track), or apply separately to private universities (PTS, perguruan tinggi swasta). The official third PTN route, Seleksi Mandiri, is run by each PTN and may use the UTBK score; PTS admission is separate private admission and is never an SNBP/SNBT Choice 2.
 
-Information asymmetry often leads students to select poorly calibrated choice pairs (such as placing two ultra-selective programs in both slots or omitting safety nets), resulting in unnecessary rejection across both options. This platform bridges that gap by providing transparent, structured analytics on university selectivity ratios, historical applicant trajectories, and portfolio risk calibration across 50 top universities (35 PTN & 15 PTS) spanning 5 major Indonesian island regions.
+A student can place two ultra-selective programmes in both slots without noticing how exposed the pair is. This illustrative prototype demonstrates a lightweight pair check - comparing the two illustrative selectivity ratios, flagging inverted or equally selective backups, and showing a rough miss-both estimate - over a synthetic dataset of 50 institutions (35 PTN & 15 PTS) in 5 regions. It does not prove effectiveness: no real student testing has been done yet (see the evaluation honesty section below), and a looser backup means lower risk, not safety or a guarantee.
 
 ---
 
@@ -247,8 +248,8 @@ $$\text{Selectivity Rate} = \left( \frac{\text{Quota (Daya Tampung)}}{\text{Appl
 Classification Thresholds (canonical project scale, not an official SNPMB scale):
 - **Very Competitive:** $< 2.50\%$ (National peak competition, applicant-to-quota ratio $> 1 : 40$).
 - **Competitive:** $2.50\% - 5.00\%$ (High competition, ratio between $1 : 20$ and $1 : 40$).
-- **Moderate:** $> 5.00\% - 10.00\%$ (Balanced competition, ratio between $1 : 10$ and $1 : 20$).
-- **Open / Accessible:** $> 10.00\%$ (More accessible, ratio $< 1 : 10$).
+- **Moderate:** $> 5.00\% - 10.00\%$ (Moderate competition in this illustrative scale, ratio between $1 : 10$ and $1 : 20$; not a safety guarantee).
+- **Open / Accessible:** $> 10.00\%$ (Loosest band in this illustrative scale - Terbuka here does not mean Universitas Terbuka; ratio $< 1 : 10$; not a guarantee).
 
 #### B. Competition Ratio
 $$\text{Competition Ratio} = 1 : \text{round}\left( \frac{\text{Applicants}}{\text{Quota}} \right)$$
@@ -269,9 +270,9 @@ The illustrative dataset covers 50 institutions across 5 geographical zones. Acc
 
 ### 4. Key Platform Capabilities
 
-- **Illustrative Leaderboard:** SNBP/SNBT views are PTN-only; PTS appears only in the separate Independent PTS (Illustrative) view.
-- **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under independent-admission illustrative data.
-- **Choice Portfolio Simulator:** Detects duplicate choices, inverted or equally selective backups (including PTN+PTS; equal is not a safety net, balanced requires the backup to be strictly less selective), and extreme risk; PTS is separate independent admission, never an SNBP/SNBT Choice 2, and its output card is labelled as separate independent PTS admission.
+- **Illustrative Leaderboard:** SNBP/SNBT views are PTN-only; PTS appears only in the separate PTS (Separate Admission, Illustrative) view.
+- **Multi-Campus Comparison:** PTN-only for SNBP/SNBT; PTS only under separate-admission illustrative data.
+- **Choice Portfolio Simulator:** Detects duplicate choices, inverted or equally selective backups (including PTN+PTS; equal is not a safety net), extreme risk, and a more-balanced pair (backup strictly looser, above 5%, at least 1 percentage point looser - lower risk, not a guarantee). Every verdict shows a rough miss-both estimate, (1-p1)(1-p2) from the illustrative percentages assuming independence, next to the ratio-is-not-a-probability caveat. One choice is allowed on both tracks (SNBP max 2; SNBT 2027 max 4 PTN programmes with academic/vocational composition limits); PTS is separate private admission, never an SNBP/SNBT Choice 2, and SNBP acceptance (2025/2026/2027) bars UTBK-SNBT 2027 and PTN Seleksi Mandiri 2027.
 - **Directory:** Illustrative applicant history (IPB Medicine 2024 only) and links to university admission portals.
 - **Language:** Indonesian-only interface for Kelas 12 students; no partial EN/ID mix.
 - **Open Data Distribution:** Machine-readable datasets exported in JSON and CSV for researchers, educators, and prospective applicants.
@@ -299,4 +300,4 @@ The interactive platform (`index.html`) implements institutional data-journalism
 
 ## AI disclosure & evaluation honesty
 
-AI assistance was used for code, synthetic illustrative data generation, copy editing, and demo voiceover. No real Kelas 12 user testing has been done yet. Any S1–S5 persona table is **Synthetic Edge-Case Scenarios (Not User Testing)** — simulated walkthroughs, not participants, quotes, or validation. The prototype **demonstrates** a lightweight pair-calibration check to test with real students; it does not prove effectiveness.
+AI assistance was used for code, synthetic illustrative data generation, copy editing, and demo voiceover. No real Kelas 12 user testing has been done yet (belum ada user testing). Any S1–S5 persona table is **Synthetic Edge-Case Scenarios (Not User Testing)** — simulated walkthroughs, not participants, quotes, or validation. The measurable evaluation plan is: 12 Kelas 12 / gap-year students, think-aloud, 5 minutes unaided each, with 5 tasks (build their own pair; explain the verdict flags; interpret the ratio and the miss-both estimate; locate the PTS vs PTN Seleksi Mandiri separation; find the not-official banner). The pre-set success threshold is at least 10 of 12 students correctly explaining their pair risk and that the selectivity ratio is not an admission probability after 5 minutes unaided; below that, the plan has not succeeded. Failures and confusion points will be recorded verbatim, including negative results, and copy/flow fixed and retested before any effectiveness claim. The prototype **demonstrates** a lightweight pair-calibration check to test with real students; it does not prove effectiveness.

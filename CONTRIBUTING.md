@@ -1,6 +1,6 @@
-# Contributing to Top Indonesian Universities Selectivity Platform
+# Contributing to the Keketatan Prototype (Illustrative Dataset)
 
-Thank you for contributing to the **Top Indonesian Universities Selectivity Platform & National Higher Education Database**. We welcome contributions from data analysts, educators, researchers, students, and software developers.
+Thank you for contributing to this **illustrative selectivity-ratio prototype** (synthetic dataset, not official SNPMB data). We welcome contributions from data analysts, educators, researchers, students, and software developers.
 
 ---
 
@@ -23,7 +23,7 @@ Thank you for contributing to the **Top Indonesian Universities Selectivity Plat
 
 ## 2. Mathematical Standards for Selectivity Metrics
 
-When updating historical applicant numbers or daya tampung quotas:
+When updating illustrative applicant numbers or daya tampung quotas:
 - **Selectivity Percentage (`keketatan_persen`):**
   $$\text{Keketatan} = \left(\frac{\text{Daya Tampung}}{\text{Peminat}}\right) \times 100\%$$
   Must be rounded to exactly two decimal places.
